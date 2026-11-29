@@ -2200,7 +2200,8 @@
    "sk": "Simulátor: stopuješ zver a lovíš vo otvorenom svete"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "c60abe692170",
@@ -2244,6 +2245,7 @@
    "sk": "Stratégia: umiestnuješ veže, aby si chránil územie pred balónmi"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  }
 ]
