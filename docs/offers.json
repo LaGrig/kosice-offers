@@ -2157,5 +2157,91 @@
   "miss_p": 0,
   "fails": 0,
   "miss": 0
+ },
+ {
+  "id": "24890bacb7d3",
+  "title": {
+   "uk": "theHunter: Call of the Wild",
+   "ru": "theHunter: Call of the Wild",
+   "en": "theHunter: Call of the Wild",
+   "sk": "theHunter: Call of the Wild"
+  },
+  "text": {
+   "uk": "theHunter: Call of the Wild у Steam зараз за Free замість 415₴. Студентський бюджет скаже дякую 🎮",
+   "ru": "theHunter: Call of the Wild в Steam сейчас за Free вместо 415₴. Студенческий бюджет скажет спасибо 🎮",
+   "en": "theHunter: Call of the Wild on Steam is Free instead of 415₴ right now. Your student budget will thank you 🎮",
+   "sk": "theHunter: Call of the Wild v Steam je teraz za Free namiesto 415₴. Tvoj študentský rozpočet poďakuje 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/518790/",
+  "source": "steam-chart",
+  "found_at": "2026-11-29",
+  "expires_at": "2026-12-11",
+  "score": 90,
+  "worth": 415.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 63,
+  "deal": {
+   "game": "theHunter: Call of the Wild™",
+   "pct": 85,
+   "old": "415₴",
+   "new": "Free",
+   "store": "Steam",
+   "rank_sales": 63,
+   "rank_play": null
+  },
+  "desc": "Genres: Adventure, Simulation, Sports. Discover an authentic hunting game in a dynamic open world that reacts to your every move. Track prey, face unscripted encounters, and master the hunt alone or with friends.",
+  "blurb": {
+   "uk": "Симулятор: вистежуєш здобич та полюєш у відкритому світі",
+   "ru": "Симулятор: выслеживаешь добычу и охотишься в открытом мире",
+   "en": "Simulation: track prey and hunt in a dynamic open world",
+   "sk": "Simulátor: stopuješ zver a lovíš vo otvorenom svete"
+  },
+  "status": "active"
+ },
+ {
+  "id": "c60abe692170",
+  "title": {
+   "uk": "Bloons TD 6",
+   "ru": "Bloons TD 6",
+   "en": "Bloons TD 6",
+   "sk": "Bloons TD 6"
+  },
+  "text": {
+   "uk": "Bloons TD 6 у Steam зараз за 43₴ замість 219₴. Студентський бюджет скаже дякую 🎮",
+   "ru": "Bloons TD 6 в Steam сейчас за 43₴ вместо 219₴. Студенческий бюджет скажет спасибо 🎮",
+   "en": "Bloons TD 6 on Steam is 43₴ instead of 219₴ right now. Your student budget will thank you 🎮",
+   "sk": "Bloons TD 6 v Steam je teraz za 43₴ namiesto 219₴. Tvoj študentský rozpočet poďakuje 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/960090/",
+  "source": "steam-chart",
+  "found_at": "2026-11-29",
+  "expires_at": "2026-12-07",
+  "score": 90,
+  "worth": 219.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 89,
+  "deal": {
+   "game": "Bloons TD 6",
+   "pct": 80,
+   "old": "219₴",
+   "new": "43₴",
+   "store": "Steam",
+   "rank_sales": null,
+   "rank_play": 89
+  },
+  "desc": "Genres: Strategy. The Bloons are back and better than ever! Get ready for a massive 3D tower defense game designed to give you hours and hours of the best strategy gaming available.",
+  "blurb": {
+   "uk": "Стратегія: розставляєш вежі, щоб захистити територію від повітряних кульок",
+   "ru": "Стратегия: расставляешь башни, чтобы защитить территорию от воздушных шаров",
+   "en": "Strategy: place towers to defend your territory from balloons",
+   "sk": "Stratégia: umiestnuješ veže, aby si chránil územie pred balónmi"
+  },
+  "status": "active"
  }
 ]
