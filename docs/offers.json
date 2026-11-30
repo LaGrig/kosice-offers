@@ -1,30 +1,5 @@
 [
  {
-  "id": "b6d634ee9a1c",
-  "title": {
-   "uk": "Знижки на софт для студентів",
-   "ru": "Скидки на софт для студентов",
-   "en": "Software discounts for students",
-   "sk": "Zľavy na softvér pre študentov"
-  },
-  "text": {
-   "uk": "Підбірка програм зі студентськими знижками",
-   "ru": "Подборка программ со студенческими скидками",
-   "en": "A selection of programs with student discounts",
-   "sk": "Výber programov so študentskými zľavami"
-  },
-  "category": "it_soft",
-  "link": "https://example.com",
-  "source": "manual",
-  "found_at": "2026-11-07",
-  "approved_at": "2026-11-07",
-  "expires_at": "2026-12-01",
-  "score": 90,
-  "status": "active",
-  "pinned": false,
-  "fails": 0
- },
- {
   "id": "6ab31c600e0e",
   "title": {
    "ru": "McDonald’s — комбо и кофе со скидкой по ISIC",
@@ -790,51 +765,6 @@
    "ru": "Приключение: проходишь через множество разных испытаний вместе с другом",
    "en": "Adventure: tackle a huge variety of gameplay challenges together with a friend",
    "sk": "Dobrodružstvo: prekonávaš s kamarátom množstvo rônych herných výziev"
-  },
-  "status": "active",
-  "miss_p": 0,
-  "fails": 0,
-  "miss": 0
- },
- {
-  "id": "c067011195f5",
-  "title": {
-   "uk": "Battlefield 1 Revolution",
-   "ru": "Battlefield 1 Revolution",
-   "en": "Battlefield 1 Revolution",
-   "sk": "Battlefield 1 Revolution"
-  },
-  "text": {
-   "uk": "Battlefield 1 Revolution у Epic Games Store зараз за 60₴ замість 1 199₴. Не пропусти 🎮",
-   "ru": "Battlefield 1 Revolution в Epic Games Store сейчас за 60₴ вместо 1 199₴. Не пропусти 🎮",
-   "en": "Battlefield 1 Revolution on Epic Games Store is 60₴ instead of 1 199₴ right now. Don't miss it 🎮",
-   "sk": "Battlefield 1 Revolution v Epic Games Store je teraz za 60₴ namiesto 1 199₴. Nenechaj si ujsť 🎮"
-  },
-  "category": "games",
-  "link": "https://store.epicgames.com/p/battlefield-1-124758",
-  "source": "epic-charts",
-  "found_at": "2026-11-20",
-  "expires_at": "2026-12-01",
-  "score": 90,
-  "worth": 1199.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 44,
-  "deal": {
-   "game": "Battlefield™ 1 Revolution",
-   "pct": 95,
-   "old": "1 199₴",
-   "new": "60₴",
-   "store": "Epic Games Store",
-   "rank_sales": 46
-  },
-  "desc": "Genres: First Person, Shooter, Online Multiplayer, Single Player. Battlefield™ 1 takes you back to The Great War, WW1, where new technology and worldwide conflict changed the face of warfare forever.",
-  "blurb": {
-   "uk": "Шутер: б'єшся в розпалі Першої світової війни за допомогою нових технологій того часу",
-   "ru": "Шутер: сражаешься в разгар Первой мировой войны с использованием новых технологий того времени",
-   "en": "Shooter: fight in the heat of the Great War using the new technologies of the era",
-   "sk": "Strieľačka: bojuješ v centre prvej svetovej vojny s využitím nových technológií tej doby"
   },
   "status": "active",
   "miss_p": 0,
@@ -1884,59 +1814,14 @@
   },
   "status": "active",
   "blurb": {
-   "uk": "Пригода: грабуєш та б'єшся разом із бандою, щоб вижити у втечі від законників",
-   "ru": "Приключение: грабишь и сражаешься вместе с бандой, чтобы выжить в бегах от законников",
-   "en": "Adventure: rob and fight with your gang to survive while on the run from agents",
-   "sk": "Dobrodružstvo: rabuješ a bojuješ sa svojím gangom, aby si prežil v úteku pred agentmi"
+   "uk": "RPG: виживаєш у світі зомбі, розвиваєш базу та б'єшся в покрокових боях",
+   "ru": "RPG: выживаешь в мире зомби, развиваешь базу и сражаешься в пошаговых боях",
+   "en": "RPG: survive in a zombie world, build your base and fight turn-based battles",
+   "sk": "RPG: prežívaš v zombie svete, buduješ základňu a bojuješ v tahačných súbojoch"
   },
   "miss": 0,
   "approved_at": "2026-11-28",
   "fails": 0
- },
- {
-  "id": "b5ce5454f0d6",
-  "title": {
-   "uk": "Hogwarts Legacy",
-   "ru": "Hogwarts Legacy",
-   "en": "Hogwarts Legacy",
-   "sk": "Hogwarts Legacy"
-  },
-  "text": {
-   "uk": "Hogwarts Legacy у Epic Games Store зараз за 160₴ замість 1 599₴. Студентський бюджет скаже дякую 🎮",
-   "ru": "Hogwarts Legacy в Epic Games Store сейчас за 160₴ вместо 1 599₴. Студенческий бюджет скажет спасибо 🎮",
-   "en": "Hogwarts Legacy on Epic Games Store is 160₴ instead of 1 599₴ right now. Your student budget will thank you 🎮",
-   "sk": "Hogwarts Legacy v Epic Games Store je teraz za 160₴ namiesto 1 599₴. Tvoj študentský rozpočet poďakuje 🎮"
-  },
-  "category": "games",
-  "link": "https://store.epicgames.com/p/hogwarts-legacy",
-  "source": "epic-charts",
-  "found_at": "2026-11-28",
-  "expires_at": "2026-12-01",
-  "score": 90,
-  "worth": 1599.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 16,
-  "deal": {
-   "game": "Hogwarts Legacy",
-   "pct": 90,
-   "old": "1 599₴",
-   "new": "160₴",
-   "store": "Epic Games Store",
-   "rank_sales": 18
-  },
-  "desc": "Genres: Action, RPG, Adventure, Single Player. Hogwarts Legacy",
-  "blurb": {
-   "uk": "Action-RPG: вивчаєш магію та досліджуєш світ чарівництва",
-   "ru": "Экшен-RPG: изучаешь магию и исследуешь мир волшебства",
-   "en": "Action RPG: learn magic and explore the wizarding world",
-   "sk": "Action-RPG: študuješ mágiu a preskúmaš svet čarovňikov"
-  },
-  "status": "active",
-  "miss_p": 0,
-  "fails": 0,
-  "miss": 0
  },
  {
   "id": "6ba80241e1f8",
@@ -2172,10 +2057,10 @@
    "sk": "theHunter: Call of the Wild"
   },
   "text": {
-   "uk": "theHunter: Call of the Wild у Steam зараз за Free замість 415₴. Студентський бюджет скаже дякую 🎮",
-   "ru": "theHunter: Call of the Wild в Steam сейчас за Free вместо 415₴. Студенческий бюджет скажет спасибо 🎮",
-   "en": "theHunter: Call of the Wild on Steam is Free instead of 415₴ right now. Your student budget will thank you 🎮",
-   "sk": "theHunter: Call of the Wild v Steam je teraz za Free namiesto 415₴. Tvoj študentský rozpočet poďakuje 🎮"
+   "uk": "theHunter: Call of the Wild у Steam зараз за 62₴ замість 415₴. Студентський бюджет скаже дякую 🎮",
+   "ru": "theHunter: Call of the Wild в Steam сейчас за 62₴ вместо 415₴. Студенческий бюджет скажет спасибо 🎮",
+   "en": "theHunter: Call of the Wild on Steam is 62₴ instead of 415₴ right now. Your student budget will thank you 🎮",
+   "sk": "theHunter: Call of the Wild v Steam je teraz za 62₴ namiesto 415₴. Tvoj študentský rozpočet poďakuje 🎮"
   },
   "category": "games",
   "link": "https://store.steampowered.com/app/518790/",
@@ -2192,7 +2077,7 @@
    "game": "theHunter: Call of the Wild™",
    "pct": 85,
    "old": "415₴",
-   "new": "Free",
+   "new": "62₴",
    "store": "Steam",
    "rank_sales": 83,
    "rank_play": null

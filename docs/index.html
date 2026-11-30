@@ -235,8 +235,19 @@ function render(){
 }
 function chips(){
   const cats = tr().cats;
+  const now = new Date();
+  const t = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
+  const activeCats = new Set(['all']);
+  offers.forEach(o => {
+    if (o.status === 'active' && (!o.expires_at || o.expires_at >= t) && o.category) activeCats.add(o.category);
+  });
+  links.forEach(l => {
+    if ((!l.starts_at || l.starts_at <= t) && (!l.expires_at || l.expires_at >= t) && l.category) activeCats.add(l.category);
+  });
+  if (cat !== 'all' && !activeCats.has(cat)) cat = 'all';
   const row = $('chips'); row.replaceChildren();
   Object.keys(cats).forEach(k => {
+    if (!activeCats.has(k)) return;
     const b = el('button', 'chip' + (k === cat ? ' on' : ''), cats[k]);
     b.onclick = () => { cat = k; store.set('cat', k); chips(); render(); };
     row.append(b);
@@ -249,8 +260,8 @@ if (IS_ADMIN) { $('admBtn').style.display = ''; $('admBtn').onclick = () => open
 renderUI();
 fetch(API + '/counts').then(r => r.json()).then(d => { counts = d; render(); }).catch(() => {});
 if (T && T.initData) fetch(API + '/mine', {method: 'POST', headers: {'content-type': 'application/json'}, body: JSON.stringify({initData: T.initData})}).then(r => r.json()).then(d => { mine = d; render(); }).catch(() => {});
-fetch('links.json?' + Date.now()).then(r => r.json()).then(d => { links = d; render(); }).catch(() => {});
-fetch('offers.json?' + Date.now()).then(r => r.json()).then(d => { offers = d; render(); }).catch(e => { $('list').append(el('div', 'empty', tr().err + ((e && e.message) || e))); });
+fetch('links.json?' + Date.now()).then(r => r.json()).then(d => { links = d; chips(); render(); }).catch(() => {});
+fetch('offers.json?' + Date.now()).then(r => r.json()).then(d => { offers = d; chips(); render(); }).catch(e => { $('list').append(el('div', 'empty', tr().err + ((e && e.message) || e))); });
 </script>
 </body>
 </html>
