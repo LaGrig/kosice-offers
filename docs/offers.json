@@ -2549,29 +2549,6 @@
   "approved_at": "2026-11-30"
  },
  {
-  "id": "d24bd5231991",
-  "title": {
-   "uk": "Večerná kresba v múzeu — малюй з професіоналом",
-   "ru": "Večerná kresba v múzeu — рисуй с профессионалом",
-   "en": "Večerná kresba v múzeu — draw with a pro",
-   "sk": "Večerná kresba v múzeu — kresli s profesionálom"
-  },
-  "text": {
-   "uk": "Зазирай на вечірній малюнок 2 грудня о 17:00 у Múzeum Vojtecha Löfflera. Вхід коштує 5 €, матеріали тобі дадуть на місці.",
-   "ru": "Загляни на вечерний рисунок 2 декабря в 17:00 в Múzeum Vojtecha Löfflera. Вход стоит 5 €, материалы тебе выдадут на месте.",
-   "en": "Check out the evening drawing on December 2 at 17:00 at Múzeum Vojtecha Löfflera. It costs 5 €, and materials are provided.",
-   "sk": "Príď na večernú kresbu 2. decembra o 17:00 do Múzea Vojtecha Löfflera. Vstup stojí 5 €, materiál ti poskytne múzeum."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/vecerna-kresba-v-muzeu-RynPpP8FAW",
-  "source": "visitkosice",
-  "found_at": "2026-11-30",
-  "expires_at": "2026-12-02",
-  "score": 88,
-  "worth": "5 EUR",
-  "status": "pending"
- },
- {
   "id": "4c8ab726b901",
   "title": {
    "uk": "European Cinema Night: Daj mi tvoje meno — кіно безкоштовно",
