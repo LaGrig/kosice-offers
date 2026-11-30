@@ -126,144 +126,6 @@
   "fails": 0
  },
  {
-  "id": "a91daa71cce5",
-  "title": {
-   "uk": "Total War: WARHAMMER III",
-   "ru": "Total War: WARHAMMER III",
-   "en": "Total War: WARHAMMER III",
-   "sk": "Total War: WARHAMMER III"
-  },
-  "text": {
-   "uk": "Total War: WARHAMMER III у Steam зараз за 284₴ замість 1 899₴. Гарний момент забрати 🎮",
-   "ru": "Total War: WARHAMMER III в Steam сейчас за 284₴ вместо 1 899₴. Хороший момент забрать 🎮",
-   "en": "Total War: WARHAMMER III on Steam is 284₴ instead of 1 899₴ right now. A good moment to grab it 🎮",
-   "sk": "Total War: WARHAMMER III v Steam je teraz za 284₴ namiesto 1 899₴. Dobrý čas ju chytiť 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/1142710/",
-  "source": "steam-chart",
-  "found_at": "2026-11-17",
-  "expires_at": "2026-11-30",
-  "score": 90,
-  "worth": 1899.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 39,
-  "deal": {
-   "game": "Total War: WARHAMMER III",
-   "pct": 85,
-   "old": "1 899₴",
-   "new": "284₴",
-   "store": "Steam",
-   "rank_sales": 44,
-   "rank_play": 65
-  },
-  "desc": "Genres: Action, Strategy. The cataclysmic conclusion to the Total War: WARHAMMER trilogy is here. Rally your forces and step into the Realm of Chaos, a dimension of mind-bending horror where the very fate of the world will be decided. Will you conquer your Daemons… or command them?",
-  "blurb": {
-   "uk": "Стратегія: збираєш армії та б'єшся в царстві хаосу за долю світу",
-   "ru": "Стратегия: собираешь армии и сражаешься в царстве хаоса за судьбу мира",
-   "en": "Strategy: rally your forces and fight in the realm of chaos for the fate of the world",
-   "sk": "Stratégia: zbieraš armády a bojuješ v ríši chaosu o osud sveta"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
-  "id": "4b616a7ef7c4",
-  "title": {
-   "uk": "Persona 5 Royal",
-   "ru": "Persona 5 Royal",
-   "en": "Persona 5 Royal",
-   "sk": "Persona 5 Royal"
-  },
-  "text": {
-   "uk": "Persona 5 Royal у Steam зараз за 569₴ замість 1 899₴. Саме час додати до бібліотеки 🎮",
-   "ru": "Persona 5 Royal в Steam сейчас за 569₴ вместо 1 899₴. Самое время добавить в библиотеку 🎮",
-   "en": "Persona 5 Royal on Steam is 569₴ instead of 1 899₴ right now. Time to add it to your library 🎮",
-   "sk": "Persona 5 Royal v Steam je teraz za 569₴ namiesto 1 899₴. Čas pridať ju do knižnice 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/1687950/",
-  "source": "steam-chart",
-  "found_at": "2026-11-17",
-  "expires_at": "2026-11-30",
-  "score": 90,
-  "worth": 1899.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 83,
-  "deal": {
-   "game": "Persona 5 Royal",
-   "pct": 70,
-   "old": "1 899₴",
-   "new": "569₴",
-   "store": "Steam",
-   "rank_sales": null,
-   "rank_play": null
-  },
-  "desc": "Genres: RPG. Lead the Phantom Thieves of Hearts in this award winning, stylish turn-based RPG filled with dungeon crawling, party customization, strategic combat, and Persona fusion. Explore Tokyo, build relationships, battle Shadows, and infiltrate the minds of the corrupt to make them change their ways!",
-  "blurb": {
-   "uk": "RPG: керуєш розбійниками сердець, заводиш друзів та виправляєш поганих людей",
-   "ru": "RPG: управляешь ворами сердец, заводишь друзей и исправляешь плохих людей",
-   "en": "RPG: lead the phantom thieves, build relationships and change the hearts of the corrupt",
-   "sk": "RPG: vedieš phantom thiefov, buduješ vzťahy a meníš srdcia skorumpovaných ľudí"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
-  "id": "06818ba9150b",
-  "title": {
-   "uk": "Like a Dragon: Infinite Wealth",
-   "ru": "Like a Dragon: Infinite Wealth",
-   "en": "Like a Dragon: Infinite Wealth",
-   "sk": "Like a Dragon: Infinite Wealth"
-  },
-  "text": {
-   "uk": "Like a Dragon: Infinite Wealth у Steam зараз за 399₴ замість 1 999₴. Студентський бюджет скаже дякую 🎮",
-   "ru": "Like a Dragon: Infinite Wealth в Steam сейчас за 399₴ вместо 1 999₴. Студенческий бюджет скажет спасибо 🎮",
-   "en": "Like a Dragon: Infinite Wealth on Steam is 399₴ instead of 1 999₴ right now. Your student budget will thank you 🎮",
-   "sk": "Like a Dragon: Infinite Wealth v Steam je teraz za 399₴ namiesto 1 999₴. Tvoj študentský rozpočet poďakuje 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/2072450/",
-  "source": "steam-chart",
-  "found_at": "2026-11-17",
-  "expires_at": "2026-11-30",
-  "score": 90,
-  "worth": 1999.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 98,
-  "deal": {
-   "game": "Like a Dragon: Infinite Wealth",
-   "pct": 80,
-   "old": "1 999₴",
-   "new": "399₴",
-   "store": "Steam",
-   "rank_sales": null,
-   "rank_play": null
-  },
-  "desc": "Genres: Action, Adventure, RPG. Two larger-than-life heroes, Ichiban Kasuga and Kazuma Kiryu are brought together by the hand of fate, or perhaps something more sinister… Live it up in Japan and explore all that Hawaii has to offer in an RPG adventure so big it spans the Pacific.",
-  "blurb": {
-   "uk": "Екшен-RPG: подорожуєш між Японією та Гаваями разом із двома героями",
-   "ru": "Экшен-RPG: путешествуешь между Японией и Гавайями вместе с двумя героями",
-   "en": "Action RPG: travel between Japan and Hawaii together with two heroes",
-   "sk": "Akčné RPG: cestuješ medzi Japonskom a Havajom spolu s dvoma hrdinami"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
   "id": "e2f6a884fda3",
   "title": {
    "uk": "Call of Duty: Black Ops III",
@@ -294,7 +156,7 @@
    "old": "2 552₴",
    "new": "638₴",
    "store": "Steam",
-   "rank_sales": 48,
+   "rank_sales": 44,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Call of Duty®: Black Ops III Zombies Chronicles Edition includes the full base game plus the Zombies Chronicles content expansion.",
@@ -306,52 +168,6 @@
   },
   "status": "active",
   "miss_p": 0,
-  "fails": 0,
-  "miss": 0
- },
- {
-  "id": "fdd5271c828a",
-  "title": {
-   "uk": "Kingdom Come: Deliverance",
-   "ru": "Kingdom Come: Deliverance",
-   "en": "Kingdom Come: Deliverance",
-   "sk": "Kingdom Come: Deliverance"
-  },
-  "text": {
-   "uk": "Kingdom Come: Deliverance у Steam зараз за 119₴ замість 799₴. Студентський бюджет скаже дякую 🎮",
-   "ru": "Kingdom Come: Deliverance в Steam сейчас за 119₴ вместо 799₴. Студенческий бюджет скажет спасибо 🎮",
-   "en": "Kingdom Come: Deliverance on Steam is 119₴ instead of 799₴ right now. Your student budget will thank you 🎮",
-   "sk": "Kingdom Come: Deliverance v Steam je teraz za 119₴ namiesto 799₴. Tvoj študentský rozpočet poďakuje 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/379430/",
-  "source": "steam-chart",
-  "found_at": "2026-11-18",
-  "expires_at": "2026-11-30",
-  "score": 90,
-  "worth": 799.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 85,
-  "deal": {
-   "game": "Kingdom Come: Deliverance",
-   "pct": 85,
-   "old": "799₴",
-   "new": "119₴",
-   "store": "Steam",
-   "rank_sales": null,
-   "rank_play": null
-  },
-  "desc": "Genres: Action, Adventure, RPG. Story-driven open-world RPG that immerses you in an epic adventure in the Holy Roman Empire. Avenge your parents' death as you battle invading forces, go on game-changing quests, and make influential choices. Explore castles, forests, villages and other realistic settings in medieval Bohemia!",
-  "blurb": {
-   "uk": "Екшен-RPG: мстишся за батьків та приймаєш важливі рішення у відкритому середньовічному світі",
-   "ru": "Экшен-RPG: мстишь за родителей и принимаешь важные решения в открытом средневековом мире",
-   "en": "Action RPG: avenge your parents and make influential choices in an open medieval world",
-   "sk": "Akčnové RPG: mstíš sa za rodičov a prijímaš dôležité rozhodnutia v otvorenom stredovekom svete"
-  },
-  "status": "active",
-  "miss_p": 1,
   "fails": 0,
   "miss": 0
  },
@@ -478,7 +294,7 @@
    "old": "1 699₴",
    "new": "254₴",
    "store": "Steam",
-   "rank_sales": 32,
+   "rank_sales": 31,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. The Unknown Journey Continues... After escaping the city of Midgar, Cloud and his friends set out on a journey across the planet. New adventures await in a vibrant, expansive world in this standalone entry of the FFVII remake trilogy.",
@@ -524,7 +340,7 @@
    "old": "1 099₴",
    "new": "197₴",
    "store": "Steam",
-   "rank_sales": 56,
+   "rank_sales": 55,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Cloud Strife, an ex-SOLDIER operative, descends on the mako-powered city of Midgar. The world of the timeless classic FINAL FANTASY VII is reborn, using cutting-edge graphics technology, a new battle system and an additional adventure featuring Yuffie Kisaragi.",
@@ -678,52 +494,6 @@
   "status": "active",
   "approved_at": "2026-11-19",
   "fails": 0
- },
- {
-  "id": "0e6742129401",
-  "title": {
-   "uk": "Crusader Kings III",
-   "ru": "Crusader Kings III",
-   "en": "Crusader Kings III",
-   "sk": "Crusader Kings III"
-  },
-  "text": {
-   "uk": "Crusader Kings III у Steam зараз за 404₴ замість 1 349₴. Не пропусти 🎮",
-   "ru": "Crusader Kings III в Steam сейчас за 404₴ вместо 1 349₴. Не пропусти 🎮",
-   "en": "Crusader Kings III on Steam is 404₴ instead of 1 349₴ right now. Don't miss it 🎮",
-   "sk": "Crusader Kings III v Steam je teraz za 404₴ namiesto 1 349₴. Nenechaj si ujsť 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/1158310/",
-  "source": "steam-chart",
-  "found_at": "2026-11-20",
-  "expires_at": "2026-11-30",
-  "score": 90,
-  "worth": 1349.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 22,
-  "deal": {
-   "game": "Crusader Kings III",
-   "pct": 70,
-   "old": "1 349₴",
-   "new": "404₴",
-   "store": "Steam",
-   "rank_sales": 38,
-   "rank_play": 87
-  },
-  "desc": "Genres: RPG, Simulation, Strategy. Love, fight, scheme, and claim greatness. Determine your noble house’s legacy in the sprawling grand strategy of Crusader Kings III. Death is only the beginning as you guide your dynasty’s bloodline in the rich and larger-than-life simulation of the Middle Ages.",
-  "blurb": {
-   "uk": "Глобальна стратегія: керуєш династією та розвиваєш свій шлях до величі в середньовіччі",
-   "ru": "Глобальная стратегия: управляешь династией и прокладываешь путь к величию в средневековье",
-   "en": "Grand strategy: manage your dynasty and carve a path to greatness in the Middle Ages",
-   "sk": "Globálna stratégia: spravuješ dynastiu a prekonávaš prekážky na ceste k veľkosti vo stredoveku"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
  },
  {
   "id": "8af939872a5a",
@@ -1230,52 +1000,6 @@
   "miss": 0
  },
  {
-  "id": "45eeadcf736c",
-  "title": {
-   "uk": "Detroit: Become Human",
-   "ru": "Detroit: Become Human",
-   "en": "Detroit: Become Human",
-   "sk": "Detroit: Become Human"
-  },
-  "text": {
-   "uk": "Detroit: Become Human у Steam зараз за 129₴ замість 1 299₴. Не пропусти 🎮",
-   "ru": "Detroit: Become Human в Steam сейчас за 129₴ вместо 1 299₴. Не пропусти 🎮",
-   "en": "Detroit: Become Human on Steam is 129₴ instead of 1 299₴ right now. Don't miss it 🎮",
-   "sk": "Detroit: Become Human v Steam je teraz za 129₴ namiesto 1 299₴. Nenechaj si ujsť 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/1222140/",
-  "source": "steam-chart",
-  "found_at": "2026-11-24",
-  "expires_at": "2026-11-30",
-  "score": 90,
-  "worth": 1299.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 33,
-  "deal": {
-   "game": "Detroit: Become Human",
-   "pct": 90,
-   "old": "1 299₴",
-   "new": "129₴",
-   "store": "Steam",
-   "rank_sales": 36,
-   "rank_play": null
-  },
-  "desc": "Genres: Action, Adventure. Detroit: Become Human puts the destiny of both mankind and androids in your hands, taking you to a near future where machines have become more intelligent than humans. Every choice you make affects the outcome of the game, with one of the most intricately branching narratives ever created.",
-  "blurb": {
-   "uk": "Пригода: вирішуєш долю людей та андроїдів у майбутньому, де кожен твій вибір змінює сюжет",
-   "ru": "Приключение: решаешь судьбу людей и андроидов в будущем, где каждый твой выбор меняет сюжет",
-   "en": "Adventure: decide the fate of humans and androids in a future where every choice changes the story",
-   "sk": "Dobrodružstvo: rozhoduješ o osude ľudí a androidov v budúcnosti, kde každé tvoje rozhodnutie mení príbeh"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
   "id": "5e3f2ca21269",
   "title": {
    "uk": "Workers & Resources: Soviet Republic",
@@ -1322,52 +1046,6 @@
   "miss": 0
  },
  {
-  "id": "f145c62f6382",
-  "title": {
-   "uk": "The Elder Scrolls Online",
-   "ru": "The Elder Scrolls Online",
-   "en": "The Elder Scrolls Online",
-   "sk": "The Elder Scrolls Online"
-  },
-  "text": {
-   "uk": "The Elder Scrolls Online у Steam зараз за 149₴ замість 599₴. Не пропусти 🎮",
-   "ru": "The Elder Scrolls Online в Steam сейчас за 149₴ вместо 599₴. Не пропусти 🎮",
-   "en": "The Elder Scrolls Online on Steam is 149₴ instead of 599₴ right now. Don't miss it 🎮",
-   "sk": "The Elder Scrolls Online v Steam je teraz za 149₴ namiesto 599₴. Nenechaj si ujsť 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/306130/",
-  "source": "steam-chart",
-  "found_at": "2026-11-24",
-  "expires_at": "2026-11-30",
-  "score": 90,
-  "worth": 599.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 82,
-  "deal": {
-   "game": "The Elder Scrolls® Online",
-   "pct": 75,
-   "old": "599₴",
-   "new": "149₴",
-   "store": "Steam",
-   "rank_sales": 74,
-   "rank_play": null
-  },
-  "desc": "Genres: Action, Adventure, Massively Multiplayer, RPG. Every legend starts somewhere and in The Elder Scrolls Online, it starts with you. Join millions of players in an online, fantasy RPG set in a vast living Elder Scrolls world.",
-  "blurb": {
-   "uk": "MMORPG: досліджуєш величезний фентезійний світ та створюєш власну легенду",
-   "ru": "MMORPG: исследуешь огромный фэнтезийный мир и создаешь свою легенду",
-   "en": "MMORPG: explore a vast fantasy world and create your own legend",
-   "sk": "MMORPG: skúmaš obrovský fantasy svet a tvoríš svoju vlastnú legendu"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
   "id": "1e5b5b06ad2e",
   "title": {
    "uk": "Hogwarts Legacy",
@@ -1398,7 +1076,7 @@
    "old": "1 599₴",
    "new": "159₴",
    "store": "Steam",
-   "rank_sales": 37,
+   "rank_sales": 36,
    "rank_play": 99
   },
   "desc": "Genres: Action, Adventure, RPG. Hogwarts Legacy is an immersive, open-world action RPG. Now you can take control of the action and be at the center of your own adventure in the wizarding world.",
@@ -1460,98 +1138,6 @@
   "miss": 0
  },
  {
-  "id": "04f11b07bf9f",
-  "title": {
-   "uk": "Cities: Skylines",
-   "ru": "Cities: Skylines",
-   "en": "Cities: Skylines",
-   "sk": "Cities: Skylines"
-  },
-  "text": {
-   "uk": "Cities: Skylines у Steam зараз за 242₴ замість 809₴. Саме час додати до бібліотеки 🎮",
-   "ru": "Cities: Skylines в Steam сейчас за 242₴ вместо 809₴. Самое время добавить в библиотеку 🎮",
-   "en": "Cities: Skylines on Steam is 242₴ instead of 809₴ right now. Time to add it to your library 🎮",
-   "sk": "Cities: Skylines v Steam je teraz za 242₴ namiesto 809₴. Čas pridať ju do knižnice 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/255710/",
-  "source": "steam-chart",
-  "found_at": "2026-11-25",
-  "expires_at": null,
-  "score": 90,
-  "worth": 809.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 64,
-  "deal": {
-   "game": "Cities: Skylines",
-   "pct": 70,
-   "old": "809₴",
-   "new": "242₴",
-   "store": "Steam",
-   "rank_sales": null,
-   "rank_play": null
-  },
-  "desc": "Genres: Simulation, Strategy. Cities: Skylines is a modern take on the classic city simulation. The game introduces new game play elements to realize the thrill and hardships of creating and maintaining a real city whilst expanding on some well-established tropes of the city building experience.",
-  "blurb": {
-   "uk": "Симулятор: будуєш та розвиваєш сучасне місто, вирішуючи різні проблеми",
-   "ru": "Симулятор: строишь и развиваешь современный город, решая разные проблемы",
-   "en": "Simulation: build and develop a modern city while managing its challenges",
-   "sk": "Simulátor: buduješ a rozvíjaš moderné mesto a riešiš rôzne problémy"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
-  "id": "cfa926b8db93",
-  "title": {
-   "uk": "Fallout 4",
-   "ru": "Fallout 4",
-   "en": "Fallout 4",
-   "sk": "Fallout 4"
-  },
-  "text": {
-   "uk": "Fallout 4 у Steam зараз за 87₴ замість 349₴. Студентський бюджет скаже дякую 🎮",
-   "ru": "Fallout 4 в Steam сейчас за 87₴ вместо 349₴. Студенческий бюджет скажет спасибо 🎮",
-   "en": "Fallout 4 on Steam is 87₴ instead of 349₴ right now. Your student budget will thank you 🎮",
-   "sk": "Fallout 4 v Steam je teraz za 87₴ namiesto 349₴. Tvoj študentský rozpočet poďakuje 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/377160/",
-  "source": "steam-chart",
-  "found_at": "2026-11-25",
-  "expires_at": "2026-11-30",
-  "score": 90,
-  "worth": 349.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 73,
-  "deal": {
-   "game": "Fallout 4",
-   "pct": 75,
-   "old": "349₴",
-   "new": "87₴",
-   "store": "Steam",
-   "rank_sales": 98,
-   "rank_play": null
-  },
-  "desc": "Genres: RPG. From Bethesda Game Studios, the award-winning creators of Starfield and The Elder Scrolls V: Skyrim, comes Fallout 4. A landmark in open-world RPG design and winner of over 200 ‘Best Of’ honors, including the DICE and BAFTA Game of the Year.",
-  "blurb": {
-   "uk": "RPG: досліджуєш відкритий світ та виживаєш у постапокаліптиці",
-   "ru": "RPG: исследуешь открытый мир и выживаешь в постапокалипсисе",
-   "en": "RPG: explore an open world and survive in the post-apocalypse",
-   "sk": "RPG: preskumávaš otvorený svet a prežívaš v postapokalypse"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
   "id": "083305381560",
   "title": {
    "uk": "SILENT HILL f",
@@ -1582,7 +1168,7 @@
    "old": "1 475₴",
    "new": "413₴",
    "store": "Steam",
-   "rank_sales": 19,
+   "rank_sales": 18,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Hinako's hometown is engulfed in fog, driving her to fight grotesque monsters and solve eerie puzzles. Uncover the disturbing beauty hidden in terror.",
@@ -1628,7 +1214,7 @@
    "old": "1 315₴",
    "new": "368₴",
    "store": "Steam",
-   "rank_sales": 64,
+   "rank_sales": 62,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Investigating a letter from his late wife, James returns to where they made so many memories - Silent Hill. What he finds is a ghost town, prowled by disturbing monsters and cloaked in deep fog. Confront the monsters, solve puzzles, and search for traces of your wife in this remake of SILENT HILL 2.",
@@ -1674,7 +1260,7 @@
    "old": "1 499₴",
    "new": "299₴",
    "store": "Steam",
-   "rank_sales": 75,
+   "rank_sales": 77,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. In a mad and sublime utopian world, take part in explosive encounters. Adapt your fighting style to each opponent, use your environment and upgrade your equipment to fulfill your mission. If you want to reach the truth, you'll have to pay in blood.",
@@ -1766,7 +1352,7 @@
    "old": "759₴",
    "new": "189₴",
    "store": "Steam",
-   "rank_sales": 86,
+   "rank_sales": 85,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Take back the city of Tertium from hordes of bloodthirsty foes in this intense and brutal action shooter. Warhammer 40,000: Darktide is the new co-op focused experience from the award-winning team behind the Vermintide series. As Tertium falls, Rejects Will Rise.",
