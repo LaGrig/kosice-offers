@@ -1368,48 +1368,6 @@
   "miss": 0
  },
  {
-  "id": "13308415314b",
-  "title": {
-   "uk": "Dead Age 2 — безкоштовно в GOG",
-   "ru": "Dead Age 2 — бесплатно в GOG",
-   "en": "Dead Age 2 — free on GOG",
-   "sk": "Dead Age 2 — zadarmo v GOG"
-  },
-  "text": {
-   "uk": "Забирай Dead Age 2 безкоштовно в GOG до 30 листопада. Просто авторизуйся у своєму акаунті та додай гру в бібліотеку 🎮",
-   "ru": "Забирай Dead Age 2 бесплатно в GOG до 30 ноября. Просто авторизуйся в своём аккаунте и добавь игру в библиотеку 🎮",
-   "en": "Get Dead Age 2 for free on GOG until November 30. Just log into your account and add the game to your library 🎮",
-   "sk": "Zober si Dead Age 2 zadarmo v GOG do 30. novembra. Stačí sa prihlásiť do svojho účtu a pridať hru do knižnice 🎮"
-  },
-  "category": "games",
-  "link": "https://www.gamerpower.com/open/dead-age-2-gog-giveaway",
-  "source": "gamerpower",
-  "found_at": "2026-11-28",
-  "expires_at": "2026-11-30",
-  "score": 100,
-  "worth": 17.99,
-  "pop": {},
-  "meta": null,
-  "kind": null,
-  "chart_rank": null,
-  "give": {
-   "game": "Dead Age 2",
-   "store": "GOG",
-   "price": "$17.99",
-   "until": "2026-11-30"
-  },
-  "status": "active",
-  "blurb": {
-   "uk": "RPG: виживаєш у світі зомбі, розвиваєш базу та б'єшся в покрокових боях",
-   "ru": "RPG: выживаешь в мире зомби, развиваешь базу и сражаешься в пошаговых боях",
-   "en": "RPG: survive in a zombie world, build your base and fight turn-based battles",
-   "sk": "RPG: prežívaš v zombie svete, buduješ základňu a bojuješ v tahačných súbojoch"
-  },
-  "miss": 1,
-  "approved_at": "2026-11-28",
-  "fails": 0
- },
- {
   "id": "6ba80241e1f8",
   "title": {
    "uk": "Mortal Kombat 1",
