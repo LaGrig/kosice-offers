@@ -21,5 +21,28 @@
       "en": "Open catalog",
       "sk": "Otvoriť katalóg"
     }
+  },
+  {
+    "category": "events",
+    "emoji": "📅",
+    "url": "https://visitkosice.org/podujatia/kategorie/aktualne-podujatia",
+    "title": {
+      "uk": "Усі події міста — Visit Košice",
+      "ru": "Все события города — Visit Košice",
+      "en": "All city events — Visit Košice",
+      "sk": "Všetky podujatia v meste — Visit Košice"
+    },
+    "text": {
+      "uk": "Офіційний календар подій Кошице. Найкращі безкоштовні та студентські події ми відбираємо картками нижче, а тут — повна афіша.",
+      "ru": "Официальный календарь событий Кошице. Лучшие бесплатные и студенческие события мы отбираем карточками ниже, а здесь — полная афиша.",
+      "en": "Official Košice event calendar. We hand-pick the best free and student-friendly events below, and here is the full city schedule.",
+      "sk": "Oficiálny kalendár podujatí v Košiciach. Najlepšie bezplatné a študentské akcie vyberáme nižšie, tu nájdeš celý program."
+    },
+    "button": {
+      "uk": "Відкрити афішу",
+      "ru": "Открыть афишу",
+      "en": "Open calendar",
+      "sk": "Otvoriť program"
+    }
   }
 ]

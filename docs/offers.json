@@ -2057,10 +2057,10 @@
    "sk": "theHunter: Call of the Wild"
   },
   "text": {
-   "uk": "theHunter: Call of the Wild у Steam зараз за Free замість 415₴. Студентський бюджет скаже дякую 🎮",
-   "ru": "theHunter: Call of the Wild в Steam сейчас за Free вместо 415₴. Студенческий бюджет скажет спасибо 🎮",
-   "en": "theHunter: Call of the Wild on Steam is Free instead of 415₴ right now. Your student budget will thank you 🎮",
-   "sk": "theHunter: Call of the Wild v Steam je teraz za Free namiesto 415₴. Tvoj študentský rozpočet poďakuje 🎮"
+   "uk": "theHunter: Call of the Wild у Steam зараз за 62₴ замість 415₴. Студентський бюджет скаже дякую 🎮",
+   "ru": "theHunter: Call of the Wild в Steam сейчас за 62₴ вместо 415₴. Студенческий бюджет скажет спасибо 🎮",
+   "en": "theHunter: Call of the Wild on Steam is 62₴ instead of 415₴ right now. Your student budget will thank you 🎮",
+   "sk": "theHunter: Call of the Wild v Steam je teraz za 62₴ namiesto 415₴. Tvoj študentský rozpočet poďakuje 🎮"
   },
   "category": "games",
   "link": "https://store.steampowered.com/app/518790/",
@@ -2077,7 +2077,7 @@
    "game": "theHunter: Call of the Wild™",
    "pct": 85,
    "old": "415₴",
-   "new": "Free",
+   "new": "62₴",
    "store": "Steam",
    "rank_sales": 85,
    "rank_play": null
@@ -2477,27 +2477,141 @@
   "fails": 0
  },
  {
-  "id": "c8bcf3b8bbf9",
+  "id": "70d47ec830cf",
   "title": {
-   "uk": "Visit Košice — афіша подій та дешевих днів у місті",
-   "ru": "Visit Košice — афиша событий и выгодных дней в городе",
-   "en": "Visit Košice — city events & 1 € gallery days",
-   "sk": "Visit Košice — aktuálne podujatia v meste"
+   "uk": "Spisopriatelia/ Literárny klub — покращ свої тексти",
+   "ru": "Spisopriatelia/ Literárny klub — прокачай свои тексты",
+   "en": "Spisopriatelia/ Literárny klub — improve your writing",
+   "sk": "Spisopriatelia/ Literárny klub — vylepši svoje texty"
   },
   "text": {
-   "uk": "Офіційна афіша подій у Кошице на кожен тиждень: концерти, ярмарки, виставки та акції на кшталт входу у Východoslovenská galéria (Hlavná 27) за 1 € у першу середу місяця. Перевіряй перед вихідними, щоб обрати, куди сходити.",
-   "ru": "Официальная афиша событий Кошице на каждую неделю: концерты, маркеты, выставки и акции вроде входа в Východoslovenská galéria (Hlavná 27) за 1 € в первую среду месяца. Заглядывай перед выходными, чтобы выбрать планы.",
-   "en": "Košice's official weekly event calendar with concerts, markets, exhibitions, and deals like 1 € entry to Východoslovenská galéria (Hlavná 27) on the first Wednesday of the month. Check it before the weekend for ideas.",
-   "sk": "Oficiálny prehľad podujatí v Košiciach na každý týždeň: koncerty, trhy, výstavy aj akcie ako vstup do Východoslovenskej galérie (Hlavná 27) za 1 € prvú stredu v mesiaci. Mrkni pred víkendom, kam vyraziť."
+   "uk": "Заходь на літературний клуб 1 грудня о 17:00 у Divadlo Na Peróne. Вхід безкоштовний, просто приходь ділитися своїми текстами.",
+   "ru": "Загляни на литературный клуб 1 декабря в 17:00 в Divadlo Na Peróne. Вход бесплатный, просто приходи делиться своими текстами.",
+   "en": "Join the literary club on December 1st at 17:00 at Divadlo Na Peróne. Entry is free, just come and share your texts.",
+   "sk": "Príď na literárny klub 1. decembra o 17:00 do Divadla Na Peróne. Vstup je voľný, stačí prísť a zdieľať svoje texty."
   },
   "category": "events",
-  "link": "https://visitkosice.org/podujatia/kategorie/aktualne-podujatia",
-  "source": "manual",
+  "link": "https://visitkosice.org/podujatia/spisopriatelia-literarny-klub-QxAVUZmqM7",
+  "source": "visitkosice",
   "found_at": "2026-11-30",
-  "approved_at": "2026-11-30",
-  "expires_at": null,
-  "score": 92,
-  "status": "active",
-  "fails": 0
+  "expires_at": "2026-12-01",
+  "score": 90,
+  "worth": "Vstup voľný",
+  "status": "pending"
+ },
+ {
+  "id": "fbbb994f9daf",
+  "title": {
+   "uk": "Predvianočný koncert piesní bratov NEDVĚDOVCOV — різдвяний настрій",
+   "ru": "Predvianočný koncert piesní bratov NEDVĚDOVCOV — рождественский настрой",
+   "en": "Predvianočný koncert piesní bratov NEDVĚDOVCOV — Christmas vibes",
+   "sk": "Predvianočný koncert piesní bratov NEDVĚDOVCOV — vianočná atmosféra"
+  },
+  "text": {
+   "uk": "Заходь на концерт 1 грудня о 18:00 на ярмарку біля OC Galéria. Дізнавайся про ціну в організаторів та приходь.",
+   "ru": "Загляни на концерт 1 декабря в 18:00 на ярмарке у OC Galéria. Уточни цену у организаторов и приходи.",
+   "en": "Check out the concert on December 1st at 6 PM at the OC Galéria Christmas market. Ask the organizers about the price and join in.",
+   "sk": "Choď na koncert 1. decembra o 18:00 na vianočné trhy pred OC Galéria. Cena je u organizátora, tak sa opýtaj a príď."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/predvianocny-koncert-piesni-bratov-nedvedovcov",
+  "source": "visitkosice",
+  "found_at": "2026-11-30",
+  "expires_at": "2026-12-01",
+  "score": 88,
+  "worth": "Info u organizátora",
+  "status": "pending"
+ },
+ {
+  "id": "e5c0da669db8",
+  "title": {
+   "uk": "Kino Debut — студентське кіно за донат",
+   "ru": "Kino Debut — студенческое кино за донат",
+   "en": "Kino Debut — student films for donation",
+   "sk": "Kino Debut — študentské filmy za dobrovoľné vstupné"
+  },
+  "text": {
+   "uk": "Дивись незалежні та студентські фільми 1 грудня о 18:00 у Kino Úsmev. Вхід за донатом, просто приходь і підтримуй молодих авторів.",
+   "ru": "Смотри независимое и студенческое кино 1 декабря в 18:00 в Kino Úsmev. Вход за донат, просто приходи и поддержи молодых авторов.",
+   "en": "Watch independent and student films on December 1st at 18:00 in Kino Úsmev. Entry is by donation, just come and support young filmmakers.",
+   "sk": "Príď si pozrieť nezávislé a študentské filmy 1. decembra o 18:00 do kina Kino Úsmev. Vstupné je dobrovoľné, stačí prísť a podporiť mladých autorov."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/kino-debut",
+  "source": "visitkosice",
+  "found_at": "2026-11-30",
+  "expires_at": "2026-12-01",
+  "score": 90,
+  "worth": "Dobrovoľné vstupné",
+  "status": "pending"
+ },
+ {
+  "id": "9f16b05be7ea",
+  "title": {
+   "uk": "Prvá streda v mesiaci — вхід за 1 €",
+   "ru": "Prvá streda v mesiaci — вход за 1 €",
+   "en": "Prvá streda v mesiaci — entry for 1 €",
+   "sk": "Prvá streda v mesiaci — vstup za 1 €"
+  },
+  "text": {
+   "uk": "Заходь у Východoslovenská galéria 2 грудня з 11:00 до 19:00. Плати лише 1 € та надихайся мистецтвом.",
+   "ru": "Заходи в Východoslovenská galéria 2 декабря с 11:00 до 19:00. Плати всего 1 € и вдохновляйся искусством.",
+   "en": "Visit Východoslovenská galéria on December 2nd from 11:00 to 19:00. Just pay 1 € and enjoy the art.",
+   "sk": "Choď do Východoslovenská galéria 2. decembra od 11:00 do 19:00. Zaplač symbolické 1 € a nechaj sa inšpirovať."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/prva-streda-v-mesiaci-za-euro",
+  "source": "visitkosice",
+  "found_at": "2026-11-30",
+  "expires_at": "2026-12-02",
+  "score": 90,
+  "worth": "1 EUR",
+  "status": "pending"
+ },
+ {
+  "id": "d24bd5231991",
+  "title": {
+   "uk": "Večerná kresba v múzeu — малюй з професіоналом",
+   "ru": "Večerná kresba v múzeu — рисуй с профессионалом",
+   "en": "Večerná kresba v múzeu — draw with a pro",
+   "sk": "Večerná kresba v múzeu — kresli s profesionálom"
+  },
+  "text": {
+   "uk": "Зазирай на вечірній малюнок 2 грудня о 17:00 у Múzeum Vojtecha Löfflera. Вхід коштує 5 €, матеріали тобі дадуть на місці.",
+   "ru": "Загляни на вечерний рисунок 2 декабря в 17:00 в Múzeum Vojtecha Löfflera. Вход стоит 5 €, материалы тебе выдадут на месте.",
+   "en": "Check out the evening drawing on December 2 at 17:00 at Múzeum Vojtecha Löfflera. It costs 5 €, and materials are provided.",
+   "sk": "Príď na večernú kresbu 2. decembra o 17:00 do Múzea Vojtecha Löfflera. Vstup stojí 5 €, materiál ti poskytne múzeum."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/vecerna-kresba-v-muzeu-RynPpP8FAW",
+  "source": "visitkosice",
+  "found_at": "2026-11-30",
+  "expires_at": "2026-12-02",
+  "score": 88,
+  "worth": "5 EUR",
+  "status": "pending"
+ },
+ {
+  "id": "4c8ab726b901",
+  "title": {
+   "uk": "European Cinema Night: Daj mi tvoje meno — кіно безкоштовно",
+   "ru": "European Cinema Night: Daj mi tvoje meno — кино бесплатно",
+   "en": "European Cinema Night: Daj mi tvoje meno — free movie night",
+   "sk": "European Cinema Night: Daj mi tvoje meno — kino zadarmo"
+  },
+  "text": {
+   "uk": "Дивись фільм та спілкуйся з режисером 2 грудня о 18:30 у Kino Úsmev. Вхід вільний, просто забронюй квиток за 0 €.",
+   "ru": "Смотри фильм и общайся с режиссером 2 декабря в 18:30 в Kino Úsmev. Вход бесплатный, просто забронируй билет за 0 €.",
+   "en": "Watch the movie and meet the director on December 2 at 18:30 in Kino Úsmev. Admission is free, just book your 0 € ticket.",
+   "sk": "Pozri si film a pokecaj s režisérom 2. decembra o 18:30 v Kino Úsmev. Vstup je zadarmo, stačí si rezervovať nulovú lístku."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/european-cinema-night-daj-mi-tvoje-meno",
+  "source": "visitkosice",
+  "found_at": "2026-11-30",
+  "expires_at": "2026-12-02",
+  "score": 90,
+  "worth": "Vstup voľný",
+  "status": "pending"
  }
 ]
