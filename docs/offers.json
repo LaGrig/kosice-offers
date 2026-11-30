@@ -2139,5 +2139,350 @@
   "miss_p": 0,
   "fails": 0,
   "miss": 0
+ },
+ {
+  "id": "c2520c5e256c",
+  "title": {
+   "uk": "BILLA — тижневі знижки та бонуси на продукти",
+   "ru": "BILLA — еженедельные скидки и бонусы на продукты",
+   "en": "BILLA — weekly grocery deals & bonus discounts",
+   "sk": "BILLA — týždenné zľavy a akcie na potraviny"
+  },
+  "text": {
+   "uk": "Перевіряй свіжі акції тижня в BILLA перед закупівлею — на базові продукти, випічку й напої регулярно бувають гарні знижки. Оформи безкоштовну картку BILLA Bonus у додатку, щоб брати спецціни на касі.",
+   "ru": "Проверяй свежие акции недели в BILLA перед походом за продуктами — на базовые товары, выпечку и напитки часто бывают хорошие скидки. Заведи бесплатную карту BILLA Bonus в приложении, чтобы забирать акционные цены на кассе.",
+   "en": "Check BILLA's weekly deals before your grocery run for regular discounts on everyday food, bakery items, and drinks. Activate a free BILLA Bonus card in the app to unlock member prices at checkout.",
+   "sk": "Pozri si aktuálne týždenné akcie v BILLE pred nákupom — na základné potraviny, pečivo a nápoje sú pravidelne fajn zľavy. Aktivuj si bezplatnú kartu BILLA Bonus v aplikácii a využi klubové ceny pri pokladni."
+  },
+  "category": "food",
+  "link": "https://www.billa.sk/letaky-a-akcie",
+  "source": "manual",
+  "found_at": "2026-11-30",
+  "approved_at": "2026-11-30",
+  "expires_at": null,
+  "score": 92,
+  "status": "active"
+ },
+ {
+  "id": "f7c7013f3926",
+  "title": {
+   "uk": "GitHub Student Pack — Pro та Copilot безкоштовно",
+   "ru": "GitHub Student Pack — Pro и Copilot бесплатно",
+   "en": "GitHub Student Pack — free Pro & Copilot",
+   "sk": "GitHub Student Pack — Pro a Copilot zadarmo"
+  },
+  "text": {
+   "uk": "Для студентів GitHub відкриває безкоштовний GitHub Pro, Copilot і десятки корисних сервісів, доменів та хмарних кредитів. Просто підтверди статус через університетську пошту або фото ISIC на сайті.",
+   "ru": "Для студентов GitHub открывает бесплатный GitHub Pro, Copilot и десятки полезных сервисов, доменов и облачных кредитов. Просто подтверди статус через вузовскую почту или фото ISIC на сайте.",
+   "en": "GitHub gives students free GitHub Pro, Copilot, and dozens of developer tools, domains, and cloud credits. Just verify your student status with your university email or ISIC card on the site.",
+   "sk": "GitHub dáva študentom zadarmo GitHub Pro, Copilot a desiatky vývojárskych nástrojov, domén aj cloudových kreditov. Stačí potvrdiť status cez univerzitný e-mail alebo ISIC na webe."
+  },
+  "category": "it_soft",
+  "link": "https://education.github.com/pack",
+  "source": "manual",
+  "found_at": "2026-11-30",
+  "approved_at": "2026-11-30",
+  "expires_at": null,
+  "score": 92,
+  "status": "active"
+ },
+ {
+  "id": "8c7821749ec1",
+  "title": {
+   "uk": "JetBrains — усі IDE безкоштовно на час навчання",
+   "ru": "JetBrains — все IDE бесплатно на время учёбы",
+   "en": "JetBrains — all IDEs free while you study",
+   "sk": "JetBrains — všetky IDE zadarmo počas štúdia"
+  },
+  "text": {
+   "uk": "IntelliJ IDEA, PyCharm, WebStorm, CLion та інші професійні середовища JetBrains можна використовувати повністю безкоштовно, поки ти навчаєшся. Оформи ліцензію за хвилину через вузівську пошту або ISIC.",
+   "ru": "IntelliJ IDEA, PyCharm, WebStorm, CLion и другие профессиональные IDE JetBrains доступны полностью бесплатно на всё время учёбы. Оформи лицензию за минуту через университетскую почту или ISIC.",
+   "en": "Use IntelliJ IDEA, PyCharm, WebStorm, CLion, and other pro JetBrains IDEs completely free while you are a student. Apply in a minute using your university email or ISIC card.",
+   "sk": "IntelliJ IDEA, PyCharm, WebStorm, CLion a ďalšie profesionálne IDE od JetBrains máš úplne zadarmo počas celého štúdia. Stačí si aktivovať licenciu cez školský e-mail alebo ISIC."
+  },
+  "category": "it_soft",
+  "link": "https://www.jetbrains.com/academy/student-pack/",
+  "source": "manual",
+  "found_at": "2026-11-30",
+  "approved_at": "2026-11-30",
+  "expires_at": null,
+  "score": 92,
+  "status": "active"
+ },
+ {
+  "id": "dec84b23c0a6",
+  "title": {
+   "uk": "Spotify Premium Student — музика за 3,99 €/міс",
+   "ru": "Spotify Premium Student — музыка за 3,99 €/мес",
+   "en": "Spotify Premium Student — music for 3.99 €/month",
+   "sk": "Spotify Premium Student — hudba za 3,99 €/mesiac"
+  },
+  "text": {
+   "uk": "Слухай музику й подкасти без реклами та офлайн у Словаччині всього за 3,99 € на місяць — майже вдвічі дешевше за звичайний тариф. Підтверди навчання в університеті прямо на сторінці Spotify і скасуй будь-коли.",
+   "ru": "Слушай музыку и подкасты без рекламы и офлайн в Словакии всего за 3,99 € в месяц — почти вдвое дешевле обычного тарифа. Подтверди учёбу в вузе прямо на странице Spotify, отменить можно в любой момент.",
+   "en": "Stream music and podcasts ad-free and offline in Slovakia for just 3.99 € a month — nearly half the regular price. Verify your university enrollment on Spotify and cancel anytime.",
+   "sk": "Počúvaj hudbu a podcasty bez reklám aj offline na Slovensku len za 3,99 € mesačne — takmer za polovicu bežnej ceny. Over si štúdium priamo na stránke Spotify, zrušiť to môžeš kedykoľvek."
+  },
+  "category": "it_soft",
+  "link": "https://www.spotify.com/sk-sk/student/",
+  "source": "manual",
+  "found_at": "2026-11-30",
+  "approved_at": "2026-11-30",
+  "expires_at": null,
+  "score": 92,
+  "status": "active"
+ },
+ {
+  "id": "efe02d10efd5",
+  "title": {
+   "uk": "Figma Education — Professional безкоштовно",
+   "ru": "Figma Education — тариф Professional бесплатно",
+   "en": "Figma Education — free Professional plan",
+   "sk": "Figma Education — plán Professional zadarmo"
+  },
+  "text": {
+   "uk": "Отримай безкоштовний доступ до Figma Professional і FigJam без обмежень на кількість файлів і сторінок — супер для проєктів, презентацій та дизайну. Просто заповни коротку форму верифікації студента за посиланням.",
+   "ru": "Получи бесплатный доступ к Figma Professional и FigJam без ограничений на файлы и страницы — удобно для курсовых, презентаций и дизайна. Просто пройди короткую верификацию студента по ссылке.",
+   "en": "Get free access to Figma Professional and FigJam with unlimited files and pages — great for coursework, slides, and design projects. Just complete the quick student verification form via the link.",
+   "sk": "Získaj bezplatný prístup k Figma Professional a FigJam bez limitov na súbory a stránky — super na projekty, prezentácie aj dizajn. Stačí vyplniť krátke overenie študenta na odkaze."
+  },
+  "category": "it_soft",
+  "link": "https://www.figma.com/education/",
+  "source": "manual",
+  "found_at": "2026-11-30",
+  "approved_at": "2026-11-30",
+  "expires_at": null,
+  "score": 92,
+  "status": "active"
+ },
+ {
+  "id": "ecf01ccb5b9a",
+  "title": {
+   "uk": "Notion Education — план Plus безкоштовно",
+   "ru": "Notion Education — план Plus бесплатно",
+   "en": "Notion Education — free Plus plan",
+   "sk": "Notion Education — plán Plus zadarmo"
+  },
+  "text": {
+   "uk": "Тримай усі конспекти, дедлайни й матеріали до сесії в одному місці на тарифі Notion Plus абсолютно безкоштовно. Зареєструйся або зміни пошту в акаунті на університетську — план активується автоматично.",
+   "ru": "Держи все конспекты, дедлайны и материалы к сессии в одном месте на тарифе Notion Plus совершенно бесплатно. Зарегистрируйся или смени почту в аккаунте на вузовскую — план подключится автоматически.",
+   "en": "Keep all your lecture notes, deadlines, and exam prep organized with Notion Plus completely free. Sign up or switch your account email to your university address to unlock the Education plan.",
+   "sk": "Maj všetky poznámky, termíny a materiály na skúšky pokope v pláne Notion Plus úplne zadarmo. Zaregistruj sa alebo si v účte zmeň e-mail na univerzitný a plán sa aktivuje."
+  },
+  "category": "it_soft",
+  "link": "https://www.notion.com/product/notion-for-education",
+  "source": "manual",
+  "found_at": "2026-11-30",
+  "approved_at": "2026-11-30",
+  "expires_at": null,
+  "score": 92,
+  "status": "active"
+ },
+ {
+  "id": "cb47031f0ab9",
+  "title": {
+   "uk": "iStores LAB — студентські знижки на Mac та iPad",
+   "ru": "iStores LAB — студенческие скидки на Mac и iPad",
+   "en": "iStores LAB — student discounts on Mac & iPad",
+   "sk": "iStores LAB — študentské zľavy na Mac a iPad"
+  },
+  "text": {
+   "uk": "Офіційний партнер Apple у Словаччині дає постійні знижки на Mac, iPad та аксесуари для студентів денної форми (18+). Просто зареєструйся в програмі iStores LAB зі своїм чинним ISIC.",
+   "ru": "Официальный партнёр Apple в Словакии даёт постоянные скидки на Mac, iPad и аксессуары для студентов очной формы (18+). Просто зарегистрируйся в программе iStores LAB со своим действующим ISIC.",
+   "en": "Slovakia's official Apple partner offers ongoing discounts on Macs, iPads, and accessories for full-time university students (18+). Just register in the iStores LAB program with your valid ISIC card.",
+   "sk": "Oficiálny partner Apple na Slovensku ponúka zľavy na Mac, iPad a príslušenstvo pre denných vysokoškolákov (18+). Stačí sa zaregistrovať do programu iStores LAB s platným ISIC-om."
+  },
+  "category": "it_soft",
+  "link": "https://www.istores.sk/lab",
+  "source": "manual",
+  "found_at": "2026-11-30",
+  "approved_at": "2026-11-30",
+  "expires_at": null,
+  "score": 92,
+  "status": "active"
+ },
+ {
+  "id": "1fcda0d7a26e",
+  "title": {
+   "uk": "ZSSK — безкоштовні потяги по Словаччині",
+   "ru": "ZSSK — бесплатные поезда по Словакии",
+   "en": "ZSSK — free train travel across Slovakia",
+   "sk": "ZSSK — vlaky po Slovensku zadarmo pre študentov"
+  },
+  "text": {
+   "uk": "Студенти денної форми до 26 років можуть їздити потягами ZSSK по всій Словаччині зі знижкою 100% — від Кошице до Татр чи Братислави. Оформи реєстрацію онлайн або в касі на вокзалі з ISIC чи довідкою з вишу.",
+   "ru": "Студенты очной формы до 26 лет могут ездить на поездах ZSSK по всей Словакии со скидкой 100% — от Кошице до Татр или Братиславы. Пройди регистрацию онлайн или в кассе на вокзале с ISIC либо справкой из вуза.",
+   "en": "Full-time students under 26 can ride ZSSK trains across Slovakia with a 100% fare discount — from Košice to the Tatras or Bratislava. Register online or at the station ticket desk with your ISIC or enrollment confirmation.",
+   "sk": "Denní študenti do 26 rokov môžu cestovať vlakmi ZSSK po celom Slovensku so 100 % zľavou — z Košíc do Tatier aj Bratislavy. Zaregistruj sa online alebo v pokladnici na stanici s ISIC-om či potvrdením o návšteve školy."
+  },
+  "category": "services",
+  "link": "https://www.zssk.sk/bezplatna-preprava/studenti/",
+  "source": "manual",
+  "found_at": "2026-11-30",
+  "approved_at": "2026-11-30",
+  "expires_at": null,
+  "score": 92,
+  "status": "active"
+ },
+ {
+  "id": "aa2e9d886852",
+  "title": {
+   "uk": "Slovenská sporiteľňa — студентський рахунок за 0 €",
+   "ru": "Slovenská sporiteľňa — студенческий счёт за 0 €",
+   "en": "Slovenská sporiteľňa — free student bank account",
+   "sk": "Slovenská sporiteľňa — SPACE účet pre študentov za 0 €"
+  },
+  "text": {
+   "uk": "Повноцінний словацький банківський рахунок без щомісячної комісії для всіх від 15 до 26 років із зручним додатком George. Відкривається прямо з телефона або у відділенні в Кошице за кілька хвилин.",
+   "ru": "Полноценный словацкий банковский счёт без ежемесячной комиссии для всех от 15 до 26 лет с удобным приложением George. Открывается прямо с телефона или в отделении в Кошице за пару минут.",
+   "en": "Get a full Slovak bank account with zero monthly fees for anyone aged 15 to 26, managed through the George app. Open it right from your phone or at a Košice branch in just a few minutes.",
+   "sk": "Plnohodnotný bankový účet bez mesačného poplatku pre všetkých od 15 do 26 rokov s appkou George. Otvoríš si ho cez mobil za pár minút alebo na pobočke v Košiciach."
+  },
+  "category": "services",
+  "link": "https://www.slsp.sk/sk/ludia/ucty/space-ucet-pre-studentov",
+  "source": "manual",
+  "found_at": "2026-11-30",
+  "approved_at": "2026-11-30",
+  "expires_at": null,
+  "score": 92,
+  "status": "active"
+ },
+ {
+  "id": "d33512bebc5a",
+  "title": {
+   "uk": "ANTIK SmartWay — міські велосипеди та самокати в Кошице",
+   "ru": "ANTIK SmartWay — городские велосипеды и самокаты в Кошице",
+   "en": "ANTIK SmartWay — bike & scooter sharing in Košice",
+   "sk": "ANTIK SmartWay — zdieľané bicykle a kolobežky v Košiciach"
+  },
+  "text": {
+   "uk": "Зручний прокат міських велосипедів і самокатів по всьому Кошице — швидко доїхати між кампусом, гуртожитком і центром. Завантажуй додаток ANTIK SmartWay, поповнюй баланс і розблоковуй байк по QR-коду.",
+   "ru": "Удобный прокат городских велосипедов и самокатов по всему Кошице — быстро добраться между кампусом, общагой и центром. Ставь приложение ANTIK SmartWay, пополняй баланс и бери байк по QR-коду.",
+   "en": "Handy shared bikes and e-scooters all around Košice for quick rides between campus, dorms, and the center. Download the ANTIK SmartWay app, top up your balance, and unlock via QR code.",
+   "sk": "Šikovné zdieľané bicykle a kolobežky po celých Košiciach na rýchle presuny medzi kampusom, intrákom a centrom. Stiahni si aplikáciu ANTIK SmartWay, dobi kredit a odomkni cez QR kód."
+  },
+  "category": "services",
+  "link": "https://www.antiksmartway.sk/sk",
+  "source": "manual",
+  "found_at": "2026-11-30",
+  "approved_at": "2026-11-30",
+  "expires_at": null,
+  "score": 92,
+  "status": "active"
+ },
+ {
+  "id": "f55f31343b7e",
+  "title": {
+   "uk": "dm active beauty — бали та купони на побут і косметику",
+   "ru": "dm active beauty — баллы и купоны на быт и косметику",
+   "en": "dm active beauty — cashback points & coupons",
+   "sk": "dm active beauty — body a kupóny na drogériu"
+  },
+  "text": {
+   "uk": "Збирай бонусні бали на косметику, гігієну й товари для гуртожитку в dm і списуй їх прямо на касі. Перед покупкою активуй купони на додаткові бали в додатку Mein dm / active beauty.",
+   "ru": "Копи бонусные баллы на косметику, гигиену и бытовую химию в dm и списывай их прямо на кассе. Перед походом в магазин активируй купоны на повышенные баллы в приложении active beauty.",
+   "en": "Earn bonus points on toiletries, cosmetics, and dorm essentials at dm and spend them directly at checkout. Activate extra-point coupons in the active beauty app before you shop.",
+   "sk": "Zbieraj body za kozmetiku, hygienu aj veci na intrák v dm a plať nimi priamo pri pokladni. Pred nákupom si nezabudni aktivovať kupóny na extra body v aplikácii active beauty."
+  },
+  "category": "services",
+  "link": "https://www.mojadm.sk/active-beauty",
+  "source": "manual",
+  "found_at": "2026-11-30",
+  "approved_at": "2026-11-30",
+  "expires_at": null,
+  "score": 92,
+  "status": "active"
+ },
+ {
+  "id": "585250fe2cd1",
+  "title": {
+   "uk": "CINEMAX Košice — студентські квитки в кіно",
+   "ru": "CINEMAX Košice — студенческие билеты в кино",
+   "en": "CINEMAX Košice — student cinema tickets",
+   "sk": "CINEMAX Košice — študentské lístky do kina"
+  },
+  "text": {
+   "uk": "У кінотеатрі CINEMAX у Кошице (OC Optima) діє дешевший студентський тариф для всіх від 13 до 26 років. Просто покажи ISIC або студентський із фото на касі чи вибери студентський квиток онлайн.",
+   "ru": "В кинотеатре CINEMAX в Кошице (OC Optima) действует выгодный студенческий тариф для всех от 13 до 26 лет. Просто покажи ISIC или студенческий с фото на кассе либо выбери студенческий билет онлайн.",
+   "en": "CINEMAX in Košice (OC Optima) offers discounted student movie tickets for everyone aged 13 to 26. Just show your ISIC or student photo ID at the counter or pick the student ticket online.",
+   "sk": "V kine CINEMAX v Košiciach (OC Optima) máš zvýhodnené študentské vstupné pre všetkých od 13 do 26 rokov. Stačí ukázať ISIC alebo študentský preukaz s fotkou pri pokladni alebo zvoliť študentský lístok online."
+  },
+  "category": "places",
+  "link": "https://www.cine-max.sk/ponuka-cinemax/vstupne",
+  "source": "manual",
+  "found_at": "2026-11-30",
+  "approved_at": "2026-11-30",
+  "expires_at": null,
+  "score": 92,
+  "status": "active"
+ },
+ {
+  "id": "4799799dbb0c",
+  "title": {
+   "uk": "Východoslovenské múzeum — квиток для студентів 5 €",
+   "ru": "Východoslovenské múzeum — билет для студентов 5 €",
+   "en": "Východoslovenské múzeum — student entry for 5 €",
+   "sk": "Východoslovenské múzeum — študentský vstup za 5 €"
+  },
+  "text": {
+   "uk": "Для студентів вхід до Східнословацького музею в Кошице коштує 5 € замість 8 €. Чудова ідея на вихідні в центрі — просто візьми з собою ISIC.",
+   "ru": "Для студентов вход в Восточнословацкий музей в Кошице стоит 5 € вместо 8 €. Отличная идея на выходные в центре — просто возьми с собой ISIC.",
+   "en": "Student admission to the East Slovak Museum in Košice is 5 € instead of 8 €. A great weekend plan in the city center — just bring your ISIC card.",
+   "sk": "Pre študentov stojí vstup do Východoslovenského múzea v Košiciach 5 € namiesto 8 €. Fajn tip na víkend v centre — stačí si vziať ISIC."
+  },
+  "category": "places",
+  "link": "https://www.vsmuzeum.sk/cennik/",
+  "source": "manual",
+  "found_at": "2026-11-30",
+  "approved_at": "2026-11-30",
+  "expires_at": null,
+  "score": 92,
+  "status": "active"
+ },
+ {
+  "id": "726ca75f9161",
+  "title": {
+   "uk": "Košické rozprávkové Vianoce 2026 — ярмарок на Hlavná",
+   "ru": "Košické rozprávkové Vianoce 2026 — ярмарка на Hlavná",
+   "en": "Košické rozprávkové Vianoce 2026 — Christmas market",
+   "sk": "Košické rozprávkové Vianoce 2026 — vianočné trhy na Hlavnej"
+  },
+  "text": {
+   "uk": "З 1 по 30 грудня центр Кошице перетворюється на різдвяне містечко з безкоштовними концертами, пуншем і святковою програмою. Заходь на Hlavná ввечері після пар — актуальний розклад дивись за посиланням.",
+   "ru": "С 1 по 30 декабря центр Кошице превращается в рождественский городок с бесплатными концертами, пуншем и праздничной программой. Заглядывай на Hlavná вечером после пар — актуальную афишу смотри по ссылке.",
+   "en": "From December 1 to 30, Košice's Hlavná street hosts the Christmas market with free concerts, warm punch, and festive events. Drop by in the evening after classes and check the program via the link.",
+   "sk": "Od 1. do 30. decembra ožije Hlavná ulica v Košiciach vianočnými trhmi, bezplatnými koncertmi a punčom. Zastav sa večer po prednáškach — aktuálny program nájdeš na odkaze."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/namapke/kosicke-rozpravkove-vianoce-2026",
+  "source": "manual",
+  "found_at": "2026-11-30",
+  "approved_at": "2026-11-30",
+  "expires_at": "2026-12-30",
+  "score": 92,
+  "status": "active"
+ },
+ {
+  "id": "c8bcf3b8bbf9",
+  "title": {
+   "uk": "Visit Košice — афіша подій та дешевих днів у місті",
+   "ru": "Visit Košice — афиша событий и выгодных дней в городе",
+   "en": "Visit Košice — city events & 1 € gallery days",
+   "sk": "Visit Košice — aktuálne podujatia v meste"
+  },
+  "text": {
+   "uk": "Офіційна афіша подій у Кошице на кожен тиждень: концерти, ярмарки, виставки та акції на кшталт входу у Východoslovenská galéria (Hlavná 27) за 1 € у першу середу місяця. Перевіряй перед вихідними, щоб обрати, куди сходити.",
+   "ru": "Официальная афиша событий Кошице на каждую неделю: концерты, маркеты, выставки и акции вроде входа в Východoslovenská galéria (Hlavná 27) за 1 € в первую среду месяца. Заглядывай перед выходными, чтобы выбрать планы.",
+   "en": "Košice's official weekly event calendar with concerts, markets, exhibitions, and deals like 1 € entry to Východoslovenská galéria (Hlavná 27) on the first Wednesday of the month. Check it before the weekend for ideas.",
+   "sk": "Oficiálny prehľad podujatí v Košiciach na každý týždeň: koncerty, trhy, výstavy aj akcie ako vstup do Východoslovenskej galérie (Hlavná 27) za 1 € prvú stredu v mesiaci. Mrkni pred víkendom, kam vyraziť."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/kategorie/aktualne-podujatia",
+  "source": "manual",
+  "found_at": "2026-11-30",
+  "approved_at": "2026-11-30",
+  "expires_at": null,
+  "score": 92,
+  "status": "active"
  }
 ]
