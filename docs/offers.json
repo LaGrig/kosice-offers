@@ -1972,7 +1972,12 @@
    "rank_sales": 26
   },
   "desc": "Genres: Action, Fighting, Adventure, Multiplayer, Single Player. Discover a reborn Mortal Kombat Universe created by the Fire God Liu Kang. Mortal Kombat 1 ushers in a new era of the iconic franchise with a new fighting system, game modes, and fatalities!",
-  "blurb": null,
+  "blurb": {
+   "uk": "Файтинг: б'єшся з суперниками у переродженому всесвіті та використовуєш фаталіті",
+   "ru": "Файтинг: дерешься с противниками в перерожденной вселенной и используешь фаталити",
+   "en": "Fighting: fight opponents in a reborn universe and use fatalities",
+   "sk": "Fighting: biješ sa s súpernikmi v znovenarodenej univerzálnej a používaš fatality"
+  },
   "status": "active",
   "miss_p": 0,
   "fails": 0,
