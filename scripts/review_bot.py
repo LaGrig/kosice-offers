@@ -53,6 +53,121 @@ SYS_ONE = TRANS_RULES + 'Ответь ТОЛЬКО JSON: {"uk": "", "ru": "", "e
 SYS_PAIR = TRANS_RULES + 'Ответь ТОЛЬКО JSON: {"title": {"uk": "", "ru": "", "en": "", "sk": ""}, "text": {"uk": "", "ru": "", "en": "", "sk": ""}}'
 
 STATE = None
+STUDENT_RATE = {}
+STUDENT_TEXTS = {
+    'uk': {
+        'welcome': (
+            '👋 Привіт! Я бот <b>StudHub Košice</b> — збираю перевірені студентські знижки, їдальні, сервіси та події в Кошице.\n\n'
+            '📲 Натискай кнопку нижче, щоб відкрити повний каталог із фільтрами та оцінками студентів.\n'
+            '💡 Знаєш класну знижку або вигідне місце в Кошице? Надішли посилання чи короткий опис прямо сюди — передам редакції!'
+        ),
+        'btn_app': '📲 Відкрити каталог',
+        'btn_ch': '📢 Канал @StudHub_Kosice',
+        'thanks': 'Дякую! Передав твою знахідку редакції 🙌',
+        'too_fast': 'Зачекай хвилинку перед наступною пропозицією 🙏',
+        'daily_limit': 'Сьогодні вже прийняли 5 пропозицій від тебе — дякуємо за активність! Нові зможеш надіслати завтра 🙌',
+        'need_text': 'Надішли, будь ласка, текст або посилання на знижку (можна з описом) 🙌',
+    },
+    'ru': {
+        'welcome': (
+            '👋 Привет! Я бот <b>StudHub Košice</b> — собираю проверенные студенческие скидки, столовые, сервисы и события в Кошице.\n\n'
+            '📲 Нажимай кнопку ниже, чтобы открыть полный каталог с фильтрами и оценками студентов.\n'
+            '💡 Знаешь классную скидку или выгодное место в Кошице? Пришли ссылку или короткое описание прямо сюда — передам редакции!'
+        ),
+        'btn_app': '📲 Открыть каталог',
+        'btn_ch': '📢 Канал @StudHub_Kosice',
+        'thanks': 'Спасибо! Передал твою находку редакции 🙌',
+        'too_fast': 'Подожди минутку перед следующим предложением 🙏',
+        'daily_limit': 'Сегодня уже приняли 5 предложений от тебя — спасибо за активность! Новые сможешь прислать завтра 🙌',
+        'need_text': 'Пришли, пожалуйста, текст или ссылку на скидку (можно с описанием) 🙌',
+    },
+    'en': {
+        'welcome': (
+            '👋 Hi! I am the <b>StudHub Košice</b> bot — collecting verified student discounts, canteens, services, and events in Košice.\n\n'
+            '📲 Tap the button below to open the full catalog with filters and student ratings.\n'
+            '💡 Know a great deal or spot in Košice? Send the link or a short note right here and I will pass it to the editors!'
+        ),
+        'btn_app': '📲 Open catalog',
+        'btn_ch': '📢 Channel @StudHub_Kosice',
+        'thanks': 'Thanks! Passed your tip to the editors 🙌',
+        'too_fast': 'Please wait a minute before sending another tip 🙏',
+        'daily_limit': 'We already received 5 tips from you today — thanks for helping out! You can send more tomorrow 🙌',
+        'need_text': 'Please send a text or link to the deal (with a short note if you like) 🙌',
+    },
+    'sk': {
+        'welcome': (
+            '👋 Ahoj! Som bot <b>StudHub Košice</b> — zbieram overené študentské zľavy, jedálne, služby a podujatia v Košiciach.\n\n'
+            '📲 Klikni na tlačidlo nižšie a otvor si celý katalóg s filtrami a hodnoteniami študentov.\n'
+            '💡 Poznáš super zľavu alebo miesto v Košiciach? Pošli sem odkaz alebo krátky popis a posuniem to redakcii!'
+        ),
+        'btn_app': '📲 Otvoriť katalóg',
+        'btn_ch': '📢 Kanál @StudHub_Kosice',
+        'thanks': 'Vďaka! Posunul som tvoj tip redakcii 🙌',
+        'too_fast': 'Počkaj chvíľu pred ďalším tipom 🙏',
+        'daily_limit': 'Dnes sme od teba prijali už 5 tipov — ďakujeme za aktivitu! Ďalšie môžeš poslať zajtra 🙌',
+        'need_text': 'Pošli prosím text alebo odkaz na zľavu (pokojne s krátkym popisom) 🙌',
+    },
+}
+
+
+def _student_lang(user):
+    code = ((user or {}).get('language_code') or '').lower()
+    if code.startswith('ru'):
+        return 'ru'
+    if code.startswith(('sk', 'cs')):
+        return 'sk'
+    if code.startswith('en'):
+        return 'en'
+    return 'uk'
+
+
+def handle_student_message(msg):
+    """Reply to non-owner private messages with catalog link and forward deal tips."""
+    if (msg.get('chat') or {}).get('type') != 'private':
+        return
+    user = msg.get('from') or {}
+    uid = user.get('id')
+    if not uid:
+        return
+    chat_id = msg['chat']['id']
+    t = STUDENT_TEXTS[_student_lang(user)]
+    app_url = os.environ.get('MINIAPP_LINK') or 'https://t.me/StudhubKosiceBot/StudHub_deals'
+    ch_url = 'https://t.me/' + (os.environ.get('CHANNEL') or '@StudHub_Kosice').lstrip('@')
+    kb = {'inline_keyboard': [
+        [{'text': t['btn_app'], 'url': app_url}],
+        [{'text': t['btn_ch'], 'url': ch_url}],
+    ]}
+    text = (msg.get('text') or msg.get('caption') or '').strip()
+    if text.startswith('/'):
+        send_msg(t['welcome'], kb, chat_id=chat_id)
+        return
+    if not text:
+        send_msg(t['need_text'], kb, chat_id=chat_id)
+        return
+    now = time.time()
+    stamps = [ts for ts in STUDENT_RATE.get(uid, []) if now - ts < 86400]
+    if len(stamps) >= 5:
+        STUDENT_RATE[uid] = stamps
+        send_msg(t['daily_limit'], kb, chat_id=chat_id)
+        return
+    if stamps and now - stamps[-1] < 60:
+        STUDENT_RATE[uid] = stamps
+        send_msg(t['too_fast'], kb, chat_id=chat_id)
+        return
+    stamps.append(now)
+    STUDENT_RATE[uid] = stamps
+    if len(STUDENT_RATE) > 500:
+        for k in [k for k, v in STUDENT_RATE.items() if not v or now - v[-1] >= 86400]:
+            STUDENT_RATE.pop(k, None)
+    full_name = ' '.join(x for x in (user.get('first_name'), user.get('last_name')) if x) or 'Студент'
+    uname = (' · @' + user['username']) if user.get('username') else ''
+    send_msg(
+        f"💡 <b>Предложение от студента</b>\n"
+        f"От: {html.escape(full_name)}{html.escape(uname)} (<code>{uid}</code>)\n\n"
+        f"{html.escape(text[:1500])}",
+        chat_id=OWNER,
+    )
+    send_msg(t['thanks'], kb, chat_id=chat_id)
 
 
 def clear_state():
@@ -560,6 +675,7 @@ def _apply_new_expiry(oid, new_exp, where):
 def handle_message(msg):
     global STATE
     if msg.get('from', {}).get('id') != OWNER:
+        handle_student_message(msg)
         return
     text = (msg.get('text') or '').strip()
     if not text:
@@ -1136,8 +1252,9 @@ def register_commands():
         {'command': 'cancel', 'description': 'Отменить текущее действие'},
     ]
     try:
+        r_def = call('setMyCommands', commands=[{'command': 'start', 'description': 'Відкрити каталог знижок Кошице'}], scope={'type': 'default'})
         r = call('setMyCommands', commands=cmds, scope={'type': 'chat', 'chat_id': OWNER})
-        print('setMyCommands:', r.get('ok'), flush=True)
+        print('setMyCommands:', r_def.get('ok'), r.get('ok'), flush=True)
     except Exception as e:
         print('setMyCommands error:', e, flush=True)
 
