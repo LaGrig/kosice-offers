@@ -129,6 +129,21 @@ def deal_expires(app, cc='ua'):
         print("deal_expires err:", app, e)
     return None
 
+def _fmt_price(cents, formatted, fallback_formatted=''):
+    if re.search(r'\d', formatted or ''):
+        return formatted
+    if cents and cents > 0:
+        n = round(cents / 100)
+        amt = f"{n:,}".replace(',', ' ')
+        if '₴' in (fallback_formatted or ''):
+            return f"{amt}₴"
+        if '€' in (fallback_formatted or ''):
+            return f"{cents / 100:.2f} €".replace('.', ',')
+        if '$' in (fallback_formatted or ''):
+            return f"${cents / 100:.2f}"
+        return str(amt)
+    return formatted or ''
+
 def chart_deals():
     c = CFG.get('deals', {})
     cc = c.get('region', 'ua')
@@ -158,9 +173,10 @@ def chart_deals():
             parts.append('в топ-' + str(rs) + ' по продажам')
         if rp:
             parts.append('в топ-' + str(rp) + ' по онлайну')
+        new_fmt = _fmt_price(p.get('final', 0), p.get('final_formatted', ''), p.get('initial_formatted', ''))
         link = 'https://store.steampowered.com/app/' + str(app) + '/'
         summary = ('Steam: скидка ' + str(p['discount_percent']) + '% на игру ' + name + '. Игра сейчас ' + ' и '.join(parts) + ' в Steam. Цена в '
-                   + country + ' была ' + p.get('initial_formatted', '') + ', стала ' + p.get('final_formatted', '') + '. '
+                   + country + ' была ' + p.get('initial_formatted', '') + ', стала ' + new_fmt + '. '
                    + ('Оценки Steam: ' + str(pct) + '% положительных из ' + str(n) + ' отзывов. ' if n else '') + 'Срок окончания скидки в данных не указан.')
         exp = deal_expires(app, cc)
         time.sleep(1)
@@ -168,7 +184,7 @@ def chart_deals():
                     'expires_at': exp, 'worth': p['initial'] / 100, 'kind': 'deal', 'store': 'Steam', 'steam_app': str(app),
                     'steam_pct': pct, 'steam_reviews': n, 'metacritic': 0, 'saved': (p['initial'] - p['final']) / 100,
                     'chart_rank': min(x for x in (rp, rs) if x), 'desc': desc_of(app),
-                    'deal': {'game': name, 'pct': p['discount_percent'], 'old': p.get('initial_formatted', ''), 'new': p.get('final_formatted', ''), 'store': 'Steam', 'rank_sales': rs, 'rank_play': rp}})
+                    'deal': {'game': name, 'pct': p['discount_percent'], 'old': p.get('initial_formatted', ''), 'new': new_fmt, 'store': 'Steam', 'rank_sales': rs, 'rank_play': rp}})
     out.sort(key=lambda x: x['chart_rank'])
     return out
 

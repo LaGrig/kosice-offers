@@ -56,28 +56,41 @@ def _clean_title(name):
     s = re.sub(r'\s*[-–:]?\s*\(?\b(standard|digital|definitive|deluxe|complete|ultimate|gold|premium)\s+edition\)?\s*$', '', s, flags=re.I)
     return ' '.join(s.split())
 
+def _title_tokens(name):
+    toks = re.findall(r'[a-z0-9]+', (name or '').lower())
+    return [t for t in toks if t not in ('the', 'of', 'and', 'a')]
+
 def steam_desc_by_name(game):
     q = _clean_title(game)
     if not q:
         return ''
+    q_norm = re.sub(r'[^a-z0-9]+', '', q.lower())
+    q_toks = _title_tokens(q)
     try:
         r = requests.get('https://store.steampowered.com/search/results/',
                          params={'term': q, 'json': 1}, headers=UA, timeout=15)
         if r.status_code != 200:
             return ''
         items = (r.json() or {}).get('items') or []
-        app = None
+        best = None
         for it in items:
-            nm = (it.get('name') or '').lower()
-            if 'demo' in nm or 'soundtrack' in nm:
+            nm_raw = _clean_title(it.get('name') or '')
+            nm = nm_raw.lower()
+            if any(w in nm and w not in q.lower() for w in ('demo', 'soundtrack', 'dlc', 'bundle')):
+                continue
+            nm_norm = re.sub(r'[^a-z0-9]+', '', nm)
+            nm_toks = _title_tokens(nm_raw)
+            exact = bool(q_norm and q_norm == nm_norm)
+            subset = bool(q_toks and set(q_toks).issubset(set(nm_toks)) and len(nm_toks) <= len(q_toks) + 3)
+            if not (exact or subset):
                 continue
             m = re.search(r'/apps?/(\d+)/', it.get('logo') or '')
-            if m:
-                app = m.group(1)
-                break
-        if not app:
-            m = re.search(r'/apps?/(\d+)/', r.text)
-            app = m.group(1) if m else None
+            if not m:
+                continue
+            cand = (0 if exact else 1, len(nm_toks), m.group(1))
+            if best is None or cand < best:
+                best = cand
+        app = best[2] if best else None
         if not app:
             return ''
         d = requests.get('https://store.steampowered.com/api/appdetails',

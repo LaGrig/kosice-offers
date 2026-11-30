@@ -33,10 +33,10 @@ def when(o):
 
 def hook(text):
     text = ' '.join(text.split())
-    if len(text) <= 160:
+    if len(text) <= 260:
         return text
     cut = text.find('. ')
-    return (text if cut == -1 else text[:cut + 1])[:160]
+    return (text if cut == -1 else text[:cut + 1])[:260]
 
 def name_link(o, name):
     return '<a href="' + html.escape(o['link'], quote=True) + '"><b>' + esc(name) + '</b></a>'

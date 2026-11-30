@@ -7,7 +7,8 @@ from popularity import signals
 from steam_signal import steam_signal, steam_strong
 from textfix import clean_post
 from dealrules import deal_quality_ok
-from dealtext import deal_post
+import re
+from dealtext import deal_post, clean_game
 from blurb import make_blurb
 import api_sources
 from autolog import log_auto_reject
@@ -114,9 +115,14 @@ def main():
             failed.add(item['id'])
         else:
             log_auto_reject(item, why)
+    def _game_key(o):
+        name = (o.get('deal') or {}).get('game') or (o.get('title') or {}).get('en', '')
+        return re.sub(r'[^a-z0-9]+', '', clean_game(name).lower())
+
     def merge(cur):
         have = {o['id'] for o in cur}
         have_food = {domain_of(o['link']) for o in cur if o.get('category') == 'food'}
+        have_game_deals = {_game_key(o) for o in cur if o.get('category') == 'games' and o.get('kind') == 'deal' and _game_key(o)}
         for o in added:
             if o['id'] in have:
                 continue
@@ -125,6 +131,12 @@ def main():
                 if d in have_food:
                     continue
                 have_food.add(d)
+            if o.get('category') == 'games' and o.get('kind') == 'deal':
+                gk = _game_key(o)
+                if gk and gk in have_game_deals:
+                    continue
+                if gk:
+                    have_game_deals.add(gk)
             cur.append(o)
             have.add(o['id'])
     update_offers(merge)
