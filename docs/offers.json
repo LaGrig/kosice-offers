@@ -2477,29 +2477,6 @@
   "fails": 0
  },
  {
-  "id": "70d47ec830cf",
-  "title": {
-   "uk": "Spisopriatelia/ Literárny klub — покращ свої тексти",
-   "ru": "Spisopriatelia/ Literárny klub — прокачай свои тексты",
-   "en": "Spisopriatelia/ Literárny klub — improve your writing",
-   "sk": "Spisopriatelia/ Literárny klub — vylepši svoje texty"
-  },
-  "text": {
-   "uk": "Заходь на літературний клуб 1 грудня о 17:00 у Divadlo Na Peróne. Вхід безкоштовний, просто приходь ділитися своїми текстами.",
-   "ru": "Загляни на литературный клуб 1 декабря в 17:00 в Divadlo Na Peróne. Вход бесплатный, просто приходи делиться своими текстами.",
-   "en": "Join the literary club on December 1st at 17:00 at Divadlo Na Peróne. Entry is free, just come and share your texts.",
-   "sk": "Príď na literárny klub 1. decembra o 17:00 do Divadla Na Peróne. Vstup je voľný, stačí prísť a zdieľať svoje texty."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/spisopriatelia-literarny-klub-QxAVUZmqM7",
-  "source": "visitkosice",
-  "found_at": "2026-11-30",
-  "expires_at": "2026-12-01",
-  "score": 90,
-  "worth": "Vstup voľný",
-  "status": "pending"
- },
- {
   "id": "fbbb994f9daf",
   "title": {
    "uk": "Predvianočný koncert piesní bratov NEDVĚDOVCOV — різдвяний настрій",
