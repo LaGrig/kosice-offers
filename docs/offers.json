@@ -2161,7 +2161,8 @@
   "approved_at": "2026-11-30",
   "expires_at": null,
   "score": 92,
-  "status": "active"
+  "status": "active",
+  "fails": 0
  },
  {
   "id": "f7c7013f3926",
@@ -2184,7 +2185,8 @@
   "approved_at": "2026-11-30",
   "expires_at": null,
   "score": 92,
-  "status": "active"
+  "status": "active",
+  "fails": 0
  },
  {
   "id": "8c7821749ec1",
@@ -2207,7 +2209,8 @@
   "approved_at": "2026-11-30",
   "expires_at": null,
   "score": 92,
-  "status": "active"
+  "status": "active",
+  "fails": 0
  },
  {
   "id": "dec84b23c0a6",
@@ -2230,7 +2233,8 @@
   "approved_at": "2026-11-30",
   "expires_at": null,
   "score": 92,
-  "status": "active"
+  "status": "active",
+  "fails": 0
  },
  {
   "id": "efe02d10efd5",
@@ -2253,7 +2257,8 @@
   "approved_at": "2026-11-30",
   "expires_at": null,
   "score": 92,
-  "status": "active"
+  "status": "active",
+  "fails": 0
  },
  {
   "id": "ecf01ccb5b9a",
@@ -2276,7 +2281,8 @@
   "approved_at": "2026-11-30",
   "expires_at": null,
   "score": 92,
-  "status": "active"
+  "status": "active",
+  "fails": 0
  },
  {
   "id": "cb47031f0ab9",
@@ -2299,7 +2305,8 @@
   "approved_at": "2026-11-30",
   "expires_at": null,
   "score": 92,
-  "status": "active"
+  "status": "active",
+  "fails": 0
  },
  {
   "id": "1fcda0d7a26e",
@@ -2322,7 +2329,8 @@
   "approved_at": "2026-11-30",
   "expires_at": null,
   "score": 92,
-  "status": "active"
+  "status": "active",
+  "fails": 0
  },
  {
   "id": "aa2e9d886852",
@@ -2345,7 +2353,8 @@
   "approved_at": "2026-11-30",
   "expires_at": null,
   "score": 92,
-  "status": "active"
+  "status": "active",
+  "fails": 0
  },
  {
   "id": "d33512bebc5a",
@@ -2368,7 +2377,8 @@
   "approved_at": "2026-11-30",
   "expires_at": null,
   "score": 92,
-  "status": "active"
+  "status": "active",
+  "fails": 0
  },
  {
   "id": "f55f31343b7e",
@@ -2391,7 +2401,8 @@
   "approved_at": "2026-11-30",
   "expires_at": null,
   "score": 92,
-  "status": "active"
+  "status": "active",
+  "fails": 0
  },
  {
   "id": "585250fe2cd1",
@@ -2414,7 +2425,8 @@
   "approved_at": "2026-11-30",
   "expires_at": null,
   "score": 92,
-  "status": "active"
+  "status": "active",
+  "fails": 0
  },
  {
   "id": "4799799dbb0c",
@@ -2437,7 +2449,8 @@
   "approved_at": "2026-11-30",
   "expires_at": null,
   "score": 92,
-  "status": "active"
+  "status": "active",
+  "fails": 0
  },
  {
   "id": "726ca75f9161",
@@ -2460,7 +2473,8 @@
   "approved_at": "2026-11-30",
   "expires_at": "2026-12-30",
   "score": 92,
-  "status": "active"
+  "status": "active",
+  "fails": 0
  },
  {
   "id": "c8bcf3b8bbf9",
@@ -2483,6 +2497,7 @@
   "approved_at": "2026-11-30",
   "expires_at": null,
   "score": 92,
-  "status": "active"
+  "status": "active",
+  "fails": 0
  }
 ]
