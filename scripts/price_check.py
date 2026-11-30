@@ -1,6 +1,6 @@
 import json, re, time
 from common import ROOT, CFG, load_offers, update_offers
-from chartdeals import prices, info, top_played, top_sellers
+from chartdeals import prices, info, top_played, top_sellers, _fmt_price
 from epicdeals import fetch_epic_deals
 from epiccharts import top_sellers_ids
 from dealtext import deal_post
@@ -38,7 +38,7 @@ def steam_refresh(cards, c):
                 name = None
         if not name:
             continue
-        d = {'game': name, 'pct': p['discount_percent'], 'old': p.get('initial_formatted', ''), 'new': p.get('final_formatted', ''), 'store': 'Steam'}
+        d = {'game': name, 'pct': p['discount_percent'], 'old': p.get('initial_formatted', ''), 'new': _fmt_price(p.get('final', 0), p.get('final_formatted', ''), p.get('initial_formatted', '')), 'store': 'Steam'}
         if played is None:
             d['rank_sales'], d['rank_play'] = old.get('rank_sales'), old.get('rank_play')
         else:
