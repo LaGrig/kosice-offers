@@ -1,41 +1,68 @@
 blocked_domains:
-  - isic.sk
-  - zlavomat.sk
-  - zlavadna.sk
-  - bistro.sk
-  - wolt.com
-  - bolt.eu
-  - menucka.sk
-  - obedovat.sk
-  - sme.sk
-  - aktuality.sk
-  - pravda.sk
-  - azet.sk
-  - zoznam.sk
-  - modrykonik.sk
-  - facebook.com
-  - instagram.com
-  - tiktok.com
-  - youtube.com
-  - reddit.com
-  - google.com
-  - maps.google.com
-  - tracxn.com
-  - mapquest.com
-  - akcneletaky.sk
-  - letakomat.sk
-  - letakuj.sk
-  - kupi.sk
-  - dealkosice.sk
-  - tastetown.app
-
+- isic.sk
+- zlavomat.sk
+- zlavadna.sk
+- bistro.sk
+- wolt.com
+- bolt.eu
+- menucka.sk
+- obedovat.sk
+- sme.sk
+- aktuality.sk
+- pravda.sk
+- azet.sk
+- zoznam.sk
+- modrykonik.sk
+- facebook.com
+- instagram.com
+- tiktok.com
+- youtube.com
+- reddit.com
+- google.com
+- maps.google.com
+- tracxn.com
+- mapquest.com
+- akcneletaky.sk
+- letakomat.sk
+- letakuj.sk
+- kupi.sk
+- dealkosice.sk
+- tastetown.app
 categories:
   food:
     one_per_domain: true
     max_add: 8
     queries:
-      - "Košice vysokoškolská jedáleň jedálny lístok ceny TUKE"
-      - "site:upjs.sk študentská jedáleň jedálny lístok cena stravného"
-      - "site:uvlf.sk študentská jedáleň stravovanie"
-      - "Košice študentská zľava jedlo káva burger pizza"
-      - "Košice pizza burger kebab combo akcia zľava objednať"
+    - Košice vysokoškolská jedáleň jedálny lístok ceny TUKE
+    - site:upjs.sk študentská jedáleň jedálny lístok cena stravného
+    - site:uvlf.sk študentská jedáleň stravovanie
+    - Košice študentská zľava jedlo káva burger pizza
+    - Košice pizza burger kebab combo akcia zľava objednať
+  it_soft:
+    one_per_domain: true
+    max_add: 5
+    queries:
+    - Slovensko ISIC zľava notebook elektronika softvér študenti
+    - student developer pack software free university email
+    - Alza OR Nay OR iStores študentská zľava ISIC
+  services:
+    one_per_domain: true
+    max_add: 5
+    queries:
+    - Košice DPMK študentský lístok zľava MHD
+    - Slovensko študentský bankový účet zadarmo ZSSK RegioJet FlixBus ISIC
+    - Košice študentské služby tlač kópia bicykle zľava ISIC
+  places:
+    one_per_domain: true
+    max_add: 5
+    queries:
+    - Košice múzeum galéria študentské vstupné zľava ISIC
+    - Košice kino divadlo študentský lístok zľava ISIC
+    - Košice plaváreň fitness lezenie študentská zľava cenník
+  events:
+    one_per_domain: false
+    max_add: 5
+    queries:
+    - Košice podujatia koncerty festivaly pre študentov aktuálne
+    - site:visitkosice.org podujatia aktuálne Košice
+    - Košice Tabačka Kunsthalle program podujatia

@@ -7,15 +7,19 @@ from dealtext import clean_game
 L = {
     'uk': {'head': 'Знахідки дня', 'subs': ['Забирай, поки діє 👇', 'Що забрати сьогодні 👇', 'Коротко і по ділу 👇'], 'deal': 'Знижка', 'give': 'Роздача', 'free1': 'Безкоштовно',
            'last': 'останній день', 'days': 'ще {n} дн.', 'until': 'до', 'top': 'топ', 'open': '📲 Відкрити застосунок',
+           'footer': '💡 Знаєш класну знижку в Кошице? Надішли її в @StudhubKosiceBot',
            'tag': {'games': ('🎮', 'Гра'), 'food': ('🍔', 'Їжа'), 'events': ('🎟', 'Подія'), 'places': ('📍', 'Місце'), 'jobs': ('💼', 'Підробіток'), 'it_soft': ('💻', 'Софт'), 'services': ('🧾', 'Сервіс'), 'study': ('🎓', 'Навчання'), 'other': ('✨', 'Знахідка')}},
     'ru': {'head': 'Находки дня', 'subs': ['Забирай, пока действует 👇', 'Что забрать сегодня 👇', 'Коротко и по делу 👇'], 'deal': 'Скидка', 'give': 'Раздача', 'free1': 'Бесплатно',
            'last': 'последний день', 'days': 'ещё {n} дн.', 'until': 'до', 'top': 'топ', 'open': '📲 Открыть приложение',
+           'footer': '💡 Знаешь классную скидку в Кошице? Пришли её в @StudhubKosiceBot',
            'tag': {'games': ('🎮', 'Игра'), 'food': ('🍔', 'Еда'), 'events': ('🎟', 'Событие'), 'places': ('📍', 'Место'), 'jobs': ('💼', 'Подработка'), 'it_soft': ('💻', 'Софт'), 'services': ('🧾', 'Сервис'), 'study': ('🎓', 'Учёба'), 'other': ('✨', 'Находка')}},
     'en': {'head': 'Finds of the day', 'subs': ['Grab them while they last 👇', 'What to grab today 👇', 'Short and to the point 👇'], 'deal': 'Deal', 'give': 'Giveaway', 'free1': 'Free',
            'last': 'last day', 'days': '{n} d left', 'until': 'until', 'top': 'top', 'open': '📲 Open the app',
+           'footer': '💡 Know a great student deal in Košice? Send it to @StudhubKosiceBot',
            'tag': {'games': ('🎮', 'Game'), 'food': ('🍔', 'Food'), 'events': ('🎟', 'Event'), 'places': ('📍', 'Place'), 'jobs': ('💼', 'Job'), 'it_soft': ('💻', 'Software'), 'services': ('🧾', 'Service'), 'study': ('🎓', 'Study'), 'other': ('✨', 'Find')}},
     'sk': {'head': 'Objavy dňa', 'subs': ['Chyť ich, kým platia 👇', 'Čo si dnes vziať 👇', 'Stručne a k veci 👇'], 'deal': 'Zľava', 'give': 'Rozdávanie', 'free1': 'Zadarmo',
            'last': 'posledný deň', 'days': 'ešte {n} d.', 'until': 'do', 'top': 'top', 'open': '📲 Otvoriť aplikáciu',
+           'footer': '💡 Poznáš super študentskú zľavu v Košiciach? Pošli ju do @StudhubKosiceBot',
            'tag': {'games': ('🎮', 'Hra'), 'food': ('🍔', 'Jedlo'), 'events': ('🎟', 'Udalosť'), 'places': ('📍', 'Miesto'), 'jobs': ('💼', 'Brigáda'), 'it_soft': ('💻', 'Softvér'), 'services': ('🧾', 'Služba'), 'study': ('🎓', 'Štúdium'), 'other': ('✨', 'Objav')}},
 }
 SENT = ROOT / 'data' / 'digest_sent.json'
@@ -169,11 +173,12 @@ def slug_of(link):
     m = re.search(r'/p/([^/?#]+)', link or '')
     return m.group(1) if m else None
 
-def pick(active, sent, history=None):
-    t = today()
+def pick(active, sent, history=None, for_date=None):
+    t = for_date or today()
     history = history or {}
     day3 = (t - dt.timedelta(days=3)).isoformat()
     size = min(CFG.get('digest_size', 3), 3)
+    cat_prio = {'events': 0, 'food': 1, 'services': 2, 'it_soft': 3, 'places': 4}
 
     def left(o):
         e = o.get('expires_at')
@@ -181,17 +186,21 @@ def pick(active, sent, history=None):
 
     def eligible_rotate(o):
         last = history.get(o['id'])
-        return not last or (t - dt.date.fromisoformat(last)).days >= 5
+        cooldown = 5 if o.get('expires_at') else 21
+        return not last or (t - dt.date.fromisoformat(last)).days >= cooldown
 
     unsent = [o for o in active if o['id'] not in sent and not o.get('no_digest')]
     city_unsent = sorted(
         [o for o in unsent if o.get('category') != 'games' and not o.get('pinned')],
-        key=lambda o: (o.get('expires_at') or '9999', 0 if o.get('category') == 'food' else 1, -o['score']),
+        key=lambda o: (o.get('expires_at') or '9999', cat_prio.get(o.get('category'), 5), -o['score']),
     )
+    city_unsent_ids = {o['id'] for o in city_unsent}
     city_rotate = sorted(
-        [o for o in active if o.get('category') != 'games' and not o.get('pinned') and not o.get('no_digest') and eligible_rotate(o)],
-        key=lambda o: (history.get(o['id'], ''), 0 if o.get('category') == 'food' else 1, -o['score']),
+        [o for o in active if o.get('category') != 'games' and not o.get('pinned') and not o.get('no_digest') and o['id'] not in city_unsent_ids and eligible_rotate(o)],
+        key=lambda o: (history.get(o['id'], ''), cat_prio.get(o.get('category'), 5), -o['score']),
     )
+    city_pool = city_unsent + city_rotate
+
     all_epic = [o for o in active if o['source'] == 'epic-games']
     epic_due = [o for o in all_epic if o['id'] not in sent or left(o) == 1]
     gives = sorted([o for o in unsent if o.get('category') == 'games' and o.get('kind') != 'deal' and o['source'] != 'epic-games' and not o.get('pinned')],
@@ -201,10 +210,26 @@ def pick(active, sent, history=None):
 
     top = []
     used_ids = set()
-    city_first = city_unsent[0] if city_unsent else (city_rotate[0] if city_rotate else None)
-    if city_first and len(top) < size:
-        top.append(city_first)
-        used_ids.add(city_first['id'])
+    used_cats = set()
+    city_target = 1 if (epic_due and gives) else min(2, size)
+
+    for o in city_pool:
+        if len(top) >= city_target:
+            break
+        c = o.get('category')
+        if c not in used_cats:
+            top.append(o)
+            used_ids.add(o['id'])
+            used_cats.add(c)
+
+    if len(top) < city_target:
+        for o in city_pool:
+            if len(top) >= city_target:
+                break
+            if o['id'] not in used_ids:
+                top.append(o)
+                used_ids.add(o['id'])
+
     if epic_due and len(top) < size:
         top.append(all_epic)
         used_ids |= {o['id'] for o in all_epic}
@@ -212,17 +237,26 @@ def pick(active, sent, history=None):
         top.append(gives[0])
         used_ids.add(gives[0]['id'])
 
-    for o in deals + gives[1:] + city_unsent[1:]:
+    for o in deals + gives[1:]:
         if len(top) >= size:
             break
         if o['id'] not in used_ids:
             top.append(o)
             used_ids.add(o['id'])
 
-    # минимум 3: добираем ещё действующими, но уже показанными находками
+    for o in city_pool:
+        if len(top) >= size:
+            break
+        if o['id'] not in used_ids:
+            top.append(o)
+            used_ids.add(o['id'])
+
+    # минимум 3: добираем ещё действующими, но уже показанными находками (не нарушая 21-дневный cooldown)
     if len(top) < size:
-        again = sorted([o for o in active if o['id'] not in used_ids and not o.get('pinned') and not o.get('no_digest') and o['source'] != 'manual'],
-                       key=lambda o: (0 if o.get('category') != 'games' else (1 if o.get('kind') != 'deal' else 2), o.get('chart_rank') or 999))
+        again = sorted(
+            [o for o in active if o['id'] not in used_ids and not o.get('pinned') and not o.get('no_digest') and o['source'] != 'manual' and (o.get('category') == 'games' or eligible_rotate(o))],
+            key=lambda o: (0 if o.get('category') != 'games' else (1 if o.get('kind') != 'deal' else 2), o.get('chart_rank') or 999),
+        )
         for o in again:
             if len(top) >= size:
                 break
@@ -255,7 +289,7 @@ def main():
         print('нечего публиковать')
         return
     ensure_game_blurbs(top, lang)
-    parts = ['🔥 <b>' + tx['head'] + '</b> · ' + short(t) + '\n<i>' + tx['subs'][today().toordinal() % len(tx['subs'])] + '</i>'] + [render_slot(s, lang, tx) for s in top]
+    parts = ['🔥 <b>' + tx['head'] + '</b> · ' + short(t) + '\n<i>' + tx['subs'][today().toordinal() % len(tx['subs'])] + '</i>'] + [render_slot(s, lang, tx) for s in top] + ['<i>' + esc(tx['footer']) + '</i>']
     body = {'chat_id': os.environ.get('DIGEST_CHAT') or os.environ['CHANNEL'], 'text': '\n\n'.join(parts), 'parse_mode': 'HTML',
             'disable_web_page_preview': True, 'reply_markup': {'inline_keyboard': [[{'text': tx['open'], 'url': os.environ['MINIAPP_LINK']}]]}}
     r = requests.post('https://api.telegram.org/bot' + os.environ['BOT_TOKEN'] + '/sendMessage', json=body, timeout=30)
