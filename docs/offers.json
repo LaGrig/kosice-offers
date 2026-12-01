@@ -2279,6 +2279,7 @@
   "expires_at": "2026-12-10",
   "score": 90,
   "worth": "Vstup voľný",
-  "status": "pending"
+  "status": "active",
+  "approved_at": "2026-12-01"
  }
 ]
