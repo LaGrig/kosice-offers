@@ -156,7 +156,7 @@
    "old": "2 552₴",
    "new": "638₴",
    "store": "Steam",
-   "rank_sales": 40,
+   "rank_sales": 35,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Call of Duty®: Black Ops III Zombies Chronicles Edition includes the full base game plus the Zombies Chronicles content expansion.",
@@ -340,7 +340,7 @@
    "old": "1 099₴",
    "new": "197₴",
    "store": "Steam",
-   "rank_sales": 38,
+   "rank_sales": 41,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Cloud Strife, an ex-SOLDIER operative, descends on the mako-powered city of Midgar. The world of the timeless classic FINAL FANTASY VII is reborn, using cutting-edge graphics technology, a new battle system and an additional adventure featuring Yuffie Kisaragi.",
@@ -526,7 +526,7 @@
    "old": "999₴",
    "new": "199₴",
    "store": "Steam",
-   "rank_sales": 15,
+   "rank_sales": 17,
    "rank_play": 60
   },
   "desc": "Genres: Action, Adventure. Embark on the craziest journey of your life in It Takes Two. Invite a friend to join for free with Friend’s Pass and work together across a huge variety of gleefully disruptive gameplay challenges. Winner of GAME OF THE YEAR at the Game Awards 2021.",
@@ -540,51 +540,6 @@
   "miss_p": 0,
   "fails": 0,
   "miss": 0
- },
- {
-  "id": "dc641fb12861",
-  "title": {
-   "uk": "Need for Speed Heat",
-   "ru": "Need for Speed Heat",
-   "en": "Need for Speed Heat",
-   "sk": "Need for Speed Heat"
-  },
-  "text": {
-   "uk": "Need for Speed Heat у Epic Games Store зараз за 100₴ замість 1 999₴. Студентський бюджет скаже дякую 🎮",
-   "ru": "Need for Speed Heat в Epic Games Store сейчас за 100₴ вместо 1 999₴. Студенческий бюджет скажет спасибо 🎮",
-   "en": "Need for Speed Heat on Epic Games Store is 100₴ instead of 1 999₴ right now. Your student budget will thank you 🎮",
-   "sk": "Need for Speed Heat v Epic Games Store je teraz za 100₴ namiesto 1 999₴. Tvoj študentský rozpočet poďakuje 🎮"
-  },
-  "category": "games",
-  "link": "https://store.epicgames.com/p/need-for-speed-heat-ccbf8d",
-  "source": "epic-charts",
-  "found_at": "2026-11-21",
-  "expires_at": "2026-12-01",
-  "score": 90,
-  "worth": 1999.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 58,
-  "deal": {
-   "game": "Need for Speed™ Heat Deluxe Edition",
-   "pct": 95,
-   "old": "1 999₴",
-   "new": "100₴",
-   "store": "Epic Games Store",
-   "rank_sales": 30
-  },
-  "desc": "Genres: Action, Racing, Online Multiplayer, Co-op, Single Player. Hustle by day and risk it all at night in Need for Speed™ Heat, a thrilling race experience that pits you against a city’s rogue police force as you battle your way into street racing’s elite.",
-  "blurb": {
-   "uk": "Гонки: змагаєшся в денних заїздах та тікаєш від поліції в нічних вуличних перегонах",
-   "ru": "Гонки: участвуешь в дневных заездах и уходишь от полиции в ночных уличных гонках",
-   "en": "Racing: compete in daytime events and outrun the police in nighttime street races",
-   "sk": "Prehreplace: súťažíš v denných jazdách a unikáš pred políciou v nočných pouličných pretekoch"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 1
  },
  {
   "id": "043489a1ccc1",
@@ -677,51 +632,6 @@
   "miss_p": 0,
   "fails": 0,
   "miss": 0
- },
- {
-  "id": "d0423bd2fc5a",
-  "title": {
-   "uk": "Battlefield 4",
-   "ru": "Battlefield 4",
-   "en": "Battlefield 4",
-   "sk": "Battlefield 4"
-  },
-  "text": {
-   "uk": "Battlefield 4 у Epic Games Store зараз за 60₴ замість 1 199₴. Саме час додати до бібліотеки 🎮",
-   "ru": "Battlefield 4 в Epic Games Store сейчас за 60₴ вместо 1 199₴. Самое время добавить в библиотеку 🎮",
-   "en": "Battlefield 4 on Epic Games Store is 60₴ instead of 1 199₴ right now. Time to add it to your library 🎮",
-   "sk": "Battlefield 4 v Epic Games Store je teraz za 60₴ namiesto 1 199₴. Čas pridať ju do knižnice 🎮"
-  },
-  "category": "games",
-  "link": "https://store.epicgames.com/p/battlefield-4-412248",
-  "source": "epic-charts",
-  "found_at": "2026-11-22",
-  "expires_at": "2026-12-01",
-  "score": 90,
-  "worth": 1199.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 68,
-  "deal": {
-   "game": "Battlefield 4™ Premium Edition",
-   "pct": 95,
-   "old": "1 199₴",
-   "new": "60₴",
-   "store": "Epic Games Store",
-   "rank_sales": 50
-  },
-  "desc": "Genres: First Person, Shooter, Online Multiplayer, Single Player. Embrace unrivaled destruction in Battlefield 4™. Revel in the glorious chaos of all-out war packed with rewarding, tactical challenges in an interactive environment.",
-  "blurb": {
-   "uk": "Шутер: б'єшся в умовах тотальної війни та руйнуєш усе навколо",
-   "ru": "Шутер: сражаешься в условиях тотальной войны и рушишь всё вокруг",
-   "en": "Shooter: fight in all-out war and destroy everything around you",
-   "sk": "Strieľacia hra: bojuješ v totálnej vojne a ničíš všetko okolo seba"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 1
  },
  {
   "id": "ea404f65ab66",
@@ -984,7 +894,7 @@
    "old": "2 599₴",
    "new": "649₴",
    "store": "Steam",
-   "rank_sales": 6,
+   "rank_sales": 7,
    "rank_play": 12
   },
   "desc": "Genres: Action, Adventure. Arthur Morgan and the Van der Linde Gang are outlaws on the run. With federal agents and bounty hunters massing on their heels, the gang must rob, steal, and fight their way across the rugged heartland in order to survive.",
@@ -1168,7 +1078,7 @@
    "old": "1 475₴",
    "new": "413₴",
    "store": "Steam",
-   "rank_sales": 21,
+   "rank_sales": 22,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Hinako's hometown is engulfed in fog, driving her to fight grotesque monsters and solve eerie puzzles. Uncover the disturbing beauty hidden in terror.",
@@ -1214,7 +1124,7 @@
    "old": "1 315₴",
    "new": "368₴",
    "store": "Steam",
-   "rank_sales": 58,
+   "rank_sales": 63,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Investigating a letter from his late wife, James returns to where they made so many memories - Silent Hill. What he finds is a ghost town, prowled by disturbing monsters and cloaked in deep fog. Confront the monsters, solve puzzles, and search for traces of your wife in this remake of SILENT HILL 2.",
@@ -1260,7 +1170,7 @@
    "old": "1 499₴",
    "new": "299₴",
    "store": "Steam",
-   "rank_sales": 82,
+   "rank_sales": 85,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. In a mad and sublime utopian world, take part in explosive encounters. Adapt your fighting style to each opponent, use your environment and upgrade your equipment to fulfill your mission. If you want to reach the truth, you'll have to pay in blood.",
@@ -1306,7 +1216,7 @@
    "old": "1 399₴",
    "new": "419₴",
    "store": "Steam",
-   "rank_sales": 4,
+   "rank_sales": 5,
    "rank_play": 11
   },
   "desc": "Genres: RPG. Cyberpunk 2077 is an open-world, action-adventure RPG set in the dark future of Night City — a dangerous megalopolis obsessed with power, glamor, and ceaseless body modification.",
@@ -1352,7 +1262,7 @@
    "old": "759₴",
    "new": "189₴",
    "store": "Steam",
-   "rank_sales": 69,
+   "rank_sales": 67,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Take back the city of Tertium from hordes of bloodthirsty foes in this intense and brutal action shooter. Warhammer 40,000: Darktide is the new co-op focused experience from the award-winning team behind the Vermintide series. As Tertium falls, Rejects Will Rise.",
@@ -1398,7 +1308,7 @@
    "old": "415₴",
    "new": "62₴",
    "store": "Steam",
-   "rank_sales": 87,
+   "rank_sales": 91,
    "rank_play": null
   },
   "desc": "Genres: Adventure, Simulation, Sports. Discover an authentic hunting game in a dynamic open world that reacts to your every move. Track prey, face unscripted encounters, and master the hunt alone or with friends.",
@@ -1894,51 +1804,6 @@
   "status": "active",
   "approved_at": "2026-11-30",
   "fails": 0
- },
- {
-  "id": "930233734892",
-  "title": {
-   "uk": "Need for Speed",
-   "ru": "Need for Speed",
-   "en": "Need for Speed",
-   "sk": "Need for Speed"
-  },
-  "text": {
-   "uk": "Need for Speed у Epic Games Store зараз за 104₴ замість 799₴. Студентський бюджет скаже дякую 🎮",
-   "ru": "Need for Speed в Epic Games Store сейчас за 104₴ вместо 799₴. Студенческий бюджет скажет спасибо 🎮",
-   "en": "Need for Speed on Epic Games Store is 104₴ instead of 799₴ right now. Your student budget will thank you 🎮",
-   "sk": "Need for Speed v Epic Games Store je teraz za 104₴ namiesto 799₴. Tvoj študentský rozpočet poďakuje 🎮"
-  },
-  "category": "games",
-  "link": "https://store.epicgames.com/p/need-for-speed-2016-74ce95",
-  "source": "epic-charts",
-  "found_at": "2026-12-01",
-  "expires_at": "2026-12-01",
-  "score": 90,
-  "worth": 799.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 85,
-  "deal": {
-   "game": "Need for Speed™ Deluxe Edition",
-   "pct": 87,
-   "old": "799₴",
-   "new": "104₴",
-   "store": "Epic Games Store",
-   "rank_sales": 76
-  },
-  "desc": "Genres: Action, Simulation, Racing, Online Multiplayer, Co-op, Single Player. Ready to own the streets? Get behind the wheel of iconic cars and floor it through Ventura Bay, a sprawling urban playground.",
-  "blurb": {
-   "uk": "Перегони: керуєш легендарними авто та ганяєш вулицями великого міста",
-   "ru": "Гонки: управляешь легендарными тачками и носишься по улицам большого города",
-   "en": "Racing: drive iconic cars and speed through a sprawling urban playground",
-   "sk": "Prehony: ovládaš legendárne autá atlačíš po uliciach veľkého mesta"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 1
  },
  {
   "id": "770f872d2995",
