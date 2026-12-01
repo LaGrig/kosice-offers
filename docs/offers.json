@@ -1568,56 +1568,6 @@
   "fails": 0
  },
  {
-  "id": "fbbb994f9daf",
-  "title": {
-   "uk": "Predvianočný koncert piesní bratov NEDVĚDOVCOV — різдвяний настрій",
-   "ru": "Predvianočný koncert piesní bratov NEDVĚDOVCOV — рождественский настрой",
-   "en": "Predvianočný koncert piesní bratov NEDVĚDOVCOV — Christmas vibes",
-   "sk": "Predvianočný koncert piesní bratov NEDVĚDOVCOV — vianočná atmosféra"
-  },
-  "text": {
-   "uk": "Заходь на концерт 1 грудня о 18:00 на ярмарку біля OC Galéria. Дізнавайся про ціну в організаторів та приходь.",
-   "ru": "Загляни на концерт 1 декабря в 18:00 на ярмарке у OC Galéria. Уточни цену у организаторов и приходи.",
-   "en": "Check out the concert on December 1st at 6 PM at the OC Galéria Christmas market. Ask the organizers about the price and join in.",
-   "sk": "Choď na koncert 1. decembra o 18:00 na vianočné trhy pred OC Galéria. Cena je u organizátora, tak sa opýtaj a príď."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/predvianocny-koncert-piesni-bratov-nedvedovcov",
-  "source": "visitkosice",
-  "found_at": "2026-11-30",
-  "expires_at": "2026-12-01",
-  "score": 88,
-  "worth": "Info u organizátora",
-  "status": "active",
-  "approved_at": "2026-11-30",
-  "fails": 0
- },
- {
-  "id": "e5c0da669db8",
-  "title": {
-   "uk": "Kino Debut — студентське кіно за донат",
-   "ru": "Kino Debut — студенческое кино за донат",
-   "en": "Kino Debut — student films for donation",
-   "sk": "Kino Debut — študentské filmy za dobrovoľné vstupné"
-  },
-  "text": {
-   "uk": "Дивись незалежні та студентські фільми 1 грудня о 18:00 у Kino Úsmev. Вхід за донатом, просто приходь і підтримуй молодих авторів.",
-   "ru": "Смотри независимое и студенческое кино 1 декабря в 18:00 в Kino Úsmev. Вход за донат, просто приходи и поддержи молодых авторов.",
-   "en": "Watch independent and student films on December 1st at 18:00 in Kino Úsmev. Entry is by donation, just come and support young filmmakers.",
-   "sk": "Príď si pozrieť nezávislé a študentské filmy 1. decembra o 18:00 do kina Kino Úsmev. Vstupné je dobrovoľné, stačí prísť a podporiť mladých autorov."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/kino-debut",
-  "source": "visitkosice",
-  "found_at": "2026-11-30",
-  "expires_at": "2026-12-01",
-  "score": 90,
-  "worth": "Dobrovoľné vstupné",
-  "status": "active",
-  "approved_at": "2026-11-30",
-  "fails": 0
- },
- {
   "id": "9f16b05be7ea",
   "title": {
    "uk": "Prvá streda v mesiaci — вхід за 1 €",
