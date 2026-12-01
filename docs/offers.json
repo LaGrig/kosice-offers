@@ -2232,7 +2232,8 @@
   "score": 90,
   "worth": "Info u organizátora",
   "status": "active",
-  "approved_at": "2026-12-01"
+  "approved_at": "2026-12-01",
+  "fails": 0
  },
  {
   "id": "4eb811949544",
@@ -2256,7 +2257,8 @@
   "score": 90,
   "worth": "Vstup voľný",
   "status": "active",
-  "approved_at": "2026-12-01"
+  "approved_at": "2026-12-01",
+  "fails": 0
  },
  {
   "id": "ab73336bfa17",
@@ -2280,6 +2282,7 @@
   "score": 90,
   "worth": "Vstup voľný",
   "status": "active",
-  "approved_at": "2026-12-01"
+  "approved_at": "2026-12-01",
+  "fails": 0
  }
 ]
