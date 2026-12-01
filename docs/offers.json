@@ -2119,5 +2119,89 @@
   "status": "active",
   "approved_at": "2026-11-30",
   "fails": 0
+ },
+ {
+  "id": "930233734892",
+  "title": {
+   "uk": "Need for Speed",
+   "ru": "Need for Speed",
+   "en": "Need for Speed",
+   "sk": "Need for Speed"
+  },
+  "text": {
+   "uk": "Need for Speed у Epic Games Store зараз за 104₴ замість 799₴. Студентський бюджет скаже дякую 🎮",
+   "ru": "Need for Speed в Epic Games Store сейчас за 104₴ вместо 799₴. Студенческий бюджет скажет спасибо 🎮",
+   "en": "Need for Speed on Epic Games Store is 104₴ instead of 799₴ right now. Your student budget will thank you 🎮",
+   "sk": "Need for Speed v Epic Games Store je teraz za 104₴ namiesto 799₴. Tvoj študentský rozpočet poďakuje 🎮"
+  },
+  "category": "games",
+  "link": "https://store.epicgames.com/p/need-for-speed-2016-74ce95",
+  "source": "epic-charts",
+  "found_at": "2026-12-01",
+  "expires_at": "2026-12-01",
+  "score": 90,
+  "worth": 799.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 85,
+  "deal": {
+   "game": "Need for Speed™ Deluxe Edition",
+   "pct": 87,
+   "old": "799₴",
+   "new": "104₴",
+   "store": "Epic Games Store",
+   "rank_sales": 85
+  },
+  "desc": "Genres: Action, Simulation, Racing, Online Multiplayer, Co-op, Single Player. Ready to own the streets? Get behind the wheel of iconic cars and floor it through Ventura Bay, a sprawling urban playground.",
+  "blurb": {
+   "uk": "Перегони: керуєш легендарними авто та ганяєш вулицями великого міста",
+   "ru": "Гонки: управляешь легендарными тачками и носишься по улицам большого города",
+   "en": "Racing: drive iconic cars and speed through a sprawling urban playground",
+   "sk": "Prehony: ovládaš legendárne autá atlačíš po uliciach veľkého mesta"
+  },
+  "status": "active"
+ },
+ {
+  "id": "d524f52fe006",
+  "title": {
+   "uk": "Remnant II",
+   "ru": "Remnant II",
+   "en": "Remnant II",
+   "sk": "Remnant II"
+  },
+  "text": {
+   "uk": "Remnant II у Epic Games Store зараз за 325₴ замість 1 299₴. Не пропусти 🎮",
+   "ru": "Remnant II в Epic Games Store сейчас за 325₴ вместо 1 299₴. Не пропусти 🎮",
+   "en": "Remnant II on Epic Games Store is 325₴ instead of 1 299₴ right now. Don't miss it 🎮",
+   "sk": "Remnant II v Epic Games Store je teraz za 325₴ namiesto 1 299₴. Nenechaj si ujsť 🎮"
+  },
+  "category": "games",
+  "link": "https://store.epicgames.com/p/remnant-2",
+  "source": "epic-charts",
+  "found_at": "2026-12-01",
+  "expires_at": "2026-12-01",
+  "score": 90,
+  "worth": 1299.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 95,
+  "deal": {
+   "game": "Remnant II®",
+   "pct": 75,
+   "old": "1 299₴",
+   "new": "325₴",
+   "store": "Epic Games Store",
+   "rank_sales": 95
+  },
+  "desc": "Genres: Action, Shooter, Adventure, Controller Support, Co-op, Single Player. Remnant II® pits survivors of humanity against new deadly creatures and god-like bosses across terrifying worlds. Play solo or co-op with two other friends to explore the depths of the unknown to stop an evil from destroying reality itself.",
+  "blurb": {
+   "uk": "Екшен-шутер: досліджуєш невідомі світи та б’єшся з босами, щоб врятувати реальність",
+   "ru": "Экшен-шутер: исследуешь неведомые миры и сражаешься с боссами, чтобы спасти реальность",
+   "en": "Action shooter: explore unknown worlds and fight bosses to save reality",
+   "sk": "Akčný strielač: skúmaš neznáme svety a bojuješ s bossmi, aby si zachránil realitu"
+  },
+  "status": "active"
  }
 ]
