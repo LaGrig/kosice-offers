@@ -2205,5 +2205,74 @@
   },
   "status": "active",
   "miss_p": 0
+ },
+ {
+  "id": "770f872d2995",
+  "title": {
+   "uk": "Stredy v Jazze — вечірка для студентів",
+   "ru": "Stredy v Jazze — тусовка для студентов",
+   "en": "Stredy v Jazze — student party night",
+   "sk": "Stredy v Jazze — studentská párty"
+  },
+  "text": {
+   "uk": "Це музичний вечір 2 грудня о 21:00 у JAZZ Košice. Уточни ціну в організаторів та приходь за своїм welcome shot.",
+   "ru": "Это музыкальный вечер 2 декабря в 21:00 в JAZZ Košice. Уточни цену у организаторов и забирай свой welcome shot.",
+   "en": "It's a music night on December 2nd at 21:00 in JAZZ Košice. Check the price with the organizers and get your welcome shot.",
+   "sk": "Je to hudobný večer 2. decembra o 21:00 v JAZZ Košice. Cena je u organizátora, tak príď na svoj welcome shot."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/stredy-v-jazze-R65w7ncu4r",
+  "source": "visitkosice",
+  "found_at": "2026-12-01",
+  "expires_at": "2026-12-02",
+  "score": 90,
+  "worth": "Info u organizátora",
+  "status": "pending"
+ },
+ {
+  "id": "4eb811949544",
+  "title": {
+   "uk": "STRDVK by DRUMBASS .SK — драм-н-бейс вечірка",
+   "ru": "STRDVK by DRUMBASS .SK — драм-н-бейс вечеринка",
+   "en": "STRDVK by DRUMBASS .SK — drum & bass party",
+   "sk": "STRDVK by DRUMBASS .SK — drum & bass párty"
+  },
+  "text": {
+   "uk": "Залітай на драм-н-бейс вечірку 2 грудня о 21:00 у Tabačka Kulturfabrik. Вхід безкоштовний, просто приходь і відривайся.",
+   "ru": "Залетай на драм-н-бейс вечеринку 2 декабря в 21:00 в Tabačka Kulturfabrik. Вход бесплатный, просто приходи и отрывайся.",
+   "en": "Come to the drum & bass party on December 2nd at 21:00 at Tabačka Kulturfabrik. Entry is free, just show up and enjoy.",
+   "sk": "Príď na drum & bass párty 2. decembra o 21:00 do Tabačka Kulturfabrik. Vstup je voľný, stačí prísť a užiť si to."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/strdvk-by-drumbass-sk-jJeHlAPrIn",
+  "source": "visitkosice",
+  "found_at": "2026-12-01",
+  "expires_at": "2026-12-02",
+  "score": 90,
+  "worth": "Vstup voľný",
+  "status": "pending"
+ },
+ {
+  "id": "ab73336bfa17",
+  "title": {
+   "uk": "Pro Educo — вибір навчання та роботи",
+   "ru": "Pro Educo — выбор учебы и работы",
+   "en": "Pro Educo — choose study and career",
+   "sk": "Pro Educo — výber štúdia a práce"
+  },
+  "text": {
+   "uk": "Це ярмарок освіти 9-10 грудня в Kasárne/Kulturpark. Вхід безкоштовний, приходь шукати університет або роботу.",
+   "ru": "Это ярмарка образования 9-10 декабря в Kasárne/Kulturpark. Вход бесплатный, заходи выбирать вуз или работу.",
+   "en": "It's an education fair on December 9-10 at Kasárne/Kulturpark. Entry is free, come find a university or a job.",
+   "sk": "Je to vzdelávací veľtrh 9. a 10. decembra v Kasárňach/Kulturparku. Vstup je voľný, príď si vybrať školu alebo prácu."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/pro-educo",
+  "source": "visitkosice",
+  "found_at": "2026-12-01",
+  "expires_at": "2026-12-10",
+  "score": 90,
+  "worth": "Vstup voľný",
+  "status": "pending"
  }
 ]
