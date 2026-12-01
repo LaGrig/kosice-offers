@@ -126,144 +126,6 @@
   "fails": 0
  },
  {
-  "id": "e2f6a884fda3",
-  "title": {
-   "uk": "Call of Duty: Black Ops III",
-   "ru": "Call of Duty: Black Ops III",
-   "en": "Call of Duty: Black Ops III",
-   "sk": "Call of Duty: Black Ops III"
-  },
-  "text": {
-   "uk": "Call of Duty: Black Ops III у Steam зараз за 638₴ замість 2 552₴. Гарний момент забрати 🎮",
-   "ru": "Call of Duty: Black Ops III в Steam сейчас за 638₴ вместо 2 552₴. Хороший момент забрать 🎮",
-   "en": "Call of Duty: Black Ops III on Steam is 638₴ instead of 2 552₴ right now. A good moment to grab it 🎮",
-   "sk": "Call of Duty: Black Ops III v Steam je teraz za 638₴ namiesto 2 552₴. Dobrý čas ju chytiť 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/311210/",
-  "source": "steam-chart",
-  "found_at": "2026-11-18",
-  "expires_at": "2026-12-01",
-  "score": 90,
-  "worth": 2552.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 19,
-  "deal": {
-   "game": "Call of Duty®: Black Ops III",
-   "pct": 75,
-   "old": "2 552₴",
-   "new": "638₴",
-   "store": "Steam",
-   "rank_sales": 35,
-   "rank_play": null
-  },
-  "desc": "Genres: Action, Adventure. Call of Duty®: Black Ops III Zombies Chronicles Edition includes the full base game plus the Zombies Chronicles content expansion.",
-  "blurb": {
-   "uk": "Екшен-пригода: проходиш динамічні місії та відбиваєшся від натовпів зомбі",
-   "ru": "Экшен-приключение: проходишь динамичные миссии и отбиваешься от толп зомби",
-   "en": "Action-adventure: complete dynamic missions and fight off hordes of zombies",
-   "sk": "Akčné dobrodružstvo: plníš dynamické misie a bojuješ proti hordám zombiev"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
-  "id": "a476a03e189b",
-  "title": {
-   "uk": "Call of Duty: WWII",
-   "ru": "Call of Duty: WWII",
-   "en": "Call of Duty: WWII",
-   "sk": "Call of Duty: WWII"
-  },
-  "text": {
-   "uk": "Call of Duty: WWII у Steam зараз за 638₴ замість 2 552₴. Саме час додати до бібліотеки 🎮",
-   "ru": "Call of Duty: WWII в Steam сейчас за 638₴ вместо 2 552₴. Самое время добавить в библиотеку 🎮",
-   "en": "Call of Duty: WWII on Steam is 638₴ instead of 2 552₴ right now. Time to add it to your library 🎮",
-   "sk": "Call of Duty: WWII v Steam je teraz za 638₴ namiesto 2 552₴. Čas pridať ju do knižnice 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/476600/",
-  "source": "steam-chart",
-  "found_at": "2026-11-18",
-  "expires_at": "2026-12-01",
-  "score": 90,
-  "worth": 2552.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 91,
-  "deal": {
-   "game": "Call of Duty®: WWII",
-   "pct": 75,
-   "old": "2 552₴",
-   "new": "638₴",
-   "store": "Steam",
-   "rank_sales": null,
-   "rank_play": null
-  },
-  "desc": "Genres: Action. Call of Duty®: WWII - a breathtaking experience that redefines World War II.",
-  "blurb": {
-   "uk": "Екшен: береш участь у запеклих боях часів Другої світової війни",
-   "ru": "Экшен: участвуешь в ожесточенных сражениях времен Второй мировой войны",
-   "en": "Action: fight in the intense battles of World War II",
-   "sk": "Akcia: bojuješ v intenzívnych bitkách Druhej svetovej vojny"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
-  "id": "222efb5c4efc",
-  "title": {
-   "uk": "Call of Duty: Black Ops Cold War",
-   "ru": "Call of Duty: Black Ops Cold War",
-   "en": "Call of Duty: Black Ops Cold War",
-   "sk": "Call of Duty: Black Ops Cold War"
-  },
-  "text": {
-   "uk": "Call of Duty: Black Ops Cold War у Steam зараз за 638₴ замість 2 552₴. Не пропусти 🎮",
-   "ru": "Call of Duty: Black Ops Cold War в Steam сейчас за 638₴ вместо 2 552₴. Не пропусти 🎮",
-   "en": "Call of Duty: Black Ops Cold War on Steam is 638₴ instead of 2 552₴ right now. Don't miss it 🎮",
-   "sk": "Call of Duty: Black Ops Cold War v Steam je teraz za 638₴ namiesto 2 552₴. Nenechaj si ujsť 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/1985810/",
-  "source": "steam-chart",
-  "found_at": "2026-11-18",
-  "expires_at": "2026-12-01",
-  "score": 90,
-  "worth": 2552.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 98,
-  "deal": {
-   "game": "Call of Duty®: Black Ops Cold War",
-   "pct": 75,
-   "old": "2 552₴",
-   "new": "638₴",
-   "store": "Steam",
-   "rank_sales": null,
-   "rank_play": null
-  },
-  "desc": "Genres: Action. Black Ops Cold War, the direct sequel to Call of Duty®: Black Ops, will drop fans into the depths of the Cold War’s volatile geopolitical battle of the early 1980s.",
-  "blurb": {
-   "uk": "Екшен: проходиш через геополітичні сутички часів холодної війни",
-   "ru": "Экшен: участвуешь в геополитических сражениях времен холодной войны",
-   "en": "Action: fight through the volatile geopolitical battles of the cold war",
-   "sk": "Akcia: bojuješ v geopolitických stretiavaniach počas studenej vojny"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
   "id": "eeaa3b922534",
   "title": {
    "uk": "FINAL FANTASY VII REBIRTH",
@@ -294,7 +156,7 @@
    "old": "1 699₴",
    "new": "254₴",
    "store": "Steam",
-   "rank_sales": 26,
+   "rank_sales": 25,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. The Unknown Journey Continues... After escaping the city of Midgar, Cloud and his friends set out on a journey across the planet. New adventures await in a vibrant, expansive world in this standalone entry of the FFVII remake trilogy.",
@@ -526,7 +388,7 @@
    "old": "999₴",
    "new": "199₴",
    "store": "Steam",
-   "rank_sales": 21,
+   "rank_sales": 22,
    "rank_play": 60
   },
   "desc": "Genres: Action, Adventure. Embark on the craziest journey of your life in It Takes Two. Invite a friend to join for free with Friend’s Pass and work together across a huge variety of gleefully disruptive gameplay challenges. Winner of GAME OF THE YEAR at the Game Awards 2021.",
@@ -894,7 +756,7 @@
    "old": "2 599₴",
    "new": "649₴",
    "store": "Steam",
-   "rank_sales": 7,
+   "rank_sales": 8,
    "rank_play": 12
   },
   "desc": "Genres: Action, Adventure. Arthur Morgan and the Van der Linde Gang are outlaws on the run. With federal agents and bounty hunters massing on their heels, the gang must rob, steal, and fight their way across the rugged heartland in order to survive.",
@@ -986,7 +848,7 @@
    "old": "1 599₴",
    "new": "159₴",
    "store": "Steam",
-   "rank_sales": 52,
+   "rank_sales": 50,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Hogwarts Legacy is an immersive, open-world action RPG. Now you can take control of the action and be at the center of your own adventure in the wizarding world.",
@@ -1032,7 +894,7 @@
    "old": "1 559₴",
    "new": "389₴",
    "store": "Steam",
-   "rank_sales": 27,
+   "rank_sales": 29,
    "rank_play": 71
   },
   "desc": "Genres: Action, Adventure, RPG. Embody the superhuman skill and brutality of a Space Marine. Unleash deadly abilities and devastating weaponry to obliterate the relentless Tyranid swarms. Defend the Imperium in spectacular third-person action in solo or multiplayer modes.",
@@ -1078,7 +940,7 @@
    "old": "1 475₴",
    "new": "413₴",
    "store": "Steam",
-   "rank_sales": 22,
+   "rank_sales": 21,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Hinako's hometown is engulfed in fog, driving her to fight grotesque monsters and solve eerie puzzles. Uncover the disturbing beauty hidden in terror.",
@@ -1262,7 +1124,7 @@
    "old": "759₴",
    "new": "189₴",
    "store": "Steam",
-   "rank_sales": 66,
+   "rank_sales": 62,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Take back the city of Tertium from hordes of bloodthirsty foes in this intense and brutal action shooter. Warhammer 40,000: Darktide is the new co-op focused experience from the award-winning team behind the Vermintide series. As Tertium falls, Rejects Will Rise.",
@@ -1308,7 +1170,7 @@
    "old": "415₴",
    "new": "62₴",
    "store": "Steam",
-   "rank_sales": 94,
+   "rank_sales": 99,
    "rank_play": null
   },
   "desc": "Genres: Adventure, Simulation, Sports. Discover an authentic hunting game in a dynamic open world that reacts to your every move. Track prey, face unscripted encounters, and master the hunt alone or with friends.",
