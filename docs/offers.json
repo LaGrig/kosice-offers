@@ -2161,7 +2161,8 @@
    "sk": "Prehony: ovládaš legendárne autá atlačíš po uliciach veľkého mesta"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "d524f52fe006",
@@ -2204,7 +2205,8 @@
    "sk": "Akčný strielač: skúmaš neznáme svety a bojuješ s bossmi, aby si zachránil realitu"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "770f872d2995",
