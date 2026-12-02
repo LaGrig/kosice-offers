@@ -1734,6 +1734,7 @@
    "sk": "Stratégia: zbieraš mince, staváš obrany a obnovuješ svoje kráľovstvo"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  }
 ]
