@@ -126,98 +126,6 @@
   "fails": 0
  },
  {
-  "id": "eeaa3b922534",
-  "title": {
-   "uk": "FINAL FANTASY VII REBIRTH",
-   "ru": "FINAL FANTASY VII REBIRTH",
-   "en": "FINAL FANTASY VII REBIRTH",
-   "sk": "FINAL FANTASY VII REBIRTH"
-  },
-  "text": {
-   "uk": "FINAL FANTASY VII REBIRTH у Steam зараз за 254₴ замість 1 699₴. Саме час додати до бібліотеки 🎮",
-   "ru": "FINAL FANTASY VII REBIRTH в Steam сейчас за 254₴ вместо 1 699₴. Самое время добавить в библиотеку 🎮",
-   "en": "FINAL FANTASY VII REBIRTH on Steam is 254₴ instead of 1 699₴ right now. Time to add it to your library 🎮",
-   "sk": "FINAL FANTASY VII REBIRTH v Steam je teraz za 254₴ namiesto 1 699₴. Čas pridať ju do knižnice 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/2909400/",
-  "source": "steam-chart",
-  "found_at": "2026-11-19",
-  "expires_at": "2026-12-02",
-  "score": 90,
-  "worth": 1699.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 13,
-  "deal": {
-   "game": "FINAL FANTASY VII REBIRTH",
-   "pct": 85,
-   "old": "1 699₴",
-   "new": "254₴",
-   "store": "Steam",
-   "rank_sales": 24,
-   "rank_play": null
-  },
-  "desc": "Genres: Action, Adventure, RPG. The Unknown Journey Continues... After escaping the city of Midgar, Cloud and his friends set out on a journey across the planet. New adventures await in a vibrant, expansive world in this standalone entry of the FFVII remake trilogy.",
-  "blurb": {
-   "uk": "Action-RPG: подорожуєш разом із друзями розлогим світом та шукаєш нові пригоди",
-   "ru": "Экшен-RPG: путешествуешь с друзьями по огромному миру в поисках новых приключений",
-   "en": "Action-RPG: journey across a vibrant world with your friends in search of new adventures",
-   "sk": "Action-RPG: putuješ s priateľmi po rozľahlom svete za novými dobrodrustvami"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
-  "id": "3a0f2b2f96b7",
-  "title": {
-   "uk": "FINAL FANTASY VII REMAKE INTERGRADE",
-   "ru": "FINAL FANTASY VII REMAKE INTERGRADE",
-   "en": "FINAL FANTASY VII REMAKE INTERGRADE",
-   "sk": "FINAL FANTASY VII REMAKE INTERGRADE"
-  },
-  "text": {
-   "uk": "FINAL FANTASY VII REMAKE INTERGRADE у Steam зараз за 197₴ замість 1 099₴. Гарний момент забрати 🎮",
-   "ru": "FINAL FANTASY VII REMAKE INTERGRADE в Steam сейчас за 197₴ вместо 1 099₴. Хороший момент забрать 🎮",
-   "en": "FINAL FANTASY VII REMAKE INTERGRADE on Steam is 197₴ instead of 1 099₴ right now. A good moment to grab it 🎮",
-   "sk": "FINAL FANTASY VII REMAKE INTERGRADE v Steam je teraz za 197₴ namiesto 1 099₴. Dobrý čas ju chytiť 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/1462040/",
-  "source": "steam-chart",
-  "found_at": "2026-11-19",
-  "expires_at": "2026-12-02",
-  "score": 90,
-  "worth": 1099.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 24,
-  "deal": {
-   "game": "FINAL FANTASY VII REMAKE INTERGRADE",
-   "pct": 82,
-   "old": "1 099₴",
-   "new": "197₴",
-   "store": "Steam",
-   "rank_sales": 32,
-   "rank_play": null
-  },
-  "desc": "Genres: Action, Adventure, RPG. Cloud Strife, an ex-SOLDIER operative, descends on the mako-powered city of Midgar. The world of the timeless classic FINAL FANTASY VII is reborn, using cutting-edge graphics technology, a new battle system and an additional adventure featuring Yuffie Kisaragi.",
-  "blurb": {
-   "uk": "Екшен-RPG: досліджуєш місто Мідгар та б'єшся з ворогами за допомогою нової системи бою",
-   "ru": "Экшен-RPG: исследуешь город Мидгар и сражаешься с врагами с помощью новой системы боя",
-   "en": "Action RPG: explore the city of Midgar and fight enemies using a new battle system",
-   "sk": "Akčné RPG: skúmaš mesto Midgar a bojuješ s nepriateľmi pomocou nového bojového systému"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
   "id": "324f0069f090",
   "title": {
    "ru": "Študentské jedálne UPJŠ — обеды со скидкой за 4,60 €",
@@ -296,7 +204,7 @@
    "old": "999₴",
    "new": "199₴",
    "store": "Steam",
-   "rank_sales": 18,
+   "rank_sales": 20,
    "rank_play": 58
   },
   "desc": "Genres: Action, Adventure. Embark on the craziest journey of your life in It Takes Two. Invite a friend to join for free with Friend’s Pass and work together across a huge variety of gleefully disruptive gameplay challenges. Winner of GAME OF THE YEAR at the Game Awards 2021.",
@@ -400,52 +308,6 @@
   },
   "status": "active",
   "miss_p": 0,
-  "fails": 0,
-  "miss": 0
- },
- {
-  "id": "ea404f65ab66",
-  "title": {
-   "uk": "Halo: The Master Chief Collection",
-   "ru": "Halo: The Master Chief Collection",
-   "en": "Halo: The Master Chief Collection",
-   "sk": "Halo: The Master Chief Collection"
-  },
-  "text": {
-   "uk": "Halo: The Master Chief Collection у Steam зараз за 349₴ замість 1 399₴. Не пропусти 🎮",
-   "ru": "Halo: The Master Chief Collection в Steam сейчас за 349₴ вместо 1 399₴. Не пропусти 🎮",
-   "en": "Halo: The Master Chief Collection on Steam is 349₴ instead of 1 399₴ right now. Don't miss it 🎮",
-   "sk": "Halo: The Master Chief Collection v Steam je teraz za 349₴ namiesto 1 399₴. Nenechaj si ujsť 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/976730/",
-  "source": "steam-chart",
-  "found_at": "2026-11-22",
-  "expires_at": "2026-12-02",
-  "score": 90,
-  "worth": 1399.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 74,
-  "deal": {
-   "game": "Halo: The Master Chief Collection",
-   "pct": 75,
-   "old": "1 399₴",
-   "new": "349₴",
-   "store": "Steam",
-   "rank_sales": null,
-   "rank_play": null
-  },
-  "desc": "Genres: Action. The Master Chief’s iconic journey includes six games, built for PC and collected in a single integrated experience. Whether you’re a long-time fan or meeting Spartan 117 for the first time, The Master Chief Collection is the definitive Halo gaming experience.",
-  "blurb": {
-   "uk": "Екшен: проходиш через шість ігор та долаєш шлях легендарного спартанця",
-   "ru": "Экшен: проходишь через шесть игр и преодолеваешь путь легендарного спартанца",
-   "en": "Action: go through six games and follow the journey of the legendary Spartan",
-   "sk": "Akcia: prechádzaš šiestimi hrami a absolvuješ cestu legendárneho Spartanca"
-  },
-  "status": "active",
-  "miss_p": 1,
   "fails": 0,
   "miss": 0
  },
@@ -756,7 +618,7 @@
    "old": "1 599₴",
    "new": "159₴",
    "store": "Steam",
-   "rank_sales": 52,
+   "rank_sales": 51,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Hogwarts Legacy is an immersive, open-world action RPG. Now you can take control of the action and be at the center of your own adventure in the wizarding world.",
@@ -848,7 +710,7 @@
    "old": "1 475₴",
    "new": "413₴",
    "store": "Steam",
-   "rank_sales": 28,
+   "rank_sales": 29,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Hinako's hometown is engulfed in fog, driving her to fight grotesque monsters and solve eerie puzzles. Uncover the disturbing beauty hidden in terror.",
@@ -894,7 +756,7 @@
    "old": "1 315₴",
    "new": "368₴",
    "store": "Steam",
-   "rank_sales": 79,
+   "rank_sales": 77,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Investigating a letter from his late wife, James returns to where they made so many memories - Silent Hill. What he finds is a ghost town, prowled by disturbing monsters and cloaked in deep fog. Confront the monsters, solve puzzles, and search for traces of your wife in this remake of SILENT HILL 2.",
@@ -940,7 +802,7 @@
    "old": "1 499₴",
    "new": "299₴",
    "store": "Steam",
-   "rank_sales": 90,
+   "rank_sales": 87,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. In a mad and sublime utopian world, take part in explosive encounters. Adapt your fighting style to each opponent, use your environment and upgrade your equipment to fulfill your mission. If you want to reach the truth, you'll have to pay in blood.",
@@ -986,7 +848,7 @@
    "old": "1 399₴",
    "new": "419₴",
    "store": "Steam",
-   "rank_sales": 10,
+   "rank_sales": 9,
    "rank_play": 11
   },
   "desc": "Genres: RPG. Cyberpunk 2077 is an open-world, action-adventure RPG set in the dark future of Night City — a dangerous megalopolis obsessed with power, glamor, and ceaseless body modification.",
@@ -1032,7 +894,7 @@
    "old": "759₴",
    "new": "189₴",
    "store": "Steam",
-   "rank_sales": 64,
+   "rank_sales": 63,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Take back the city of Tertium from hordes of bloodthirsty foes in this intense and brutal action shooter. Warhammer 40,000: Darktide is the new co-op focused experience from the award-winning team behind the Vermintide series. As Tertium falls, Rejects Will Rise.",
@@ -1078,7 +940,7 @@
    "old": "415₴",
    "new": "62₴",
    "store": "Steam",
-   "rank_sales": 96,
+   "rank_sales": 94,
    "rank_play": null
   },
   "desc": "Genres: Adventure, Simulation, Sports. Discover an authentic hunting game in a dynamic open world that reacts to your every move. Track prey, face unscripted encounters, and master the hunt alone or with friends.",
@@ -1124,7 +986,7 @@
    "old": "219₴",
    "new": "43₴",
    "store": "Steam",
-   "rank_sales": 81,
+   "rank_sales": 74,
    "rank_play": 70
   },
   "desc": "Genres: Strategy. The Bloons are back and better than ever! Get ready for a massive 3D tower defense game designed to give you hours and hours of the best strategy gaming available.",
@@ -1631,7 +1493,7 @@
    "old": "415₴",
    "new": "83₴",
    "store": "Steam",
-   "rank_sales": 76,
+   "rank_sales": 75,
    "rank_play": null
   },
   "desc": "Genres: Adventure, Indie, Simulation, Strategy. Gather coins, build defenses and reclaim your fallen Kingdom. Explore and uncover secrets, unlock new technologies and protect your crown versus waves of Greed monsters that come at night. Kingdom is a solo or co-op micro-strategy and tower defense game set in an atmospheric pixel world.",
