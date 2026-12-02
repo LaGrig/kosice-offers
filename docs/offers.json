@@ -167,7 +167,7 @@
    "sk": "Action-RPG: putuješ s priateľmi po rozľahlom svete za novými dobrodrustvami"
   },
   "status": "active",
-  "miss_p": 0,
+  "miss_p": 1,
   "fails": 0,
   "miss": 0
  },
@@ -211,98 +211,6 @@
    "ru": "Экшен-RPG: исследуешь город Мидгар и сражаешься с врагами с помощью новой системы боя",
    "en": "Action RPG: explore the city of Midgar and fight enemies using a new battle system",
    "sk": "Akčné RPG: skúmaš mesto Midgar a bojuješ s nepriateľmi pomocou nového bojového systému"
-  },
-  "status": "active",
-  "miss_p": 0,
-  "fails": 0,
-  "miss": 0
- },
- {
-  "id": "f468c8f856fc",
-  "title": {
-   "uk": "Star Wars Outlaws",
-   "ru": "Star Wars Outlaws",
-   "en": "Star Wars Outlaws",
-   "sk": "Star Wars Outlaws"
-  },
-  "text": {
-   "uk": "Star Wars Outlaws у Steam зараз за 303₴ замість 1 519₴. Не пропусти 🎮",
-   "ru": "Star Wars Outlaws в Steam сейчас за 303₴ вместо 1 519₴. Не пропусти 🎮",
-   "en": "Star Wars Outlaws on Steam is 303₴ instead of 1 519₴ right now. Don't miss it 🎮",
-   "sk": "Star Wars Outlaws v Steam je teraz za 303₴ namiesto 1 519₴. Nenechaj si ujsť 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/2842040/",
-  "source": "steam-chart",
-  "found_at": "2026-11-19",
-  "expires_at": "2026-12-02",
-  "score": 90,
-  "worth": 1519.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 59,
-  "deal": {
-   "game": "Star Wars Outlaws",
-   "pct": 80,
-   "old": "1 519₴",
-   "new": "303₴",
-   "store": "Steam",
-   "rank_sales": null,
-   "rank_play": null
-  },
-  "desc": "Genres: Action, Adventure. Experience the first-ever open world Star Wars™ game and explore distinct locations across the galaxy, both iconic and new. Risk it all as scoundrel Kay Vess, seeking freedom and the means to start a new life.",
-  "blurb": {
-   "uk": "Пригода: досліджуєш відкритий світ галактики та ризикуєш усім заради свободи",
-   "ru": "Приключение: исследуешь открытый мир галактики и рискуешь всем ради свободы",
-   "en": "Adventure: explore an open world galaxy and risk it all to find your freedom",
-   "sk": "Dobrodružstvo: preskúmaš otvorený svet galaxie a riskuješ všetko pre svoju slobodu"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
-  "id": "22c4eb73500c",
-  "title": {
-   "uk": "South Park: The Fractured But Whole",
-   "ru": "South Park: The Fractured But Whole",
-   "en": "South Park: The Fractured But Whole",
-   "sk": "South Park: The Fractured But Whole"
-  },
-  "text": {
-   "uk": "South Park: The Fractured But Whole у Steam зараз за 194₴ замість 649₴. Саме час додати до бібліотеки 🎮",
-   "ru": "South Park: The Fractured But Whole в Steam сейчас за 194₴ вместо 649₴. Самое время добавить в библиотеку 🎮",
-   "en": "South Park: The Fractured But Whole on Steam is 194₴ instead of 649₴ right now. Time to add it to your library 🎮",
-   "sk": "South Park: The Fractured But Whole v Steam je teraz za 194₴ namiesto 649₴. Čas pridať ju do knižnice 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/488790/",
-  "source": "steam-chart",
-  "found_at": "2026-11-19",
-  "expires_at": "2026-12-02",
-  "score": 90,
-  "worth": 649.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 91,
-  "deal": {
-   "game": "South Park™: The Fractured But Whole™",
-   "pct": 70,
-   "old": "649₴",
-   "new": "194₴",
-   "store": "Steam",
-   "rank_sales": null,
-   "rank_play": null
-  },
-  "desc": "Genres: RPG. From the creators of South Park, Trey Parker and Matt Stone, comes South Park: The Fractured But Whole, a sequel to 2014's award-winning South Park: The Stick of Truth.",
-  "blurb": {
-   "uk": "RPG: створюєш свого героя та проходиш через кумедні пригоди в місті",
-   "ru": "RPG: создаешь своего героя и проходишь через забавные приключения в городе",
-   "en": "RPG: create your own hero and go through funny adventures in town",
-   "sk": "RPG: vytváraš svoj vlastného hrdinu a prežívaš v meste vtipné dobrodružstvá"
   },
   "status": "active",
   "miss_p": 1,
@@ -388,7 +296,7 @@
    "old": "999₴",
    "new": "199₴",
    "store": "Steam",
-   "rank_sales": 17,
+   "rank_sales": 18,
    "rank_play": 58
   },
   "desc": "Genres: Action, Adventure. Embark on the craziest journey of your life in It Takes Two. Invite a friend to join for free with Friend’s Pass and work together across a huge variety of gleefully disruptive gameplay challenges. Winner of GAME OF THE YEAR at the Game Awards 2021.",
@@ -537,7 +445,7 @@
    "sk": "Akcia: prechádzaš šiestimi hrami a absolvuješ cestu legendárneho Spartanca"
   },
   "status": "active",
-  "miss_p": 0,
+  "miss_p": 1,
   "fails": 0,
   "miss": 0
  },
@@ -848,7 +756,7 @@
    "old": "1 599₴",
    "new": "159₴",
    "store": "Steam",
-   "rank_sales": 49,
+   "rank_sales": 52,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Hogwarts Legacy is an immersive, open-world action RPG. Now you can take control of the action and be at the center of your own adventure in the wizarding world.",
@@ -894,7 +802,7 @@
    "old": "1 559₴",
    "new": "389₴",
    "store": "Steam",
-   "rank_sales": 35,
+   "rank_sales": 36,
    "rank_play": 73
   },
   "desc": "Genres: Action, Adventure, RPG. Embody the superhuman skill and brutality of a Space Marine. Unleash deadly abilities and devastating weaponry to obliterate the relentless Tyranid swarms. Defend the Imperium in spectacular third-person action in solo or multiplayer modes.",
@@ -940,7 +848,7 @@
    "old": "1 475₴",
    "new": "413₴",
    "store": "Steam",
-   "rank_sales": 26,
+   "rank_sales": 28,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Hinako's hometown is engulfed in fog, driving her to fight grotesque monsters and solve eerie puzzles. Uncover the disturbing beauty hidden in terror.",
@@ -986,7 +894,7 @@
    "old": "1 315₴",
    "new": "368₴",
    "store": "Steam",
-   "rank_sales": 78,
+   "rank_sales": 79,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Investigating a letter from his late wife, James returns to where they made so many memories - Silent Hill. What he finds is a ghost town, prowled by disturbing monsters and cloaked in deep fog. Confront the monsters, solve puzzles, and search for traces of your wife in this remake of SILENT HILL 2.",
@@ -1124,7 +1032,7 @@
    "old": "759₴",
    "new": "189₴",
    "store": "Steam",
-   "rank_sales": 61,
+   "rank_sales": 64,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Take back the city of Tertium from hordes of bloodthirsty foes in this intense and brutal action shooter. Warhammer 40,000: Darktide is the new co-op focused experience from the award-winning team behind the Vermintide series. As Tertium falls, Rejects Will Rise.",
@@ -1170,7 +1078,7 @@
    "old": "415₴",
    "new": "62₴",
    "store": "Steam",
-   "rank_sales": 95,
+   "rank_sales": 96,
    "rank_play": null
   },
   "desc": "Genres: Adventure, Simulation, Sports. Discover an authentic hunting game in a dynamic open world that reacts to your every move. Track prey, face unscripted encounters, and master the hunt alone or with friends.",
@@ -1216,7 +1124,7 @@
    "old": "219₴",
    "new": "43₴",
    "store": "Steam",
-   "rank_sales": 83,
+   "rank_sales": 81,
    "rank_play": 70
   },
   "desc": "Genres: Strategy. The Bloons are back and better than ever! Get ready for a massive 3D tower defense game designed to give you hours and hours of the best strategy gaming available.",
@@ -1723,7 +1631,7 @@
    "old": "415₴",
    "new": "83₴",
    "store": "Steam",
-   "rank_sales": 64,
+   "rank_sales": 76,
    "rank_play": null
   },
   "desc": "Genres: Adventure, Indie, Simulation, Strategy. Gather coins, build defenses and reclaim your fallen Kingdom. Explore and uncover secrets, unlock new technologies and protect your crown versus waves of Greed monsters that come at night. Kingdom is a solo or co-op micro-strategy and tower defense game set in an atmospheric pixel world.",
