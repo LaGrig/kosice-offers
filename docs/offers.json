@@ -1691,5 +1691,48 @@
   "status": "active",
   "approved_at": "2026-12-01",
   "fails": 0
+ },
+ {
+  "id": "4d411a23fee3",
+  "title": {
+   "uk": "Kingdom Two Crowns",
+   "ru": "Kingdom Two Crowns",
+   "en": "Kingdom Two Crowns",
+   "sk": "Kingdom Two Crowns"
+  },
+  "text": {
+   "uk": "Kingdom Two Crowns у Steam зараз за 83₴ замість 415₴. Не пропусти 🎮",
+   "ru": "Kingdom Two Crowns в Steam сейчас за 83₴ вместо 415₴. Не пропусти 🎮",
+   "en": "Kingdom Two Crowns on Steam is 83₴ instead of 415₴ right now. Don't miss it 🎮",
+   "sk": "Kingdom Two Crowns v Steam je teraz za 83₴ namiesto 415₴. Nenechaj si ujsť 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/701160/",
+  "source": "steam-chart",
+  "found_at": "2026-12-02",
+  "expires_at": "2026-12-07",
+  "score": 90,
+  "worth": 415.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 43,
+  "deal": {
+   "game": "Kingdom Two Crowns",
+   "pct": 80,
+   "old": "415₴",
+   "new": "83₴",
+   "store": "Steam",
+   "rank_sales": 43,
+   "rank_play": null
+  },
+  "desc": "Genres: Adventure, Indie, Simulation, Strategy. Gather coins, build defenses and reclaim your fallen Kingdom. Explore and uncover secrets, unlock new technologies and protect your crown versus waves of Greed monsters that come at night. Kingdom is a solo or co-op micro-strategy and tower defense game set in an atmospheric pixel world.",
+  "blurb": {
+   "uk": "Стратегія: збираєш монети, будуєш захист та відновлюєш своє королівство",
+   "ru": "Стратегия: собираешь монеты, строишь защиту и восстанавливаешь свое королевство",
+   "en": "Strategy: gather coins, build defenses and reclaim your fallen kingdom",
+   "sk": "Stratégia: zbieraš mince, staváš obrany a obnovuješ svoje kráľovstvo"
+  },
+  "status": "active"
  }
 ]
