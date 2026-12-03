@@ -1496,29 +1496,6 @@
   "miss": 0
  },
  {
-  "id": "a9f2658d430b",
-  "title": {
-   "uk": "FILOCAFÉ: ČLOVEK A DOBRO — філософські бесіди за кавою",
-   "ru": "FILOCAFÉ: ČLOVEK A DOBRO — философские беседы за кофе",
-   "en": "FILOCAFÉ: ČLOVEK A DOBRO — philosophical talks over coffee",
-   "sk": "FILOCAFÉ: ČLOVEK A DOBRO — filozofické dialógy pri káve"
-  },
-  "text": {
-   "uk": "Заходь обговорити добро 3 грудня о 18:00 в Nová Akropolis Košice. Вхід за донат, просто запишись заздалегідь.",
-   "ru": "Приходи обсудить добро 3 декабря в 18:00 в Nová Akropolis Košice. Вход за донат, просто запишись заранее.",
-   "en": "Come discuss goodness on December 3 at 6 pm at Nová Akropolis Košice. Entry is by donation, just sign up in advance.",
-   "sk": "Príď sa 3. decembra o 18:00 porozprávať o dobrote v Novej Akropolis Košice. Vstupné je dobrovoľné, stačí sa vopred prihlásiť."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/filocafe-clovek-a-dobro-filozoficke-dialogy-pri-kave-alebo-caji",
-  "source": "visitkosice",
-  "found_at": "2026-12-03",
-  "expires_at": "2026-12-03",
-  "score": 90,
-  "worth": "Dobrovoľné vstupné",
-  "status": "pending"
- },
- {
   "id": "dd9c8b6b00ca",
   "title": {
    "uk": "Minikonferencia EVS 2026 — наука, музика та право",
