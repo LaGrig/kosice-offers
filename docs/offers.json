@@ -204,8 +204,8 @@
    "old": "999₴",
    "new": "199₴",
    "store": "Steam",
-   "rank_sales": 24,
-   "rank_play": 58
+   "rank_sales": 25,
+   "rank_play": 55
   },
   "desc": "Genres: Action, Adventure. Embark on the craziest journey of your life in It Takes Two. Invite a friend to join for free with Friend’s Pass and work together across a huge variety of gleefully disruptive gameplay challenges. Winner of GAME OF THE YEAR at the Game Awards 2021.",
   "blurb": {
@@ -297,7 +297,7 @@
    "new": "52₴",
    "store": "Steam",
    "rank_sales": null,
-   "rank_play": 63
+   "rank_play": 66
   },
   "desc": "Genres: Strategy. Expand your empire, advance your culture and go head-to-head against history’s greatest leaders. Will your civilization stand the test of time?",
   "blurb": {
@@ -343,7 +343,7 @@
    "new": "103₴",
    "store": "Steam",
    "rank_sales": null,
-   "rank_play": 74
+   "rank_play": 76
   },
   "desc": "Genres: Indie, Racing, Simulation, Sports. Assetto Corsa v1.16 introduces the new &quot;Laguna Seca&quot; laser-scanned track, 7 new cars among which the eagerly awaited Alfa Romeo Giulia Quadrifoglio! Check the changelog for further info!",
   "blurb": {
@@ -527,7 +527,7 @@
    "new": "649₴",
    "store": "Steam",
    "rank_sales": 14,
-   "rank_play": 13
+   "rank_play": 14
   },
   "desc": "Genres: Action, Adventure. Arthur Morgan and the Van der Linde Gang are outlaws on the run. With federal agents and bounty hunters massing on their heels, the gang must rob, steal, and fight their way across the rugged heartland in order to survive.",
   "blurb": {
@@ -618,7 +618,7 @@
    "old": "1 599₴",
    "new": "159₴",
    "store": "Steam",
-   "rank_sales": 51,
+   "rank_sales": 53,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Hogwarts Legacy is an immersive, open-world action RPG. Now you can take control of the action and be at the center of your own adventure in the wizarding world.",
@@ -664,8 +664,8 @@
    "old": "1 559₴",
    "new": "389₴",
    "store": "Steam",
-   "rank_sales": 35,
-   "rank_play": 73
+   "rank_sales": 37,
+   "rank_play": 75
   },
   "desc": "Genres: Action, Adventure, RPG. Embody the superhuman skill and brutality of a Space Marine. Unleash deadly abilities and devastating weaponry to obliterate the relentless Tyranid swarms. Defend the Imperium in spectacular third-person action in solo or multiplayer modes.",
   "blurb": {
@@ -710,7 +710,7 @@
    "old": "1 475₴",
    "new": "413₴",
    "store": "Steam",
-   "rank_sales": 30,
+   "rank_sales": 31,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Hinako's hometown is engulfed in fog, driving her to fight grotesque monsters and solve eerie puzzles. Uncover the disturbing beauty hidden in terror.",
@@ -802,7 +802,7 @@
    "old": "1 499₴",
    "new": "299₴",
    "store": "Steam",
-   "rank_sales": 98,
+   "rank_sales": 99,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. In a mad and sublime utopian world, take part in explosive encounters. Adapt your fighting style to each opponent, use your environment and upgrade your equipment to fulfill your mission. If you want to reach the truth, you'll have to pay in blood.",
@@ -848,8 +848,8 @@
    "old": "1 399₴",
    "new": "419₴",
    "store": "Steam",
-   "rank_sales": 11,
-   "rank_play": 11
+   "rank_sales": 12,
+   "rank_play": 12
   },
   "desc": "Genres: RPG. Cyberpunk 2077 is an open-world, action-adventure RPG set in the dark future of Night City — a dangerous megalopolis obsessed with power, glamor, and ceaseless body modification.",
   "blurb": {
@@ -894,7 +894,7 @@
    "old": "759₴",
    "new": "189₴",
    "store": "Steam",
-   "rank_sales": 54,
+   "rank_sales": 55,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Take back the city of Tertium from hordes of bloodthirsty foes in this intense and brutal action shooter. Warhammer 40,000: Darktide is the new co-op focused experience from the award-winning team behind the Vermintide series. As Tertium falls, Rejects Will Rise.",
@@ -940,7 +940,7 @@
    "old": "415₴",
    "new": "62₴",
    "store": "Steam",
-   "rank_sales": 91,
+   "rank_sales": 90,
    "rank_play": null
   },
   "desc": "Genres: Adventure, Simulation, Sports. Discover an authentic hunting game in a dynamic open world that reacts to your every move. Track prey, face unscripted encounters, and master the hunt alone or with friends.",
@@ -986,8 +986,8 @@
    "old": "219₴",
    "new": "43₴",
    "store": "Steam",
-   "rank_sales": 61,
-   "rank_play": 70
+   "rank_sales": 60,
+   "rank_play": 42
   },
   "desc": "Genres: Strategy. The Bloons are back and better than ever! Get ready for a massive 3D tower defense game designed to give you hours and hours of the best strategy gaming available.",
   "blurb": {
@@ -1393,7 +1393,7 @@
    "old": "415₴",
    "new": "83₴",
    "store": "Steam",
-   "rank_sales": 96,
+   "rank_sales": 100,
    "rank_play": null
   },
   "desc": "Genres: Adventure, Indie, Simulation, Strategy. Gather coins, build defenses and reclaim your fallen Kingdom. Explore and uncover secrets, unlock new technologies and protect your crown versus waves of Greed monsters that come at night. Kingdom is a solo or co-op micro-strategy and tower defense game set in an atmospheric pixel world.",
@@ -1488,6 +1488,7 @@
    "en": "RPG: explore an open world after the nuclear war, build and complete quests together with other players",
    "sk": "RPG: skúmaš otvorený svet po nukleárnej vojne, staváš a plníš úlohy spolu s ostatnými hráčmi"
   },
-  "status": "active"
+  "status": "active",
+  "miss_p": 0
  }
 ]
