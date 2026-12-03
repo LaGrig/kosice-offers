@@ -1494,28 +1494,5 @@
   "miss_p": 0,
   "fails": 0,
   "miss": 0
- },
- {
-  "id": "dd9c8b6b00ca",
-  "title": {
-   "uk": "Minikonferencia EVS 2026 — наука, музика та право",
-   "ru": "Minikonferencia EVS 2026 — наука, музыка и право",
-   "en": "Minikonferencia EVS 2026 — science, music and law",
-   "sk": "Minikonferencia EVS 2026 — veda, hudba a právo"
-  },
-  "text": {
-   "uk": "Зазирай 4 грудня о 18:30 в DKC VERITAS на розмови з цікавими гостями. Дізнайся про ціну в організаторів та бронюй місце заздалегідь.",
-   "ru": "Загляни 4 декабря в 18:30 в DKC VERITAS на беседы с интересными гостями. Уточни цену у организаторов и бронируй место заранее.",
-   "en": "Visit DKC VERITAS on December 4 at 18:30 to meet interesting guests. Check the price with the organizer and book your seat in advance.",
-   "sk": "Príď 4. decembra o 18:30 do DKC VERITAS na rozhovory so zaujímavými hosťami. Vstupné si over u organizátora a rezervuj si miesto vopred."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/minikonferencia-evs-2026",
-  "source": "visitkosice",
-  "found_at": "2026-12-03",
-  "expires_at": "2026-12-04",
-  "score": 85,
-  "worth": "Info u organizátora",
-  "status": "pending"
  }
 ]
