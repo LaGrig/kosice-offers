@@ -1495,5 +1495,43 @@
   "miss_p": 0,
   "fails": 0,
   "miss": 0
+ },
+ {
+  "id": "34784f1d171e",
+  "title": {
+   "uk": "Strange Antiquities",
+   "ru": "Strange Antiquities",
+   "en": "Strange Antiquities",
+   "sk": "Strange Antiquities"
+  },
+  "text": {
+   "uk": "Безкоштовно в Epic Games Store до 10/12/26. Зазвичай 331₴.",
+   "ru": "Бесплатно в Epic Games Store до 10/12/26. Обычно 331₴.",
+   "en": "Free on Epic Games Store until 10/12/26. Usually 331₴.",
+   "sk": "Zadarmo v Epic Games Store do 10/12/26. Zvyčajne 331₴."
+  },
+  "category": "games",
+  "link": "https://store.epicgames.com/p/strange-antiquities-e37660",
+  "source": "epic-games",
+  "found_at": "2026-12-03",
+  "approved_at": "2026-12-03",
+  "expires_at": "2026-12-10",
+  "score": 95,
+  "worth": 331.0,
+  "status": "active",
+  "announced": false,
+  "desc": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends exploration to uncover strange secrets.",
+  "give": {
+   "game": "Strange Antiquities",
+   "store": "Epic Games Store",
+   "price": "331₴",
+   "until": "2026-12-10"
+  },
+  "blurb": {
+   "uk": "Пригода: досліджуєш окультні артефакти та розгадуєш темні таємниці",
+   "ru": "Приключение: исследуешь оккультные артефакты и разгадываешь темные тайны",
+   "en": "Adventure: explore occult artifacts and solve dark mysteries",
+   "sk": "Dobrodružstvo: skúmaš okultné artefakty a odhaľuješ temné tajomstvá"
+  }
  }
 ]
