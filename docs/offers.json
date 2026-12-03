@@ -1407,5 +1407,87 @@
   "miss_p": 0,
   "fails": 0,
   "miss": 0
+ },
+ {
+  "id": "83c5e140b09c",
+  "title": {
+   "uk": "Overclocked: A History of Violence — безкоштовно в GOG",
+   "ru": "Overclocked: A History of Violence — бесплатно в GOG",
+   "en": "Overclocked: A History of Violence — free on GOG",
+   "sk": "Overclocked: A History of Violence — zadarmo v GOG"
+  },
+  "text": {
+   "uk": "Забирай безкоштовно 3D-квест Overclocked: A History of Violence в GOG до 5 грудня. Просто авторизуйся у своєму акаунті та додай гру в бібліотеку 🎮",
+   "ru": "Забирай бесплатно 3D-квест Overclocked: A History of Violence в GOG до 5 декабря. Просто авторизуйся в своём аккаунте и добавь игру в библиотеку 🎮",
+   "en": "Get the 3D adventure Overclocked: A History of Violence for free on GOG until December 5. Just log into your account and add the game to your library 🎮",
+   "sk": "Zober si 3D adventuru Overclocked: A History of Violence zadarmo v GOG do 5. decembra. Stačí sa prihlásiť do svojho účtu a pridať hru do knižnice 🎮"
+  },
+  "category": "games",
+  "link": "https://www.gamerpower.com/open/overclocked-a-history-of-violence-gog-giveaway",
+  "source": "gamerpower",
+  "found_at": "2026-12-03",
+  "expires_at": "2026-12-05",
+  "score": 100,
+  "worth": 14.99,
+  "pop": {},
+  "meta": null,
+  "kind": null,
+  "chart_rank": null,
+  "give": {
+   "game": "Overclocked: A History of Violence",
+   "store": "GOG",
+   "price": "$14.99",
+   "until": "2026-12-05"
+  },
+  "status": "pending",
+  "blurb": {
+   "uk": "Пригода: розслідуєш події в атмосферній 3d-грі в стилі point-and-click",
+   "ru": "Приключение: расследуешь события в атмосферной 3d-игре в стиле point-and-click",
+   "en": "Adventure: investigate events in an atmospheric 3d point-and-click game",
+   "sk": "Dobrodružstvo: vyšetruješ udalosti v atmosférickej 3d point-and-click hre"
+  }
+ },
+ {
+  "id": "331f148ee381",
+  "title": {
+   "uk": "Fallout 76",
+   "ru": "Fallout 76",
+   "en": "Fallout 76",
+   "sk": "Fallout 76"
+  },
+  "text": {
+   "uk": "Fallout 76 у Steam зараз за 106₴ замість 533₴. Саме час додати до бібліотеки 🎮",
+   "ru": "Fallout 76 в Steam сейчас за 106₴ вместо 533₴. Самое время добавить в библиотеку 🎮",
+   "en": "Fallout 76 on Steam is 106₴ instead of 533₴ right now. Time to add it to your library 🎮",
+   "sk": "Fallout 76 v Steam je teraz za 106₴ namiesto 533₴. Čas pridať ju do knižnice 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/1151340/",
+  "source": "steam-chart",
+  "found_at": "2026-12-03",
+  "expires_at": "2026-12-16",
+  "score": 90,
+  "worth": 533.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 34,
+  "deal": {
+   "game": "Fallout 76",
+   "pct": 80,
+   "old": "533₴",
+   "new": "106₴",
+   "store": "Steam",
+   "rank_sales": 34,
+   "rank_play": null
+  },
+  "desc": "Genres: RPG. Twenty-five years after the bombs fall, you and your fellow Vault Dwellers emerge into post-nuclear America. Join millions of players as you explore, build, quest, and triumph in a massive open-world multiplayer adventure.",
+  "blurb": {
+   "uk": "RPG: досліджуєш відкритий світ після ядерної війни, будуєш та виконуєш завдання разом з іншими гравцями",
+   "ru": "RPG: исследуешь открытый мир после ядерной войны, строишь и выполняешь задания вместе с другими игроками",
+   "en": "RPG: explore an open world after the nuclear war, build and complete quests together with other players",
+   "sk": "RPG: skúmaš otvorený svet po nukleárnej vojne, staváš a plníš úlohy spolu s ostatnými hráčmi"
+  },
+  "status": "active"
  }
 ]
