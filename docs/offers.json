@@ -215,7 +215,7 @@
    "sk": "Dobrodružstvo: prekonávaš s kamarátom množstvo rônych herných výziev"
   },
   "status": "active",
-  "miss_p": 0,
+  "miss_p": 1,
   "fails": 0,
   "miss": 0
  },
@@ -261,7 +261,7 @@
    "sk": "Akčné dobrodružstvo: prežívaš hrôzy na vesmírnomáši a bojuješ s monštrami"
   },
   "status": "active",
-  "miss_p": 0,
+  "miss_p": 1,
   "fails": 0,
   "miss": 0
  },
@@ -307,7 +307,7 @@
    "sk": "Stratégia: rozvíjaš svoju ríše, posúvaš kultúru dopredu a súťažíš s veľkými vodcami"
   },
   "status": "active",
-  "miss_p": 0,
+  "miss_p": 1,
   "fails": 0,
   "miss": 0
  },
@@ -353,7 +353,7 @@
    "sk": "Simulátor: ovládaš realistické autá na známych traťach"
   },
   "status": "active",
-  "miss_p": 0,
+  "miss_p": 1,
   "fails": 0,
   "miss": 0
  },
@@ -399,7 +399,7 @@
    "sk": "Akcia: bojuješ vo veľkom konflikte s použitím rôznych zbraní, vozidiel a gadgetov"
   },
   "status": "active",
-  "miss_p": 0,
+  "miss_p": 1,
   "fails": 0,
   "miss": 0
  },
@@ -445,7 +445,7 @@
    "sk": "Akcia: bojuješ v masívnych bitkách počas prvej svetovej vojny"
   },
   "status": "active",
-  "miss_p": 0,
+  "miss_p": 1,
   "fails": 0,
   "miss": 0
  },
@@ -618,7 +618,7 @@
    "old": "1 599₴",
    "new": "159₴",
    "store": "Steam",
-   "rank_sales": 56,
+   "rank_sales": 57,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Hogwarts Legacy is an immersive, open-world action RPG. Now you can take control of the action and be at the center of your own adventure in the wizarding world.",
@@ -664,7 +664,7 @@
    "old": "1 559₴",
    "new": "389₴",
    "store": "Steam",
-   "rank_sales": 39,
+   "rank_sales": 38,
    "rank_play": 75
   },
   "desc": "Genres: Action, Adventure, RPG. Embody the superhuman skill and brutality of a Space Marine. Unleash deadly abilities and devastating weaponry to obliterate the relentless Tyranid swarms. Defend the Imperium in spectacular third-person action in solo or multiplayer modes.",
@@ -710,7 +710,7 @@
    "old": "1 475₴",
    "new": "413₴",
    "store": "Steam",
-   "rank_sales": 35,
+   "rank_sales": 37,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Hinako's hometown is engulfed in fog, driving her to fight grotesque monsters and solve eerie puzzles. Uncover the disturbing beauty hidden in terror.",
@@ -756,7 +756,7 @@
    "old": "1 315₴",
    "new": "368₴",
    "store": "Steam",
-   "rank_sales": 82,
+   "rank_sales": 85,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Investigating a letter from his late wife, James returns to where they made so many memories - Silent Hill. What he finds is a ghost town, prowled by disturbing monsters and cloaked in deep fog. Confront the monsters, solve puzzles, and search for traces of your wife in this remake of SILENT HILL 2.",
@@ -894,7 +894,7 @@
    "old": "759₴",
    "new": "189₴",
    "store": "Steam",
-   "rank_sales": 61,
+   "rank_sales": 63,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Take back the city of Tertium from hordes of bloodthirsty foes in this intense and brutal action shooter. Warhammer 40,000: Darktide is the new co-op focused experience from the award-winning team behind the Vermintide series. As Tertium falls, Rejects Will Rise.",
@@ -986,7 +986,7 @@
    "old": "219₴",
    "new": "43₴",
    "store": "Steam",
-   "rank_sales": 88,
+   "rank_sales": 86,
    "rank_play": 42
   },
   "desc": "Genres: Strategy. The Bloons are back and better than ever! Get ready for a massive 3D tower defense game designed to give you hours and hours of the best strategy gaming available.",
