@@ -174,282 +174,6 @@
   "fails": 0
  },
  {
-  "id": "8af939872a5a",
-  "title": {
-   "uk": "It Takes Two",
-   "ru": "It Takes Two",
-   "en": "It Takes Two",
-   "sk": "It Takes Two"
-  },
-  "text": {
-   "uk": "It Takes Two у Steam зараз за 199₴ замість 999₴. Студентський бюджет скаже дякую 🎮",
-   "ru": "It Takes Two в Steam сейчас за 199₴ вместо 999₴. Студенческий бюджет скажет спасибо 🎮",
-   "en": "It Takes Two on Steam is 199₴ instead of 999₴ right now. Your student budget will thank you 🎮",
-   "sk": "It Takes Two v Steam je teraz za 199₴ namiesto 999₴. Tvoj študentský rozpočet poďakuje 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/1426210/",
-  "source": "steam-chart",
-  "found_at": "2026-11-20",
-  "expires_at": "2026-12-03",
-  "score": 90,
-  "worth": 999.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 28,
-  "deal": {
-   "game": "It Takes Two",
-   "pct": 80,
-   "old": "999₴",
-   "new": "199₴",
-   "store": "Steam",
-   "rank_sales": 20,
-   "rank_play": 55
-  },
-  "desc": "Genres: Action, Adventure. Embark on the craziest journey of your life in It Takes Two. Invite a friend to join for free with Friend’s Pass and work together across a huge variety of gleefully disruptive gameplay challenges. Winner of GAME OF THE YEAR at the Game Awards 2021.",
-  "blurb": {
-   "uk": "Пригода: проходиш через купу різних випробувань разом із другом",
-   "ru": "Приключение: проходишь через множество разных испытаний вместе с другом",
-   "en": "Adventure: tackle a huge variety of gameplay challenges together with a friend",
-   "sk": "Dobrodružstvo: prekonávaš s kamarátom množstvo rônych herných výziev"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
-  "id": "043489a1ccc1",
-  "title": {
-   "uk": "Dead Space",
-   "ru": "Dead Space",
-   "en": "Dead Space",
-   "sk": "Dead Space"
-  },
-  "text": {
-   "uk": "Dead Space у Steam зараз за 149₴ замість 1 499₴. Саме час додати до бібліотеки 🎮",
-   "ru": "Dead Space в Steam сейчас за 149₴ вместо 1 499₴. Самое время добавить в библиотеку 🎮",
-   "en": "Dead Space on Steam is 149₴ instead of 1 499₴ right now. Time to add it to your library 🎮",
-   "sk": "Dead Space v Steam je teraz za 149₴ namiesto 1 499₴. Čas pridať ju do knižnice 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/1693980/",
-  "source": "steam-chart",
-  "found_at": "2026-11-21",
-  "expires_at": "2026-12-03",
-  "score": 90,
-  "worth": 1499.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 61,
-  "deal": {
-   "game": "Dead Space",
-   "pct": 90,
-   "old": "1 499₴",
-   "new": "149₴",
-   "store": "Steam",
-   "rank_sales": 96,
-   "rank_play": null
-  },
-  "desc": "Genres: Action, Adventure. The sci-fi survival-horror classic returns, completely rebuilt to offer an even more immersive experience — including visual, audio, and gameplay improvements — while staying faithful to the original game’s thrilling vision.",
-  "blurb": {
-   "uk": "Екшен-пригода: виживаєш у жахах космічного корабля та борешся з монстрами",
-   "ru": "Экшен-приключение: выживаешь в ужасах космического корабля и сражаешься с монстрами",
-   "en": "Action-adventure: survive the horrors of a spaceship and fight monsters",
-   "sk": "Akčné dobrodružstvo: prežívaš hrôzy na vesmírnomáši a bojuješ s monštrami"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
-  "id": "ff051ac6412a",
-  "title": {
-   "uk": "Sid Meier’s Civilization VI",
-   "ru": "Sid Meier’s Civilization VI",
-   "en": "Sid Meier’s Civilization VI",
-   "sk": "Sid Meier’s Civilization VI"
-  },
-  "text": {
-   "uk": "Sid Meier’s Civilization VI у Steam зараз за 52₴ замість 525₴. Саме час додати до бібліотеки 🎮",
-   "ru": "Sid Meier’s Civilization VI в Steam сейчас за 52₴ вместо 525₴. Самое время добавить в библиотеку 🎮",
-   "en": "Sid Meier’s Civilization VI on Steam is 52₴ instead of 525₴ right now. Time to add it to your library 🎮",
-   "sk": "Sid Meier’s Civilization VI v Steam je teraz za 52₴ namiesto 525₴. Čas pridať ju do knižnice 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/289070/",
-  "source": "steam-chart",
-  "found_at": "2026-11-21",
-  "expires_at": "2026-12-03",
-  "score": 90,
-  "worth": 525.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 73,
-  "deal": {
-   "game": "Sid Meier’s Civilization® VI",
-   "pct": 90,
-   "old": "525₴",
-   "new": "52₴",
-   "store": "Steam",
-   "rank_sales": null,
-   "rank_play": 66
-  },
-  "desc": "Genres: Strategy. Expand your empire, advance your culture and go head-to-head against history’s greatest leaders. Will your civilization stand the test of time?",
-  "blurb": {
-   "uk": "Стратегія: розвиваєш свою імперію, просуваєш культуру та змагаєшся з великими лідерами",
-   "ru": "Стратегия: развиваешь свою империю, продвигаешь культуру и сражаешься с великими лидерами",
-   "en": "Strategy: expand your empire, advance your culture and compete against great leaders",
-   "sk": "Stratégia: rozvíjaš svoju ríše, posúvaš kultúru dopredu a súťažíš s veľkými vodcami"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
-  "id": "df24bc7cb643",
-  "title": {
-   "uk": "Assetto Corsa",
-   "ru": "Assetto Corsa",
-   "en": "Assetto Corsa",
-   "sk": "Assetto Corsa"
-  },
-  "text": {
-   "uk": "Assetto Corsa у Steam зараз за 103₴ замість 415₴. Не пропусти 🎮",
-   "ru": "Assetto Corsa в Steam сейчас за 103₴ вместо 415₴. Не пропусти 🎮",
-   "en": "Assetto Corsa on Steam is 103₴ instead of 415₴ right now. Don't miss it 🎮",
-   "sk": "Assetto Corsa v Steam je teraz za 103₴ namiesto 415₴. Nenechaj si ujsť 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/244210/",
-  "source": "steam-chart",
-  "found_at": "2026-11-22",
-  "expires_at": "2026-12-03",
-  "score": 90,
-  "worth": 415.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 78,
-  "deal": {
-   "game": "Assetto Corsa",
-   "pct": 75,
-   "old": "415₴",
-   "new": "103₴",
-   "store": "Steam",
-   "rank_sales": null,
-   "rank_play": 76
-  },
-  "desc": "Genres: Indie, Racing, Simulation, Sports. Assetto Corsa v1.16 introduces the new &quot;Laguna Seca&quot; laser-scanned track, 7 new cars among which the eagerly awaited Alfa Romeo Giulia Quadrifoglio! Check the changelog for further info!",
-  "blurb": {
-   "uk": "Симулятор: керуєш реалістичними авто на відомих трасах",
-   "ru": "Симулятор: управляешь реалистичными авто на известных трассах",
-   "en": "Simulation: drive realistic cars on famous tracks",
-   "sk": "Simulátor: ovládaš realistické autá na známych traťach"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
-  "id": "abe5cd59667e",
-  "title": {
-   "uk": "Battlefield V",
-   "ru": "Battlefield V",
-   "en": "Battlefield V",
-   "sk": "Battlefield V"
-  },
-  "text": {
-   "uk": "Battlefield V у Steam зараз за 64₴ замість 1 299₴. Саме час додати до бібліотеки 🎮",
-   "ru": "Battlefield V в Steam сейчас за 64₴ вместо 1 299₴. Самое время добавить в библиотеку 🎮",
-   "en": "Battlefield V on Steam is 64₴ instead of 1 299₴ right now. Time to add it to your library 🎮",
-   "sk": "Battlefield V v Steam je teraz za 64₴ namiesto 1 299₴. Čas pridať ju do knižnice 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/1238810/",
-  "source": "steam-chart",
-  "found_at": "2026-11-22",
-  "expires_at": "2026-12-03",
-  "score": 90,
-  "worth": 1299.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 96,
-  "deal": {
-   "game": "Battlefield™ V",
-   "pct": 95,
-   "old": "1 299₴",
-   "new": "64₴",
-   "store": "Steam",
-   "rank_sales": null,
-   "rank_play": null
-  },
-  "desc": "Genres: Action. This is the ultimate Battlefield V experience. Enter mankind’s greatest conflict with the complete arsenal of weapons, vehicles, and gadgets plus the best customization content of Year 1 and 2.",
-  "blurb": {
-   "uk": "Екшен: береш участь у масштабному конфлікті, використовуючи різну зброю, техніку та гаджети",
-   "ru": "Экшен: участвуешь в масштабном конфликте, используя разное оружие, технику и гаджеты",
-   "en": "Action: engage in a massive conflict using a wide array of weapons, vehicles, and gadgets",
-   "sk": "Akcia: bojuješ vo veľkom konflikte s použitím rôznych zbraní, vozidiel a gadgetov"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
-  "id": "f9cece6ded72",
-  "title": {
-   "uk": "Battlefield 1",
-   "ru": "Battlefield 1",
-   "en": "Battlefield 1",
-   "sk": "Battlefield 1"
-  },
-  "text": {
-   "uk": "Battlefield 1 у Steam зараз за 59₴ замість 1 199₴. Не пропусти 🎮",
-   "ru": "Battlefield 1 в Steam сейчас за 59₴ вместо 1 199₴. Не пропусти 🎮",
-   "en": "Battlefield 1 on Steam is 59₴ instead of 1 199₴ right now. Don't miss it 🎮",
-   "sk": "Battlefield 1 v Steam je teraz za 59₴ namiesto 1 199₴. Nenechaj si ujsť 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/1238840/",
-  "source": "steam-chart",
-  "found_at": "2026-11-22",
-  "expires_at": "2026-12-03",
-  "score": 90,
-  "worth": 1199.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 99,
-  "deal": {
-   "game": "Battlefield™ 1",
-   "pct": 95,
-   "old": "1 199₴",
-   "new": "59₴",
-   "store": "Steam",
-   "rank_sales": null,
-   "rank_play": null
-  },
-  "desc": "Genres: Action, Massively Multiplayer. Battlefield™ 1 takes you back to The Great War, WW1, where new technology and worldwide conflict changed the face of warfare forever.",
-  "blurb": {
-   "uk": "Екшен: б'єшся в масштабних битвах часів Першої світової війни",
-   "ru": "Экшен: сражаешься в масштабных битвах времен Первой мировой войны",
-   "en": "Action: fight in massive battles during the First World War",
-   "sk": "Akcia: bojuješ v masívnych bitkách počas prvej svetovej vojny"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
   "id": "01e9d0a35fd8",
   "title": {
    "uk": "The Escapists 2",
@@ -618,7 +342,7 @@
    "old": "1 599₴",
    "new": "159₴",
    "store": "Steam",
-   "rank_sales": 57,
+   "rank_sales": 61,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Hogwarts Legacy is an immersive, open-world action RPG. Now you can take control of the action and be at the center of your own adventure in the wizarding world.",
@@ -710,7 +434,7 @@
    "old": "1 475₴",
    "new": "413₴",
    "store": "Steam",
-   "rank_sales": 37,
+   "rank_sales": 35,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Hinako's hometown is engulfed in fog, driving her to fight grotesque monsters and solve eerie puzzles. Uncover the disturbing beauty hidden in terror.",
@@ -756,7 +480,7 @@
    "old": "1 315₴",
    "new": "368₴",
    "store": "Steam",
-   "rank_sales": 85,
+   "rank_sales": 80,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Investigating a letter from his late wife, James returns to where they made so many memories - Silent Hill. What he finds is a ghost town, prowled by disturbing monsters and cloaked in deep fog. Confront the monsters, solve puzzles, and search for traces of your wife in this remake of SILENT HILL 2.",
@@ -802,7 +526,7 @@
    "old": "1 499₴",
    "new": "299₴",
    "store": "Steam",
-   "rank_sales": 79,
+   "rank_sales": 77,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. In a mad and sublime utopian world, take part in explosive encounters. Adapt your fighting style to each opponent, use your environment and upgrade your equipment to fulfill your mission. If you want to reach the truth, you'll have to pay in blood.",
@@ -894,7 +618,7 @@
    "old": "759₴",
    "new": "189₴",
    "store": "Steam",
-   "rank_sales": 63,
+   "rank_sales": 69,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Take back the city of Tertium from hordes of bloodthirsty foes in this intense and brutal action shooter. Warhammer 40,000: Darktide is the new co-op focused experience from the award-winning team behind the Vermintide series. As Tertium falls, Rejects Will Rise.",
@@ -1481,7 +1205,7 @@
    "old": "533₴",
    "new": "106₴",
    "store": "Steam",
-   "rank_sales": 51,
+   "rank_sales": 56,
    "rank_play": null
   },
   "desc": "Genres: RPG. Twenty-five years after the bombs fall, you and your fellow Vault Dwellers emerge into post-nuclear America. Join millions of players as you explore, build, quest, and triumph in a massive open-world multiplayer adventure.",
