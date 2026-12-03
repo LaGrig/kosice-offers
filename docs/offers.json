@@ -1447,7 +1447,8 @@
    "sk": "Dobrodružstvo: vyšetruješ udalosti v atmosférickej 3d point-and-click hre"
   },
   "miss": 0,
-  "approved_at": "2026-12-03"
+  "approved_at": "2026-12-03",
+  "fails": 0
  },
  {
   "id": "331f148ee381",
