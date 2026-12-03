@@ -1445,7 +1445,8 @@
    "ru": "Приключение: расследуешь события в атмосферной 3d-игре в стиле point-and-click",
    "en": "Adventure: investigate events in an atmospheric 3d point-and-click game",
    "sk": "Dobrodružstvo: vyšetruješ udalosti v atmosférickej 3d point-and-click hre"
-  }
+  },
+  "miss": 0
  },
  {
   "id": "331f148ee381",
@@ -1490,7 +1491,8 @@
   },
   "status": "active",
   "miss_p": 0,
-  "fails": 0
+  "fails": 0,
+  "miss": 0
  },
  {
   "id": "a9f2658d430b",
