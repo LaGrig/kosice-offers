@@ -1439,14 +1439,15 @@
    "price": "$14.99",
    "until": "2026-12-05"
   },
-  "status": "pending",
+  "status": "active",
   "blurb": {
    "uk": "Пригода: розслідуєш події в атмосферній 3d-грі в стилі point-and-click",
    "ru": "Приключение: расследуешь события в атмосферной 3d-игре в стиле point-and-click",
    "en": "Adventure: investigate events in an atmospheric 3d point-and-click game",
    "sk": "Dobrodružstvo: vyšetruješ udalosti v atmosférickej 3d point-and-click hre"
   },
-  "miss": 0
+  "miss": 0,
+  "approved_at": "2026-12-03"
  },
  {
   "id": "331f148ee381",
