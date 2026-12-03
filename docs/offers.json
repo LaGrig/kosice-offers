@@ -1489,7 +1489,8 @@
    "sk": "RPG: skúmaš otvorený svet po nukleárnej vojne, staváš a plníš úlohy spolu s ostatnými hráčmi"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "a9f2658d430b",
