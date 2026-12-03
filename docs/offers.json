@@ -1533,6 +1533,7 @@
    "en": "Adventure: explore occult artifacts and solve dark mysteries",
    "sk": "Dobrodružstvo: skúmaš okultné artefakty a odhaľuješ temné tajomstvá"
   },
-  "fails": 0
+  "fails": 0,
+  "miss": 0
  }
 ]
