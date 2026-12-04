@@ -1259,5 +1259,44 @@
   },
   "fails": 0,
   "miss": 0
+ },
+ {
+  "id": "e2d19853b33e",
+  "title": {
+   "uk": "Die Young — безкоштовно в IndieGala",
+   "ru": "Die Young — бесплатно в IndieGala",
+   "en": "Die Young — free on IndieGala",
+   "sk": "Die Young — zadarmo na IndieGala"
+  },
+  "text": {
+   "uk": "Забирай Die Young безкоштовно в IndieGala замість $19.99. Увійди в аккаунт і натисни «Додати до бібліотеки» 🎮",
+   "ru": "Забирай Die Young бесплатно в IndieGala вместо $19.99. Войди в аккаунт и нажми «Добавить в библиотеку» 🎮",
+   "en": "Get Die Young for free on IndieGala instead of $19.99. Log into your account and click \"Add to Your Library\" 🎮",
+   "sk": "Zober si Die Young zadarmo na IndieGala namiesto $19.99. Prihlás sa do účtu a klikni na „Pridať do knižnice“ 🎮"
+  },
+  "category": "games",
+  "link": "https://www.gamerpower.com/open/die-young",
+  "source": "gamerpower",
+  "found_at": "2026-12-04",
+  "expires_at": "2026-12-06",
+  "score": 100,
+  "worth": 19.99,
+  "pop": {},
+  "meta": null,
+  "kind": null,
+  "chart_rank": null,
+  "give": {
+   "game": "Die Young",
+   "store": "IndieGala",
+   "price": "$19.99",
+   "until": null
+  },
+  "status": "pending",
+  "blurb": {
+   "uk": "Симулятор виживання: виживаєш у відкритому світі з паркуром та красивими краєвидами",
+   "ru": "Симулятор выживания: выживаешь в открытом мире с паркуром и красивыми пейзажами",
+   "en": "Survival simulation: survive in an open world with parkour and stunning landscapes",
+   "sk": "Simulátor prežitia: prežívaš v otvorenom svete s parkourom a krásnou krajinou"
+  }
  }
 ]
