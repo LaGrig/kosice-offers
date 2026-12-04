@@ -250,7 +250,7 @@
    "old": "2 599₴",
    "new": "649₴",
    "store": "Steam",
-   "rank_sales": 16,
+   "rank_sales": 17,
    "rank_play": 14
   },
   "desc": "Genres: Action, Adventure. Arthur Morgan and the Van der Linde Gang are outlaws on the run. With federal agents and bounty hunters massing on their heels, the gang must rob, steal, and fight their way across the rugged heartland in order to survive.",
@@ -342,7 +342,7 @@
    "old": "1 599₴",
    "new": "159₴",
    "store": "Steam",
-   "rank_sales": 70,
+   "rank_sales": 72,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Hogwarts Legacy is an immersive, open-world action RPG. Now you can take control of the action and be at the center of your own adventure in the wizarding world.",
@@ -354,52 +354,6 @@
   },
   "status": "active",
   "miss_p": 0,
-  "fails": 0,
-  "miss": 0
- },
- {
-  "id": "7cddf74fa4a1",
-  "title": {
-   "uk": "Warhammer 40,000: Space Marine 2",
-   "ru": "Warhammer 40,000: Space Marine 2",
-   "en": "Warhammer 40,000: Space Marine 2",
-   "sk": "Warhammer 40,000: Space Marine 2"
-  },
-  "text": {
-   "uk": "Warhammer 40,000: Space Marine 2 у Steam зараз за 389₴ замість 1 559₴. Студентський бюджет скаже дякую 🎮",
-   "ru": "Warhammer 40,000: Space Marine 2 в Steam сейчас за 389₴ вместо 1 559₴. Студенческий бюджет скажет спасибо 🎮",
-   "en": "Warhammer 40,000: Space Marine 2 on Steam is 389₴ instead of 1 559₴ right now. Your student budget will thank you 🎮",
-   "sk": "Warhammer 40,000: Space Marine 2 v Steam je teraz za 389₴ namiesto 1 559₴. Tvoj študentský rozpočet poďakuje 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/2183900/",
-  "source": "steam-chart",
-  "found_at": "2026-11-25",
-  "expires_at": "2026-12-04",
-  "score": 90,
-  "worth": 1559.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 38,
-  "deal": {
-   "game": "Warhammer 40,000: Space Marine 2",
-   "pct": 75,
-   "old": "1 559₴",
-   "new": "389₴",
-   "store": "Steam",
-   "rank_sales": 35,
-   "rank_play": 75
-  },
-  "desc": "Genres: Action, Adventure, RPG. Embody the superhuman skill and brutality of a Space Marine. Unleash deadly abilities and devastating weaponry to obliterate the relentless Tyranid swarms. Defend the Imperium in spectacular third-person action in solo or multiplayer modes.",
-  "blurb": {
-   "uk": "Екшен-пригода: нищиш натовпи тиранідів за допомогою потужної зброї та здібностей",
-   "ru": "Экшен-приключение: уничтожаешь толпы тиранидов с помощью мощного оружия и способностей",
-   "en": "Action-adventure: obliterate tyranid swarms using deadly abilities and devastating weaponry",
-   "sk": "Akčné dobrodružstvo: vyviničaj hordy tyranidov pomocou ničivých schopností a zbraní"
-  },
-  "status": "active",
-  "miss_p": 1,
   "fails": 0,
   "miss": 0
  },
@@ -496,52 +450,6 @@
   "miss": 0
  },
  {
-  "id": "5ca9030a4745",
-  "title": {
-   "uk": "Atomic Heart",
-   "ru": "Atomic Heart",
-   "en": "Atomic Heart",
-   "sk": "Atomic Heart"
-  },
-  "text": {
-   "uk": "Atomic Heart у Steam зараз за 299₴ замість 1 499₴. Не пропусти 🎮",
-   "ru": "Atomic Heart в Steam сейчас за 299₴ вместо 1 499₴. Не пропусти 🎮",
-   "en": "Atomic Heart on Steam is 299₴ instead of 1 499₴ right now. Don't miss it 🎮",
-   "sk": "Atomic Heart v Steam je teraz za 299₴ namiesto 1 499₴. Nenechaj si ujsť 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/668580/",
-  "source": "steam-chart",
-  "found_at": "2026-11-26",
-  "expires_at": "2026-12-04",
-  "score": 90,
-  "worth": 1499.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 66,
-  "deal": {
-   "game": "Atomic Heart",
-   "pct": 80,
-   "old": "1 499₴",
-   "new": "299₴",
-   "store": "Steam",
-   "rank_sales": 70,
-   "rank_play": null
-  },
-  "desc": "Genres: Action, Adventure, RPG. In a mad and sublime utopian world, take part in explosive encounters. Adapt your fighting style to each opponent, use your environment and upgrade your equipment to fulfill your mission. If you want to reach the truth, you'll have to pay in blood.",
-  "blurb": {
-   "uk": "Екшен-RPG: борешся з роботами-мутантами та розкриваєш таємниці утопічного світу",
-   "ru": "Экшен-RPG: сражаешься с роботами-мутантами и раскрываешь тайны утопического мира",
-   "en": "Action RPG: fight mutant robots and uncover the secrets of a utopian world",
-   "sk": "Akčné RPG: bojuješ proti mutantným robotom a odkrývaš tajomstvá utopického sveta"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
   "id": "d86fd20c0ba0",
   "title": {
    "uk": "Cyberpunk 2077",
@@ -618,7 +526,7 @@
    "old": "759₴",
    "new": "189₴",
    "store": "Steam",
-   "rank_sales": null,
+   "rank_sales": 100,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Take back the city of Tertium from hordes of bloodthirsty foes in this intense and brutal action shooter. Warhammer 40,000: Darktide is the new co-op focused experience from the award-winning team behind the Vermintide series. As Tertium falls, Rejects Will Rise.",
