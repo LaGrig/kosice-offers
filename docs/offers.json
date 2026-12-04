@@ -342,7 +342,7 @@
    "old": "1 599₴",
    "new": "159₴",
    "store": "Steam",
-   "rank_sales": 68,
+   "rank_sales": 70,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Hogwarts Legacy is an immersive, open-world action RPG. Now you can take control of the action and be at the center of your own adventure in the wizarding world.",
@@ -399,7 +399,7 @@
    "sk": "Akčné dobrodružstvo: vyviničaj hordy tyranidov pomocou ničivých schopností a zbraní"
   },
   "status": "active",
-  "miss_p": 0,
+  "miss_p": 1,
   "fails": 0,
   "miss": 0
  },
@@ -537,7 +537,7 @@
    "sk": "Akčné RPG: bojuješ proti mutantným robotom a odkrývaš tajomstvá utopického sveta"
   },
   "status": "active",
-  "miss_p": 0,
+  "miss_p": 1,
   "fails": 0,
   "miss": 0
  },
