@@ -1482,7 +1482,8 @@
   "expires_at": "2026-12-05",
   "score": 88,
   "worth": "Vstup voľný",
-  "status": "pending"
+  "status": "active",
+  "approved_at": "2026-12-05"
  },
  {
   "id": "993a94cff3b9",
