@@ -1486,29 +1486,6 @@
   "approved_at": "2026-12-05"
  },
  {
-  "id": "993a94cff3b9",
-  "title": {
-   "uk": "Perinbaba — казка з живим оркестром",
-   "ru": "Perinbaba — сказка с живым оркестром",
-   "en": "Perinbaba — fairy tale with live orchestra",
-   "sk": "Perinbaba — rozprávka s živým orchestrom"
-  },
-  "text": {
-   "uk": "Дивись класику в 4K під живу музику 5 грудня о 17:00 у Kino Úsmev. Вхід коштує 11 €, купуй квиток онлайн або на місці.",
-   "ru": "Смотри классику в 4K под живую музыку 5 декабря в 17:00 в Kino Úsmev. Вход стоит 11 €, бери билет онлайн или на месте.",
-   "en": "Watch the 4K classic with a live orchestra on December 5 at 17:00 in Kino Úsmev. It costs 11 €, get your ticket online or at the door.",
-   "sk": "Uži si klasiku v 4K s živým orchestrom 5. decembra o 17:00 v Kino Úsmev. Vstup stojí 11 €, lístok si kúp online alebo na mieste."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/perinbaba-s-komornym-symfonickym-orchestrom-lHzlU33BZK",
-  "source": "visitkosice",
-  "found_at": "2026-12-05",
-  "expires_at": "2026-12-05",
-  "score": 80,
-  "worth": "11 EUR",
-  "status": "pending"
- },
- {
   "id": "956c170587df",
   "title": {
    "uk": "NOC V DŽUNGLI — нічна прогулянка джунглями",
