@@ -174,52 +174,6 @@
   "fails": 0
  },
  {
-  "id": "01e9d0a35fd8",
-  "title": {
-   "uk": "The Escapists 2",
-   "ru": "The Escapists 2",
-   "en": "The Escapists 2",
-   "sk": "The Escapists 2"
-  },
-  "text": {
-   "uk": "The Escapists 2 у Steam зараз за 45₴ замість 450₴. Гарний момент забрати 🎮",
-   "ru": "The Escapists 2 в Steam сейчас за 45₴ вместо 450₴. Хороший момент забрать 🎮",
-   "en": "The Escapists 2 on Steam is 45₴ instead of 450₴ right now. A good moment to grab it 🎮",
-   "sk": "The Escapists 2 v Steam je teraz za 45₴ namiesto 450₴. Dobrý čas ju chytiť 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/641990/",
-  "source": "steam-chart",
-  "found_at": "2026-11-23",
-  "expires_at": "2026-12-05",
-  "score": 90,
-  "worth": 450.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 66,
-  "deal": {
-   "game": "The Escapists 2",
-   "pct": 90,
-   "old": "450₴",
-   "new": "45₴",
-   "store": "Steam",
-   "rank_sales": null,
-   "rank_play": null
-  },
-  "desc": "Genres: Indie, Simulation, Strategy. Craft, Steal, Brawl and Escape! It’s time to bust out of the toughest prisons in the world as you return to the life of an inmate in The Escapists 2, now with multiplayer! Have you got what it takes to escape?",
-  "blurb": {
-   "uk": "Симулятор: крадеш речі, б'єшся та шукаєш способи втекти з найсуворіших в'язниць",
-   "ru": "Симулятор: крадешь вещи, дерешься и ищешь способы сбежать из самых суровых тюрем",
-   "en": "Simulation: steal items, brawl and find ways to escape from the toughest prisons",
-   "sk": "Simulátor: kradneš veci, biješ sa a hľadáš spôsoby, ako utiecť z najprísnejších väzníc"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
   "id": "88b214e52d88",
   "title": {
    "uk": "Red Dead Redemption 2",
@@ -342,7 +296,7 @@
    "old": "1 599₴",
    "new": "159₴",
    "store": "Steam",
-   "rank_sales": 57,
+   "rank_sales": 58,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Hogwarts Legacy is an immersive, open-world action RPG. Now you can take control of the action and be at the center of your own adventure in the wizarding world.",
@@ -388,7 +342,7 @@
    "old": "1 475₴",
    "new": "413₴",
    "store": "Steam",
-   "rank_sales": 36,
+   "rank_sales": 34,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Hinako's hometown is engulfed in fog, driving her to fight grotesque monsters and solve eerie puzzles. Uncover the disturbing beauty hidden in terror.",
@@ -434,7 +388,7 @@
    "old": "1 315₴",
    "new": "368₴",
    "store": "Steam",
-   "rank_sales": 79,
+   "rank_sales": 78,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Investigating a letter from his late wife, James returns to where they made so many memories - Silent Hill. What he finds is a ghost town, prowled by disturbing monsters and cloaked in deep fog. Confront the monsters, solve puzzles, and search for traces of your wife in this remake of SILENT HILL 2.",
@@ -526,7 +480,7 @@
    "old": "759₴",
    "new": "189₴",
    "store": "Steam",
-   "rank_sales": 76,
+   "rank_sales": 73,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Take back the city of Tertium from hordes of bloodthirsty foes in this intense and brutal action shooter. Warhammer 40,000: Darktide is the new co-op focused experience from the award-winning team behind the Vermintide series. As Tertium falls, Rejects Will Rise.",
@@ -572,7 +526,7 @@
    "old": "415₴",
    "new": "62₴",
    "store": "Steam",
-   "rank_sales": 92,
+   "rank_sales": 89,
    "rank_play": null
   },
   "desc": "Genres: Adventure, Simulation, Sports. Discover an authentic hunting game in a dynamic open world that reacts to your every move. Track prey, face unscripted encounters, and master the hunt alone or with friends.",
@@ -1284,7 +1238,7 @@
    "old": "1 400₴",
    "new": "350₴",
    "store": "Steam",
-   "rank_sales": 97,
+   "rank_sales": null,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Half-Life: Alyx is Valve’s VR return to the Half-Life series. It’s the story of an impossible fight against a vicious alien race known as the Combine, set between the events of Half-Life and Half-Life 2. Playing as Alyx Vance, you are humanity’s only chance for survival.",
@@ -1330,7 +1284,7 @@
    "old": "509₴",
    "new": "152₴",
    "store": "Steam",
-   "rank_sales": 83,
+   "rank_sales": 81,
    "rank_play": 75
   },
   "desc": "Genres: Action. Deep Rock Galactic is a 1-4 player co-op FPS featuring dwarven space miners, procedurally-generated destructible environments, and endless hordes of alien monsters. Explore cave systems, mine for minerals, and work together to survive!",
@@ -1376,7 +1330,7 @@
    "old": "949₴",
    "new": "246₴",
    "store": "Steam",
-   "rank_sales": 100,
+   "rank_sales": null,
    "rank_play": null
   },
   "desc": "Genres: Action. Welcome to a new world! In Monster Hunter: World, the latest installment in the series, you can enjoy the ultimate hunting experience, using everything at your disposal to hunt monsters in a new world teeming with surprises and excitement.",
