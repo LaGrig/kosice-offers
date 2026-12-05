@@ -1207,5 +1207,219 @@
    "sk": "Simulátor prežitia: prežívaš v otvorenom svete s parkourom a krásnou krajinou"
   },
   "miss": 0
+ },
+ {
+  "id": "76e07b3950cd",
+  "title": {
+   "uk": "SAMURAI SHODOWN",
+   "ru": "SAMURAI SHODOWN",
+   "en": "SAMURAI SHODOWN",
+   "sk": "SAMURAI SHODOWN"
+  },
+  "text": {
+   "uk": "SAMURAI SHODOWN у Epic Games Store зараз за 106₴ замість 709₴. Студентський бюджет скаже дякую 🎮",
+   "ru": "SAMURAI SHODOWN в Epic Games Store сейчас за 106₴ вместо 709₴. Студенческий бюджет скажет спасибо 🎮",
+   "en": "SAMURAI SHODOWN on Epic Games Store is 106₴ instead of 709₴ right now. Your student budget will thank you 🎮",
+   "sk": "SAMURAI SHODOWN v Epic Games Store je teraz za 106₴ namiesto 709₴. Tvoj študentský rozpočet poďakuje 🎮"
+  },
+  "category": "games",
+  "link": "https://store.epicgames.com/p/samurai-shodown-reboot",
+  "source": "epic-charts",
+  "found_at": "2026-12-05",
+  "expires_at": "2026-12-22",
+  "score": 90,
+  "worth": 709.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 58,
+  "deal": {
+   "game": "SAMURAI SHODOWN",
+   "pct": 85,
+   "old": "709₴",
+   "new": "106₴",
+   "store": "Epic Games Store",
+   "rank_sales": 58
+  },
+  "desc": "Genres: Action, Fighting, Online Multiplayer, Single Player. SAMURAI REBOOT! A brand new SAMURAI SHODOWN game takes aim for the world stage!",
+  "blurb": {
+   "uk": "Файтинг: б'єшся на мечах у запеклих поєдинках",
+   "ru": "Файтинг: сражаешься на мечах в запеклых поединках",
+   "en": "Fighting: fight with swords in intense battles",
+   "sk": "Fighting: bojuješ s mečmi v napätých súbojoch"
+  },
+  "status": "active"
+ },
+ {
+  "id": "d7b40f10c040",
+  "title": {
+   "uk": "Half-Life: Alyx",
+   "ru": "Half-Life: Alyx",
+   "en": "Half-Life: Alyx",
+   "sk": "Half-Life: Alyx"
+  },
+  "text": {
+   "uk": "Half-Life: Alyx у Steam зараз за 350₴ замість 1 400₴. Не пропусти 🎮",
+   "ru": "Half-Life: Alyx в Steam сейчас за 350₴ вместо 1 400₴. Не пропусти 🎮",
+   "en": "Half-Life: Alyx on Steam is 350₴ instead of 1 400₴ right now. Don't miss it 🎮",
+   "sk": "Half-Life: Alyx v Steam je teraz za 350₴ namiesto 1 400₴. Nenechaj si ujsť 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/546560/",
+  "source": "steam-chart",
+  "found_at": "2026-12-05",
+  "expires_at": "2026-12-09",
+  "score": 90,
+  "worth": 1400.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 72,
+  "deal": {
+   "game": "Half-Life: Alyx",
+   "pct": 75,
+   "old": "1 400₴",
+   "new": "350₴",
+   "store": "Steam",
+   "rank_sales": 72,
+   "rank_play": null
+  },
+  "desc": "Genres: Action, Adventure. Half-Life: Alyx is Valve’s VR return to the Half-Life series. It’s the story of an impossible fight against a vicious alien race known as the Combine, set between the events of Half-Life and Half-Life 2. Playing as Alyx Vance, you are humanity’s only chance for survival.",
+  "blurb": {
+   "uk": "Пригода: борешся проти загарбників-прибульців у віртуальній реальності",
+   "ru": "Приключение: сражаешься с захватчиками-пришельцами в виртуальной реальности",
+   "en": "Adventure: fight against alien invaders in virtual reality",
+   "sk": "Dobrodružstvo: bojuješ proti mimozemským agresorom vo virtuálnej realite"
+  },
+  "status": "active"
+ },
+ {
+  "id": "2688a72b50c2",
+  "title": {
+   "uk": "Deep Rock Galactic",
+   "ru": "Deep Rock Galactic",
+   "en": "Deep Rock Galactic",
+   "sk": "Deep Rock Galactic"
+  },
+  "text": {
+   "uk": "Deep Rock Galactic у Steam зараз за 152₴ замість 509₴. Не пропусти 🎮",
+   "ru": "Deep Rock Galactic в Steam сейчас за 152₴ вместо 509₴. Не пропусти 🎮",
+   "en": "Deep Rock Galactic on Steam is 152₴ instead of 509₴ right now. Don't miss it 🎮",
+   "sk": "Deep Rock Galactic v Steam je teraz za 152₴ namiesto 509₴. Nenechaj si ujsť 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/548430/",
+  "source": "steam-chart",
+  "found_at": "2026-12-05",
+  "expires_at": "2026-12-17",
+  "score": 90,
+  "worth": 509.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 81,
+  "deal": {
+   "game": "Deep Rock Galactic",
+   "pct": 70,
+   "old": "509₴",
+   "new": "152₴",
+   "store": "Steam",
+   "rank_sales": 93,
+   "rank_play": 81
+  },
+  "desc": "Genres: Action. Deep Rock Galactic is a 1-4 player co-op FPS featuring dwarven space miners, procedurally-generated destructible environments, and endless hordes of alien monsters. Explore cave systems, mine for minerals, and work together to survive!",
+  "blurb": {
+   "uk": "Екшен: видобуваєш мінерали в печерах та відбиваєшся від натовпів інопланетних монстрів разом із друзями",
+   "ru": "Экшен: добываешь минералы в пещерах и отбиваешься от толп инопланетных монстров вместе с друзьями",
+   "en": "Action: mine minerals in caves and fight off hordes of alien monsters together with your friends",
+   "sk": "Akčná hra: ťažíš minerály v jaskyniach a spolu s kamarátmi bojuješ proti hordám mimozemských monster"
+  },
+  "status": "active"
+ },
+ {
+  "id": "0f12fa110e52",
+  "title": {
+   "uk": "Monster Hunter: World",
+   "ru": "Monster Hunter: World",
+   "en": "Monster Hunter: World",
+   "sk": "Monster Hunter: World"
+  },
+  "text": {
+   "uk": "Monster Hunter: World у Steam зараз за 246₴ замість 949₴. Саме час додати до бібліотеки 🎮",
+   "ru": "Monster Hunter: World в Steam сейчас за 246₴ вместо 949₴. Самое время добавить в библиотеку 🎮",
+   "en": "Monster Hunter: World on Steam is 246₴ instead of 949₴ right now. Time to add it to your library 🎮",
+   "sk": "Monster Hunter: World v Steam je teraz za 246₴ namiesto 949₴. Čas pridať ju do knižnice 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/582010/",
+  "source": "steam-chart",
+  "found_at": "2026-12-05",
+  "expires_at": "2026-12-17",
+  "score": 90,
+  "worth": 949.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 86,
+  "deal": {
+   "game": "Monster Hunter: World",
+   "pct": 74,
+   "old": "949₴",
+   "new": "246₴",
+   "store": "Steam",
+   "rank_sales": 86,
+   "rank_play": null
+  },
+  "desc": "Genres: Action. Welcome to a new world! In Monster Hunter: World, the latest installment in the series, you can enjoy the ultimate hunting experience, using everything at your disposal to hunt monsters in a new world teeming with surprises and excitement.",
+  "blurb": {
+   "uk": "Екшен: полюєш на монстрів у новому світі, використовуючи все доступне спорядження",
+   "ru": "Экшен: охотишься на монстров в новом мире, используя всё доступное снаряжение",
+   "en": "Action: hunt monsters in a new world using all the gear at your disposal",
+   "sk": "Akcia: lovíš monštá v novom svete a využívaš všetku dostupnú výbavu"
+  },
+  "status": "active"
+ },
+ {
+  "id": "addecff6f8ed",
+  "title": {
+   "uk": "MONSTER HUNTER RISE",
+   "ru": "MONSTER HUNTER RISE",
+   "en": "MONSTER HUNTER RISE",
+   "sk": "MONSTER HUNTER RISE"
+  },
+  "text": {
+   "uk": "MONSTER HUNTER RISE у Steam зараз за 279₴ замість 1 399₴. Гарний момент забрати 🎮",
+   "ru": "MONSTER HUNTER RISE в Steam сейчас за 279₴ вместо 1 399₴. Хороший момент забрать 🎮",
+   "en": "MONSTER HUNTER RISE on Steam is 279₴ instead of 1 399₴ right now. A good moment to grab it 🎮",
+   "sk": "MONSTER HUNTER RISE v Steam je teraz za 279₴ namiesto 1 399₴. Dobrý čas ju chytiť 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/1446780/",
+  "source": "steam-chart",
+  "found_at": "2026-12-05",
+  "expires_at": "2026-12-17",
+  "score": 90,
+  "worth": 1399.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 98,
+  "deal": {
+   "game": "MONSTER HUNTER RISE",
+   "pct": 80,
+   "old": "1 399₴",
+   "new": "279₴",
+   "store": "Steam",
+   "rank_sales": 98,
+   "rank_play": null
+  },
+  "desc": "Genres: Action. Rise to the challenge and join the hunt! In Monster Hunter Rise, the latest installment in the award-winning and top-selling Monster Hunter series, you’ll become a hunter, explore brand new maps and use a variety of weapons to take down fearsome monsters as part of an all-new storyline.",
+  "blurb": {
+   "uk": "Екшен: стаєш мисливцем, досліджуєш нові карти та полюєш на грізних монстрів",
+   "ru": "Экшен: становишься охотником, исследуешь новые карты и сражаешься с грозными монстрами",
+   "en": "Action: become a hunter, explore new maps and take down fearsome monsters",
+   "sk": "Akcia: staneš sa lovcom, prieskúmaš nové mapy a lovíš hrozivé monstra"
+  },
+  "status": "active"
  }
 ]
