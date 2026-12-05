@@ -250,7 +250,7 @@
    "old": "2 599₴",
    "new": "649₴",
    "store": "Steam",
-   "rank_sales": 16,
+   "rank_sales": 15,
    "rank_play": 14
   },
   "desc": "Genres: Action, Adventure. Arthur Morgan and the Van der Linde Gang are outlaws on the run. With federal agents and bounty hunters massing on their heels, the gang must rob, steal, and fight their way across the rugged heartland in order to survive.",
@@ -342,7 +342,7 @@
    "old": "1 599₴",
    "new": "159₴",
    "store": "Steam",
-   "rank_sales": 73,
+   "rank_sales": 72,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Hogwarts Legacy is an immersive, open-world action RPG. Now you can take control of the action and be at the center of your own adventure in the wizarding world.",
@@ -388,7 +388,7 @@
    "old": "1 475₴",
    "new": "413₴",
    "store": "Steam",
-   "rank_sales": 41,
+   "rank_sales": 38,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Hinako's hometown is engulfed in fog, driving her to fight grotesque monsters and solve eerie puzzles. Uncover the disturbing beauty hidden in terror.",
@@ -1248,7 +1248,8 @@
    "en": "Fighting: fight with swords in intense battles",
    "sk": "Fighting: bojuješ s mečmi v napätých súbojoch"
   },
-  "status": "active"
+  "status": "active",
+  "miss_p": 0
  },
  {
   "id": "d7b40f10c040",
@@ -1281,7 +1282,7 @@
    "old": "1 400₴",
    "new": "350₴",
    "store": "Steam",
-   "rank_sales": 72,
+   "rank_sales": 73,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Half-Life: Alyx is Valve’s VR return to the Half-Life series. It’s the story of an impossible fight against a vicious alien race known as the Combine, set between the events of Half-Life and Half-Life 2. Playing as Alyx Vance, you are humanity’s only chance for survival.",
@@ -1291,7 +1292,8 @@
    "en": "Adventure: fight against alien invaders in virtual reality",
    "sk": "Dobrodružstvo: bojuješ proti mimozemským agresorom vo virtuálnej realite"
   },
-  "status": "active"
+  "status": "active",
+  "miss_p": 0
  },
  {
   "id": "2688a72b50c2",
@@ -1324,7 +1326,7 @@
    "old": "509₴",
    "new": "152₴",
    "store": "Steam",
-   "rank_sales": 93,
+   "rank_sales": 95,
    "rank_play": 81
   },
   "desc": "Genres: Action. Deep Rock Galactic is a 1-4 player co-op FPS featuring dwarven space miners, procedurally-generated destructible environments, and endless hordes of alien monsters. Explore cave systems, mine for minerals, and work together to survive!",
@@ -1334,7 +1336,8 @@
    "en": "Action: mine minerals in caves and fight off hordes of alien monsters together with your friends",
    "sk": "Akčná hra: ťažíš minerály v jaskyniach a spolu s kamarátmi bojuješ proti hordám mimozemských monster"
   },
-  "status": "active"
+  "status": "active",
+  "miss_p": 0
  },
  {
   "id": "0f12fa110e52",
@@ -1367,7 +1370,7 @@
    "old": "949₴",
    "new": "246₴",
    "store": "Steam",
-   "rank_sales": 86,
+   "rank_sales": 85,
    "rank_play": null
   },
   "desc": "Genres: Action. Welcome to a new world! In Monster Hunter: World, the latest installment in the series, you can enjoy the ultimate hunting experience, using everything at your disposal to hunt monsters in a new world teeming with surprises and excitement.",
@@ -1377,7 +1380,8 @@
    "en": "Action: hunt monsters in a new world using all the gear at your disposal",
    "sk": "Akcia: lovíš monštá v novom svete a využívaš všetku dostupnú výbavu"
   },
-  "status": "active"
+  "status": "active",
+  "miss_p": 0
  },
  {
   "id": "addecff6f8ed",
@@ -1420,6 +1424,7 @@
    "en": "Action: become a hunter, explore new maps and take down fearsome monsters",
    "sk": "Akcia: staneš sa lovcom, prieskúmaš nové mapy a lovíš hrozivé monstra"
   },
-  "status": "active"
+  "status": "active",
+  "miss_p": 0
  }
 ]
