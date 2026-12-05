@@ -215,7 +215,7 @@
    "sk": "Simulátor: kradneš veci, biješ sa a hľadáš spôsoby, ako utiecť z najprísnejších väzníc"
   },
   "status": "active",
-  "miss_p": 0,
+  "miss_p": 1,
   "fails": 0,
   "miss": 0
  },
@@ -250,7 +250,7 @@
    "old": "2 599₴",
    "new": "649₴",
    "store": "Steam",
-   "rank_sales": 11,
+   "rank_sales": 10,
    "rank_play": 14
   },
   "desc": "Genres: Action, Adventure. Arthur Morgan and the Van der Linde Gang are outlaws on the run. With federal agents and bounty hunters massing on their heels, the gang must rob, steal, and fight their way across the rugged heartland in order to survive.",
@@ -342,7 +342,7 @@
    "old": "1 599₴",
    "new": "159₴",
    "store": "Steam",
-   "rank_sales": 58,
+   "rank_sales": 57,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Hogwarts Legacy is an immersive, open-world action RPG. Now you can take control of the action and be at the center of your own adventure in the wizarding world.",
@@ -434,7 +434,7 @@
    "old": "1 315₴",
    "new": "368₴",
    "store": "Steam",
-   "rank_sales": 82,
+   "rank_sales": 79,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Investigating a letter from his late wife, James returns to where they made so many memories - Silent Hill. What he finds is a ghost town, prowled by disturbing monsters and cloaked in deep fog. Confront the monsters, solve puzzles, and search for traces of your wife in this remake of SILENT HILL 2.",
@@ -526,7 +526,7 @@
    "old": "759₴",
    "new": "189₴",
    "store": "Steam",
-   "rank_sales": 77,
+   "rank_sales": 76,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Take back the city of Tertium from hordes of bloodthirsty foes in this intense and brutal action shooter. Warhammer 40,000: Darktide is the new co-op focused experience from the award-winning team behind the Vermintide series. As Tertium falls, Rejects Will Rise.",
@@ -1113,7 +1113,7 @@
    "old": "533₴",
    "new": "106₴",
    "store": "Steam",
-   "rank_sales": 67,
+   "rank_sales": 63,
    "rank_play": null
   },
   "desc": "Genres: RPG. Twenty-five years after the bombs fall, you and your fellow Vault Dwellers emerge into post-nuclear America. Join millions of players as you explore, build, quest, and triumph in a massive open-world multiplayer adventure.",
@@ -1284,7 +1284,7 @@
    "old": "1 400₴",
    "new": "350₴",
    "store": "Steam",
-   "rank_sales": 84,
+   "rank_sales": 97,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Half-Life: Alyx is Valve’s VR return to the Half-Life series. It’s the story of an impossible fight against a vicious alien race known as the Combine, set between the events of Half-Life and Half-Life 2. Playing as Alyx Vance, you are humanity’s only chance for survival.",
@@ -1376,7 +1376,7 @@
    "old": "949₴",
    "new": "246₴",
    "store": "Steam",
-   "rank_sales": 98,
+   "rank_sales": 100,
    "rank_play": null
   },
   "desc": "Genres: Action. Welcome to a new world! In Monster Hunter: World, the latest installment in the series, you can enjoy the ultimate hunting experience, using everything at your disposal to hunt monsters in a new world teeming with surprises and excitement.",
