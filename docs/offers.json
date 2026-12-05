@@ -1249,7 +1249,8 @@
    "sk": "Fighting: bojuješ s mečmi v napätých súbojoch"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "d7b40f10c040",
@@ -1293,7 +1294,8 @@
    "sk": "Dobrodružstvo: bojuješ proti mimozemským agresorom vo virtuálnej realite"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "2688a72b50c2",
@@ -1337,7 +1339,8 @@
    "sk": "Akčná hra: ťažíš minerály v jaskyniach a spolu s kamarátmi bojuješ proti hordám mimozemských monster"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "0f12fa110e52",
@@ -1381,7 +1384,8 @@
    "sk": "Akcia: lovíš monštá v novom svete a využívaš všetku dostupnú výbavu"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "addecff6f8ed",
@@ -1425,7 +1429,8 @@
    "sk": "Akcia: staneš sa lovcom, prieskúmaš nové mapy a lovíš hrozivé monstra"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "5b27cd0b972c",
