@@ -1426,5 +1426,120 @@
   },
   "status": "active",
   "miss_p": 0
+ },
+ {
+  "id": "5b27cd0b972c",
+  "title": {
+   "uk": "Mikulášsky swap — обмін речами та іграшками",
+   "ru": "Mikulášsky swap — обмен вещами и игрушками",
+   "en": "Mikulášsky swap — clothes and toys exchange",
+   "sk": "Mikulášsky swap — výmena oblečenia a hračiek"
+  },
+  "text": {
+   "uk": "Заходь 5 грудня о 10:00 у Výmenník Wuppertálska на Titogradská 1398/17. Вхід коштує 2 €, якщо немає речей для обміну, або принось до 10 чистих речей і забирай нові скарби.",
+   "ru": "Загляни 5 декабря в 10:00 в Výmenník Wuppertálska на Titogradská 1398/17. Вход стоит 2 €, если нет вещей для обмена, или приноси до 10 чистых вещей и забирай новые сокровища.",
+   "en": "Come by on December 5th at 10:00 to Výmenník Wuppertálska at Titogradská 1398/17. Entry is 2 € if you have nothing to swap, or bring up to 10 clean items and take home new treasures.",
+   "sk": "Príď 5. decembra o 10:00 do Výmenníka Wuppertálska na Titogradská 1398/17. Vstup stojí 2 €, ak nemáš veci na výmenu, alebo prines do 10 čistých vecí a vyber si nové poklady."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/mikulassky-swap",
+  "source": "visitkosice",
+  "found_at": "2026-12-05",
+  "expires_at": "2026-12-05",
+  "score": 88,
+  "worth": "2 EUR",
+  "status": "pending"
+ },
+ {
+  "id": "c71085cf021c",
+  "title": {
+   "uk": "Mikulášska jazda na Vespách — благодійна поїздка на Веспах",
+   "ru": "Mikulášska jazda na Vespách — благотворительный заезд на Веспах",
+   "en": "Mikulášska jazda na Vespách — charity Vespa ride",
+   "sk": "Mikulášska jazda na Vespách — charitatívna jazda na Vespách"
+  },
+  "text": {
+   "uk": "Зберись 5 грудня о 15:00 у Vespa club Košice на Žriedlová 7. Вхід вільний, просто приходь і підтримай акцію.",
+   "ru": "Встречайся 5 декабря в 15:00 в Vespa club Košice на Žriedlová 7. Вход бесплатный, просто приходи и поддержи акцию.",
+   "en": "Meet on December 5th at 15:00 at Vespa club Košice on Žriedlová 7. It's free, just come and join the ride.",
+   "sk": "Príď 5. decembra o 15:00 do Vespa club Košice na Žriedlovú 7. Vstup je voľný, stačí prísť a zapojiť sa."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/mikulasska-jazda-na-vespach",
+  "source": "visitkosice",
+  "found_at": "2026-12-05",
+  "expires_at": "2026-12-05",
+  "score": 88,
+  "worth": "Vstup voľný",
+  "status": "pending"
+ },
+ {
+  "id": "993a94cff3b9",
+  "title": {
+   "uk": "Perinbaba — казка з живим оркестром",
+   "ru": "Perinbaba — сказка с живым оркестром",
+   "en": "Perinbaba — fairy tale with live orchestra",
+   "sk": "Perinbaba — rozprávka s živým orchestrom"
+  },
+  "text": {
+   "uk": "Дивись класику в 4K під живу музику 5 грудня о 17:00 у Kino Úsmev. Вхід коштує 11 €, купуй квиток онлайн або на місці.",
+   "ru": "Смотри классику в 4K под живую музыку 5 декабря в 17:00 в Kino Úsmev. Вход стоит 11 €, бери билет онлайн или на месте.",
+   "en": "Watch the 4K classic with a live orchestra on December 5 at 17:00 in Kino Úsmev. It costs 11 €, get your ticket online or at the door.",
+   "sk": "Uži si klasiku v 4K s živým orchestrom 5. decembra o 17:00 v Kino Úsmev. Vstup stojí 11 €, lístok si kúp online alebo na mieste."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/perinbaba-s-komornym-symfonickym-orchestrom-lHzlU33BZK",
+  "source": "visitkosice",
+  "found_at": "2026-12-05",
+  "expires_at": "2026-12-05",
+  "score": 80,
+  "worth": "11 EUR",
+  "status": "pending"
+ },
+ {
+  "id": "956c170587df",
+  "title": {
+   "uk": "NOC V DŽUNGLI — нічна прогулянка джунглями",
+   "ru": "NOC V DŽUNGLI — ночная прогулка по джунглям",
+   "en": "NOC V DŽUNGLI — night jungle tour",
+   "sk": "NOC V DŽUNGLI — nočná prehliadka džungle"
+  },
+  "text": {
+   "uk": "Це нічна екскурсія 5 грудня о 18:00 у Botanická záhrada UPJŠ. Вхід коштує 8 €, купуй квиток і йди дивитися тропіки.",
+   "ru": "Это ночная экскурсия 5 декабря в 18:00 в Botanická záhrada UPJŠ. Вход стоит 8 €, покупай билет и иди смотреть тропики.",
+   "en": "It's a night tour on December 5th at 6 PM at Botanická záhrada UPJŠ. It costs 8 €, just buy a ticket and enjoy the tropics.",
+   "sk": "Je to nočná prehliadka 5. decembra o 18:00 v Botanickej záhrade UPJŠ. Vstup stojí 8 €, kúp si lístok a choď pozerať tropiky."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/noc-v-dzungli-sWFFmzk9e3",
+  "source": "visitkosice",
+  "found_at": "2026-12-05",
+  "expires_at": "2026-12-05",
+  "score": 80,
+  "worth": "8 EUR",
+  "status": "pending"
+ },
+ {
+  "id": "62edd0924434",
+  "title": {
+   "uk": "Mikulášska OPEN BOWL — скейтинг на Микулаша",
+   "ru": "Mikulášska OPEN BOWL — скейтинг на Николая",
+   "en": "Mikulášska OPEN BOWL — skating for St. Nicholas",
+   "sk": "Mikulášska OPEN BOWL — korčuľovanie na Mikuláša"
+  },
+  "text": {
+   "uk": "Приходь покататися 6 грудня об 11:00 у Výmenník Ľudová. Вхід безкоштовний, просто бери дошку та друзів.",
+   "ru": "Приходи покататься 6 декабря в 11:00 в Výmenník Ľudová. Вход бесплатный, просто бери доску и друзей.",
+   "en": "Come skate on December 6th at 11:00 at Výmenník Ľudová. Entry is free, just bring your board and friends.",
+   "sk": "Príď sa prejázdiť 6. decembra o 11:00 do Výmenníka Ľudová. Vstup je voľný, stačí vziať dosku a kamošov."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/mikulasska-open-bowl",
+  "source": "visitkosice",
+  "found_at": "2026-12-05",
+  "expires_at": "2026-12-06",
+  "score": 90,
+  "worth": "Vstup voľný",
+  "status": "pending"
  }
 ]
