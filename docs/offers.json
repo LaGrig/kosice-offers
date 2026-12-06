@@ -1348,30 +1348,5 @@
   "miss_p": 0,
   "fails": 0,
   "miss": 0
- },
- {
-  "id": "62edd0924434",
-  "title": {
-   "uk": "Mikulášska OPEN BOWL — скейтинг на Микулаша",
-   "ru": "Mikulášska OPEN BOWL — скейтинг на Николая",
-   "en": "Mikulášska OPEN BOWL — skating for St. Nicholas",
-   "sk": "Mikulášska OPEN BOWL — korčuľovanie na Mikuláša"
-  },
-  "text": {
-   "uk": "Приходь покататися 6 грудня об 11:00 у Výmenník Ľudová. Вхід безкоштовний, просто бери дошку та друзів.",
-   "ru": "Приходи покататься 6 декабря в 11:00 в Výmenník Ľudová. Вход бесплатный, просто бери доску и друзей.",
-   "en": "Come skate on December 6th at 11:00 at Výmenník Ľudová. Entry is free, just bring your board and friends.",
-   "sk": "Príď sa prejázdiť 6. decembra o 11:00 do Výmenníka Ľudová. Vstup je voľný, stačí vziať dosku a kamošov."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/mikulasska-open-bowl",
-  "source": "visitkosice",
-  "found_at": "2026-12-05",
-  "expires_at": "2026-12-06",
-  "score": 90,
-  "worth": "Vstup voľný",
-  "status": "active",
-  "approved_at": "2026-12-05",
-  "fails": 0
  }
 ]
