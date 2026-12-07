@@ -174,144 +174,6 @@
   "fails": 0
  },
  {
-  "id": "88b214e52d88",
-  "title": {
-   "uk": "Red Dead Redemption 2",
-   "ru": "Red Dead Redemption 2",
-   "en": "Red Dead Redemption 2",
-   "sk": "Red Dead Redemption 2"
-  },
-  "text": {
-   "uk": "Red Dead Redemption 2 у Steam зараз за 649₴ замість 2 599₴. Не пропусти 🎮",
-   "ru": "Red Dead Redemption 2 в Steam сейчас за 649₴ вместо 2 599₴. Не пропусти 🎮",
-   "en": "Red Dead Redemption 2 on Steam is 649₴ instead of 2 599₴ right now. Don't miss it 🎮",
-   "sk": "Red Dead Redemption 2 v Steam je teraz za 649₴ namiesto 2 599₴. Nenechaj si ujsť 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/1174180/",
-  "source": "steam-chart",
-  "found_at": "2026-11-24",
-  "expires_at": "2026-12-07",
-  "score": 90,
-  "worth": 2599.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 2,
-  "deal": {
-   "game": "Red Dead Redemption 2",
-   "pct": 75,
-   "old": "2 599₴",
-   "new": "649₴",
-   "store": "Steam",
-   "rank_sales": 6,
-   "rank_play": 13
-  },
-  "desc": "Genres: Action, Adventure. Arthur Morgan and the Van der Linde Gang are outlaws on the run. With federal agents and bounty hunters massing on their heels, the gang must rob, steal, and fight their way across the rugged heartland in order to survive.",
-  "blurb": {
-   "uk": "Пригода: виживаєш у диких землях, грабуєш та б'єшся разом із бандою",
-   "ru": "Приключение: выживаешь в диких землях, грабишь и сражаешься вместе с бандой",
-   "en": "Adventure: survive in the rugged heartland, rob and fight with your gang",
-   "sk": "Dobrodružstvo: prežívaš v divokej krajine, rabuješ a bojuješ sa svojím gangom"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
-  "id": "5e3f2ca21269",
-  "title": {
-   "uk": "Workers & Resources: Soviet Republic",
-   "ru": "Workers & Resources: Soviet Republic",
-   "en": "Workers & Resources: Soviet Republic",
-   "sk": "Workers & Resources: Soviet Republic"
-  },
-  "text": {
-   "uk": "Workers & Resources: Soviet Republic у Steam зараз за 149₴ замість 599₴. Саме час додати до бібліотеки 🎮",
-   "ru": "Workers & Resources: Soviet Republic в Steam сейчас за 149₴ вместо 599₴. Самое время добавить в библиотеку 🎮",
-   "en": "Workers & Resources: Soviet Republic on Steam is 149₴ instead of 599₴ right now. Time to add it to your library 🎮",
-   "sk": "Workers & Resources: Soviet Republic v Steam je teraz za 149₴ namiesto 599₴. Čas pridať ju do knižnice 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/784150/",
-  "source": "steam-chart",
-  "found_at": "2026-11-24",
-  "expires_at": "2026-12-07",
-  "score": 90,
-  "worth": 599.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 39,
-  "deal": {
-   "game": "Workers & Resources: Soviet Republic",
-   "pct": 75,
-   "old": "599₴",
-   "new": "149₴",
-   "store": "Steam",
-   "rank_sales": null,
-   "rank_play": null
-  },
-  "desc": "Genres: Simulation, Strategy. Build a soviet republic from an impoverished country into a rich industrial superpower in a city builder with intricate production chains and a fully simulated global economy. Manage the lives of your citizens from education to work and party loyalty to criminal activity.",
-  "blurb": {
-   "uk": "Симулятор: будуєш індустріальну республіку та керуєш життям своїх громадян",
-   "ru": "Симулятор: строишь индустриальную республику и управляешь жизнью своих граждан",
-   "en": "Simulation: build an industrial republic and manage the lives of your citizens",
-   "sk": "Simulátor: buduješ priemyselnú republiku a spravuješ životy svojich občanov"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
-  "id": "1e5b5b06ad2e",
-  "title": {
-   "uk": "Hogwarts Legacy",
-   "ru": "Hogwarts Legacy",
-   "en": "Hogwarts Legacy",
-   "sk": "Hogwarts Legacy"
-  },
-  "text": {
-   "uk": "Hogwarts Legacy у Steam зараз за 159₴ замість 1 599₴. Студентський бюджет скаже дякую 🎮",
-   "ru": "Hogwarts Legacy в Steam сейчас за 159₴ вместо 1 599₴. Студенческий бюджет скажет спасибо 🎮",
-   "en": "Hogwarts Legacy on Steam is 159₴ instead of 1 599₴ right now. Your student budget will thank you 🎮",
-   "sk": "Hogwarts Legacy v Steam je teraz za 159₴ namiesto 1 599₴. Tvoj študentský rozpočet poďakuje 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/990080/",
-  "source": "steam-chart",
-  "found_at": "2026-11-24",
-  "expires_at": "2026-12-07",
-  "score": 90,
-  "worth": 1599.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 94,
-  "deal": {
-   "game": "Hogwarts Legacy",
-   "pct": 90,
-   "old": "1 599₴",
-   "new": "159₴",
-   "store": "Steam",
-   "rank_sales": 42,
-   "rank_play": null
-  },
-  "desc": "Genres: Action, Adventure, RPG. Hogwarts Legacy is an immersive, open-world action RPG. Now you can take control of the action and be at the center of your own adventure in the wizarding world.",
-  "blurb": {
-   "uk": "Екшен-RPG: вивчаєш магію та створюєш власну пригоду у відкритому світі",
-   "ru": "Экшен-RPG: изучаешь магию и создаешь собственное приключение в открытом мире",
-   "en": "Action RPG: learn magic and create your own adventure in an open world",
-   "sk": "Akčné RPG: študuješ mágiu a vytváraš vlastné dobrodružstvo v otvorenom svete"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
   "id": "083305381560",
   "title": {
    "uk": "SILENT HILL f",
@@ -342,7 +204,7 @@
    "old": "1 475₴",
    "new": "413₴",
    "store": "Steam",
-   "rank_sales": 26,
+   "rank_sales": 24,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Hinako's hometown is engulfed in fog, driving her to fight grotesque monsters and solve eerie puzzles. Uncover the disturbing beauty hidden in terror.",
@@ -388,7 +250,7 @@
    "old": "1 315₴",
    "new": "368₴",
    "store": "Steam",
-   "rank_sales": 52,
+   "rank_sales": 56,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Investigating a letter from his late wife, James returns to where they made so many memories - Silent Hill. What he finds is a ghost town, prowled by disturbing monsters and cloaked in deep fog. Confront the monsters, solve puzzles, and search for traces of your wife in this remake of SILENT HILL 2.",
@@ -526,7 +388,7 @@
    "old": "415₴",
    "new": "62₴",
    "store": "Steam",
-   "rank_sales": 80,
+   "rank_sales": 85,
    "rank_play": null
   },
   "desc": "Genres: Adventure, Simulation, Sports. Discover an authentic hunting game in a dynamic open world that reacts to your every move. Track prey, face unscripted encounters, and master the hunt alone or with friends.",
@@ -538,52 +400,6 @@
   },
   "status": "active",
   "miss_p": 0,
-  "fails": 0,
-  "miss": 0
- },
- {
-  "id": "c60abe692170",
-  "title": {
-   "uk": "Bloons TD 6",
-   "ru": "Bloons TD 6",
-   "en": "Bloons TD 6",
-   "sk": "Bloons TD 6"
-  },
-  "text": {
-   "uk": "Bloons TD 6 у Steam зараз за 43₴ замість 219₴. Студентський бюджет скаже дякую 🎮",
-   "ru": "Bloons TD 6 в Steam сейчас за 43₴ вместо 219₴. Студенческий бюджет скажет спасибо 🎮",
-   "en": "Bloons TD 6 on Steam is 43₴ instead of 219₴ right now. Your student budget will thank you 🎮",
-   "sk": "Bloons TD 6 v Steam je teraz za 43₴ namiesto 219₴. Tvoj študentský rozpočet poďakuje 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/960090/",
-  "source": "steam-chart",
-  "found_at": "2026-11-29",
-  "expires_at": "2026-12-07",
-  "score": 90,
-  "worth": 219.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 89,
-  "deal": {
-   "game": "Bloons TD 6",
-   "pct": 80,
-   "old": "219₴",
-   "new": "43₴",
-   "store": "Steam",
-   "rank_sales": null,
-   "rank_play": 51
-  },
-  "desc": "Genres: Strategy. The Bloons are back and better than ever! Get ready for a massive 3D tower defense game designed to give you hours and hours of the best strategy gaming available.",
-  "blurb": {
-   "uk": "Стратегія: розставляєш вежі, щоб захистити територію від повітряних кульок",
-   "ru": "Стратегия: расставляешь башни, чтобы защитить территорию от воздушных шаров",
-   "en": "Strategy: place towers to defend your territory from balloons",
-   "sk": "Stratégia: umiestnuješ veže, aby si chránil územie pred balónmi"
-  },
-  "status": "active",
-  "miss_p": 1,
   "fails": 0,
   "miss": 0
  },
@@ -949,52 +765,6 @@
   "fails": 0
  },
  {
-  "id": "4d411a23fee3",
-  "title": {
-   "uk": "Kingdom Two Crowns",
-   "ru": "Kingdom Two Crowns",
-   "en": "Kingdom Two Crowns",
-   "sk": "Kingdom Two Crowns"
-  },
-  "text": {
-   "uk": "Kingdom Two Crowns у Steam зараз за 83₴ замість 415₴. Не пропусти 🎮",
-   "ru": "Kingdom Two Crowns в Steam сейчас за 83₴ вместо 415₴. Не пропусти 🎮",
-   "en": "Kingdom Two Crowns on Steam is 83₴ instead of 415₴ right now. Don't miss it 🎮",
-   "sk": "Kingdom Two Crowns v Steam je teraz za 83₴ namiesto 415₴. Nenechaj si ujsť 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/701160/",
-  "source": "steam-chart",
-  "found_at": "2026-12-02",
-  "expires_at": "2026-12-07",
-  "score": 90,
-  "worth": 415.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 43,
-  "deal": {
-   "game": "Kingdom Two Crowns",
-   "pct": 80,
-   "old": "415₴",
-   "new": "83₴",
-   "store": "Steam",
-   "rank_sales": null,
-   "rank_play": null
-  },
-  "desc": "Genres: Adventure, Indie, Simulation, Strategy. Gather coins, build defenses and reclaim your fallen Kingdom. Explore and uncover secrets, unlock new technologies and protect your crown versus waves of Greed monsters that come at night. Kingdom is a solo or co-op micro-strategy and tower defense game set in an atmospheric pixel world.",
-  "blurb": {
-   "uk": "Стратегія: збираєш монети, будуєш захист та відновлюєш своє королівство",
-   "ru": "Стратегия: собираешь монеты, строишь защиту и восстанавливаешь свое королевство",
-   "en": "Strategy: gather coins, build defenses and reclaim your fallen kingdom",
-   "sk": "Stratégia: zbieraš mince, staváš obrany a obnovuješ svoje kráľovstvo"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
   "id": "331f148ee381",
   "title": {
    "uk": "Fallout 76",
@@ -1025,7 +795,7 @@
    "old": "533₴",
    "new": "106₴",
    "store": "Steam",
-   "rank_sales": 55,
+   "rank_sales": 54,
    "rank_play": null
   },
   "desc": "Genres: RPG. Twenty-five years after the bombs fall, you and your fellow Vault Dwellers emerge into post-nuclear America. Join millions of players as you explore, build, quest, and triumph in a massive open-world multiplayer adventure.",
