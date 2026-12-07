@@ -1329,7 +1329,8 @@
   "found_at": "2026-12-07",
   "expires_at": null,
   "score": 92,
-  "status": "pending"
+  "status": "active",
+  "approved_at": "2026-12-07"
  },
  {
   "id": "042a0ee14ac2",
