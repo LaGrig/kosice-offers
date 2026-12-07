@@ -1348,5 +1348,71 @@
   "miss_p": 0,
   "fails": 0,
   "miss": 0
+ },
+ {
+  "id": "f0143593b44d",
+  "title": {
+   "uk": "NAYTILUS — абонемент для студентів від 10 €",
+   "ru": "NAYTILUS — абонемент для студентов от 10 €",
+   "en": "NAYTILUS — student memberships from 10 €",
+   "sk": "NAYTILUS — študentské členstvo od 10 €"
+  },
+  "text": {
+   "uk": "Займайся спортом зі знижкою, наприклад, тиждень коштує всього 10 €. Завантажуй додаток NAYTILUS FITNESS або приходь у зал із ISIC.",
+   "ru": "Занимайся спортом со скидкой, например, неделя стоит всего 10 €. Скачивай приложение NAYTILUS FITNESS или приходи в зал с ISIC.",
+   "en": "Work out with a discount, for example, a week costs only 10 €. Download the NAYTILUS FITNESS app or visit the gym with your ISIC.",
+   "sk": "Tvrď v gymku s probabilisticou, napríklad týždeň ťa vyjde len na 10 €. Stiahni si appku NAYTILUS FITNESS alebo príď s ISIC."
+  },
+  "category": "places",
+  "link": "https://naytilus.sk/",
+  "source": "discovery",
+  "found_at": "2026-12-07",
+  "expires_at": null,
+  "score": 92,
+  "status": "pending"
+ },
+ {
+  "id": "042a0ee14ac2",
+  "title": {
+   "uk": "Golem Club — знижка 10% за ISIC",
+   "ru": "Golem Club — скидка 10% по ISIC",
+   "en": "Golem Club — 10% off with ISIC",
+   "sk": "Golem Club — 10 % zľava s ISIC"
+  },
+  "text": {
+   "uk": "Забирай знижку 10% на тренування в залі. Просто покажи свою картку ISIC на касі.",
+   "ru": "Забирай скидку 10% на тренировки в зале. Просто покажи свою карту ISIC на кассе.",
+   "en": "Get a 10% discount on your gym workouts. Just show your ISIC card at the desk.",
+   "sk": "Získej si 10 % zľavu na fitness tréningy. Stačí ukázať ISIC kartu na recepcii."
+  },
+  "category": "places",
+  "link": "https://www.golemclub.sk/sk/cennik/kosice",
+  "source": "discovery",
+  "found_at": "2026-12-07",
+  "expires_at": null,
+  "score": 80,
+  "status": "pending"
+ },
+ {
+  "id": "e848eaddc7df",
+  "title": {
+   "uk": "Slovenské technické múzeum — вхід за 5 €",
+   "ru": "Slovenské technické múzeum — вход за 5 €",
+   "en": "Slovenské technické múzeum — entry for 5 €",
+   "sk": "Slovenské technické múzeum — vstup za 5 €"
+  },
+  "text": {
+   "uk": "Забирай квиток зі знижкою за 5 € замість 10 €. Просто покажи свій ISIC на касі.",
+   "ru": "Забирай билет со скидкой за 5 € вместо 10 €. Просто покажи свой ISIC на кассе.",
+   "en": "Get your ticket for 5 € instead of 10 €. Just show your ISIC at the ticket desk.",
+   "sk": "Získej lístok za 5 € namiesto 10 €. Stačí ukázať tvoj ISIC v pokladni."
+  },
+  "category": "places",
+  "link": "https://stm-ke.sk/sk/pobocky/sidelna-budova-v-kosiciach/vstupne",
+  "source": "discovery",
+  "found_at": "2026-12-07",
+  "expires_at": "2027-12-31",
+  "score": 85,
+  "status": "pending"
  }
 ]
