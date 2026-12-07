@@ -215,7 +215,7 @@
    "sk": "Dobrodružstvo: prežívaš v divokej krajine, rabuješ a bojuješ sa svojím gangom"
   },
   "status": "active",
-  "miss_p": 0,
+  "miss_p": 1,
   "fails": 0,
   "miss": 0
  },
@@ -261,7 +261,7 @@
    "sk": "Simulátor: buduješ priemyselnú republiku a spravuješ životy svojich občanov"
   },
   "status": "active",
-  "miss_p": 0,
+  "miss_p": 1,
   "fails": 0,
   "miss": 0
  },
@@ -307,7 +307,7 @@
    "sk": "Akčné RPG: študuješ mágiu a vytváraš vlastné dobrodružstvo v otvorenom svete"
   },
   "status": "active",
-  "miss_p": 0,
+  "miss_p": 1,
   "fails": 0,
   "miss": 0
  },
@@ -388,7 +388,7 @@
    "old": "1 315₴",
    "new": "368₴",
    "store": "Steam",
-   "rank_sales": 53,
+   "rank_sales": 52,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Investigating a letter from his late wife, James returns to where they made so many memories - Silent Hill. What he finds is a ghost town, prowled by disturbing monsters and cloaked in deep fog. Confront the monsters, solve puzzles, and search for traces of your wife in this remake of SILENT HILL 2.",
@@ -526,7 +526,7 @@
    "old": "415₴",
    "new": "62₴",
    "store": "Steam",
-   "rank_sales": 81,
+   "rank_sales": 80,
    "rank_play": null
   },
   "desc": "Genres: Adventure, Simulation, Sports. Discover an authentic hunting game in a dynamic open world that reacts to your every move. Track prey, face unscripted encounters, and master the hunt alone or with friends.",
@@ -583,7 +583,7 @@
    "sk": "Stratégia: umiestnuješ veže, aby si chránil územie pred balónmi"
   },
   "status": "active",
-  "miss_p": 0,
+  "miss_p": 1,
   "fails": 0,
   "miss": 0
  },
@@ -990,7 +990,7 @@
    "sk": "Stratégia: zbieraš mince, staváš obrany a obnovuješ svoje kráľovstvo"
   },
   "status": "active",
-  "miss_p": 0,
+  "miss_p": 1,
   "fails": 0,
   "miss": 0
  },
@@ -1025,7 +1025,7 @@
    "old": "533₴",
    "new": "106₴",
    "store": "Steam",
-   "rank_sales": 54,
+   "rank_sales": 55,
    "rank_play": null
   },
   "desc": "Genres: RPG. Twenty-five years after the bombs fall, you and your fellow Vault Dwellers emerge into post-nuclear America. Join millions of players as you explore, build, quest, and triumph in a massive open-world multiplayer adventure.",
