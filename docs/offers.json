@@ -1414,5 +1414,74 @@
   "expires_at": "2027-12-31",
   "score": 85,
   "status": "pending"
+ },
+ {
+  "id": "05348bf69dc5",
+  "title": {
+   "uk": "DISKUSNÝ KLUB V ANGLIČTINE — практика англійської та знайомства",
+   "ru": "DISKUSNÝ KLUB V ANGLIČTINE — практика английского и знакомства",
+   "en": "DISKUSNÝ KLUB V ANGLIČTINE — English practice and networking",
+   "sk": "DISKUSNÝ KLUB V ANGLIČTINE — prax angličtiny a nové známosti"
+  },
+  "text": {
+   "uk": "Заходь потренувати англійську 8 грудня о 16:30 у Kultúrno vzdelávacie centrum. Дізнайся про ціну у організаторів та запишись на пошту.",
+   "ru": "Заходи потренировать английский 8 декабря в 16:30 в Kultúrno vzdelávacie centrum. Уточни стоимость у организаторов и запишись на почту.",
+   "en": "Come practice your English on December 8 at 16:30 at Kultúrno vzdelávacie centrum. Check the price with the organizer and sign up via email.",
+   "sk": "Príď si precvičiť angličtinu 8. decembra o 16:30 do Kultúrno vzdelávacie centrum. Cena je k dispozícii u organizátora, tak sa prihlás emailom."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/diskusny-klub-v-anglictine",
+  "source": "visitkosice",
+  "found_at": "2026-12-07",
+  "expires_at": "2026-12-08",
+  "score": 90,
+  "worth": "Info u organizátora",
+  "status": "pending"
+ },
+ {
+  "id": "ebe58db736f2",
+  "title": {
+   "uk": "Kreatívne bubnovanie — ритмичний релакс",
+   "ru": "Kreatívne bubnovanie — ритмичный релакс",
+   "en": "Kreatívne bubnovanie — rhythmic relax",
+   "sk": "Kreatívne bubnovanie — rytmický relax"
+  },
+  "text": {
+   "uk": "Приходь на творче барабанення 8 грудня о 16:30 у Výmenník Wuppertálska. Вхід коштує 5 €, просто приєднуйся до ритму.",
+   "ru": "Приходи на творческое барабанение 8 декабря в 16:30 в Výmenník Wuppertálska. Вход стоит 5 €, просто присоединяйся к ритму.",
+   "en": "Come to the creative drumming on December 8 at 16:30 at Výmenník Wuppertálska. It costs 5 €, just come and join the rhythm.",
+   "sk": "Príď na kreatívne bubnovanie 8. decembra o 16:30 do Výmenníka Wuppertálska. Vstup stojí 5 €, stačí prísť a zapojiť sa."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/kreativne-bubnovanie-pVAUblK7Uv",
+  "source": "visitkosice",
+  "found_at": "2026-12-07",
+  "expires_at": "2026-12-08",
+  "score": 85,
+  "worth": "5 EUR",
+  "status": "pending"
+ },
+ {
+  "id": "9b64c40ea6d8",
+  "title": {
+   "uk": "THE ONE — грандіозне танцювальне шоу",
+   "ru": "THE ONE — грандиозное танцевальное шоу",
+   "en": "THE ONE — grand dance show",
+   "sk": "THE ONE — veľkolepá tanečná show"
+  },
+  "text": {
+   "uk": "Заціни шоу за мотивами Майкла Джексона 8 грудня о 17:30 у Kunsthalle Košice. Вхід коштує 5 €, купуй квиток особисто на рецепції D.S.Studio.",
+   "ru": "Зацени шоу по мотивам Майкла Джексона 8 декабря в 17:30 в Kunsthalle Košice. Вход стоит 5 €, покупай билет лично на рецепции D.S.Studio.",
+   "en": "Check out the Michael Jackson tribute show on December 8 at 17:30 in Kunsthalle Košice. It costs 5 €, buy your ticket in person at the D.S.Studio reception.",
+   "sk": "Choď na show inšpirovanú Michaelom Jacksonom 8. decembra o 17:30 v Kunsthalle Košice. Vstup stojí 5 €, lístok kúp osobne na recepcii D.S.Studia."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/the-one-velkolepa-zaverecna-tanecna-show-dsstudia",
+  "source": "visitkosice",
+  "found_at": "2026-12-07",
+  "expires_at": "2026-12-08",
+  "score": 88,
+  "worth": "5 EUR",
+  "status": "pending"
  }
 ]
