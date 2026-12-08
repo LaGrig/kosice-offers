@@ -1214,6 +1214,7 @@
   "expires_at": "2026-12-08",
   "score": 88,
   "worth": "5 EUR",
-  "status": "pending"
+  "status": "active",
+  "approved_at": "2026-12-08"
  }
 ]
