@@ -1192,29 +1192,5 @@
   "score": 85,
   "worth": "5 EUR",
   "status": "pending"
- },
- {
-  "id": "9b64c40ea6d8",
-  "title": {
-   "uk": "THE ONE — грандіозне танцювальне шоу",
-   "ru": "THE ONE — грандиозное танцевальное шоу",
-   "en": "THE ONE — grand dance show",
-   "sk": "THE ONE — veľkolepá tanečná show"
-  },
-  "text": {
-   "uk": "Заціни шоу за мотивами Майкла Джексона 8 грудня о 17:30 у Kunsthalle Košice. Вхід коштує 5 €, купуй квиток особисто на рецепції D.S.Studio.",
-   "ru": "Зацени шоу по мотивам Майкла Джексона 8 декабря в 17:30 в Kunsthalle Košice. Вход стоит 5 €, покупай билет лично на рецепции D.S.Studio.",
-   "en": "Check out the Michael Jackson tribute show on December 8 at 17:30 in Kunsthalle Košice. It costs 5 €, buy your ticket in person at the D.S.Studio reception.",
-   "sk": "Choď na show inšpirovanú Michaelom Jacksonom 8. decembra o 17:30 v Kunsthalle Košice. Vstup stojí 5 €, lístok kúp osobne na recepcii D.S.Studia."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/the-one-velkolepa-zaverecna-tanecna-show-dsstudia",
-  "source": "visitkosice",
-  "found_at": "2026-12-07",
-  "expires_at": "2026-12-08",
-  "score": 88,
-  "worth": "5 EUR",
-  "status": "active",
-  "approved_at": "2026-12-08"
  }
 ]
