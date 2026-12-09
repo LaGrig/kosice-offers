@@ -250,7 +250,7 @@
    "old": "1 315₴",
    "new": "368₴",
    "store": "Steam",
-   "rank_sales": 68,
+   "rank_sales": 67,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Investigating a letter from his late wife, James returns to where they made so many memories - Silent Hill. What he finds is a ghost town, prowled by disturbing monsters and cloaked in deep fog. Confront the monsters, solve puzzles, and search for traces of your wife in this remake of SILENT HILL 2.",
@@ -795,7 +795,7 @@
    "old": "533₴",
    "new": "106₴",
    "store": "Steam",
-   "rank_sales": 76,
+   "rank_sales": 77,
    "rank_play": null
   },
   "desc": "Genres: RPG. Twenty-five years after the bombs fall, you and your fellow Vault Dwellers emerge into post-nuclear America. Join millions of players as you explore, build, quest, and triumph in a massive open-world multiplayer adventure.",
@@ -1229,7 +1229,8 @@
   },
   "desc": "Genres: Action, Adventure, Indie, RPG, Strategy. Made in a close partnership with Games Workshop, Warhammer 40,000: Rogue Trader is a story-rich classical RPG from Owlcat Games, developers of the critically acclaimed game, Pathfinder: Wrath of the Righteous.",
   "blurb": null,
-  "status": "active"
+  "status": "active",
+  "miss_p": 0
  },
  {
   "id": "a51ac11800e7",
@@ -1262,7 +1263,7 @@
    "old": "925₴",
    "new": "92₴",
    "store": "Steam",
-   "rank_sales": 94,
+   "rank_sales": 95,
    "rank_play": null
   },
   "desc": "Genres: Adventure. The Walking Dead: The Telltale Definitive Series contains all 4 Seasons, 400 Days, and The Walking Dead: Michonne, which includes over 50 hours of gameplay across 23 unique episodes.",
@@ -1272,6 +1273,7 @@
    "en": "Adventure: survive in a zombie world and make tough choices",
    "sk": "Dobrodružstvo: prežívaš v zombie svete a robíš ťažké rozhodnutia"
   },
-  "status": "active"
+  "status": "active",
+  "miss_p": 0
  }
 ]
