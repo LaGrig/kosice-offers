@@ -204,7 +204,7 @@
    "old": "1 475₴",
    "new": "413₴",
    "store": "Steam",
-   "rank_sales": 34,
+   "rank_sales": 36,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Hinako's hometown is engulfed in fog, driving her to fight grotesque monsters and solve eerie puzzles. Uncover the disturbing beauty hidden in terror.",
@@ -296,8 +296,8 @@
    "old": "1 399₴",
    "new": "419₴",
    "store": "Steam",
-   "rank_sales": 10,
-   "rank_play": 13
+   "rank_sales": 11,
+   "rank_play": 16
   },
   "desc": "Genres: RPG. Cyberpunk 2077 is an open-world, action-adventure RPG set in the dark future of Night City — a dangerous megalopolis obsessed with power, glamor, and ceaseless body modification.",
   "blurb": {
@@ -343,7 +343,7 @@
    "new": "189₴",
    "store": "Steam",
    "rank_sales": 4,
-   "rank_play": 76
+   "rank_play": 53
   },
   "desc": "Genres: Action, Adventure, RPG. Take back the city of Tertium from hordes of bloodthirsty foes in this intense and brutal action shooter. Warhammer 40,000: Darktide is the new co-op focused experience from the award-winning team behind the Vermintide series. As Tertium falls, Rejects Will Rise.",
   "blurb": {
@@ -388,7 +388,7 @@
    "old": "415₴",
    "new": "62₴",
    "store": "Steam",
-   "rank_sales": 24,
+   "rank_sales": 25,
    "rank_play": null
   },
   "desc": "Genres: Adventure, Simulation, Sports. Discover an authentic hunting game in a dynamic open world that reacts to your every move. Track prey, face unscripted encounters, and master the hunt alone or with friends.",
@@ -795,7 +795,7 @@
    "old": "533₴",
    "new": "106₴",
    "store": "Steam",
-   "rank_sales": 77,
+   "rank_sales": 78,
    "rank_play": null
   },
   "desc": "Genres: RPG. Twenty-five years after the bombs fall, you and your fellow Vault Dwellers emerge into post-nuclear America. Join millions of players as you explore, build, quest, and triumph in a massive open-world multiplayer adventure.",
@@ -973,7 +973,7 @@
    "new": "152₴",
    "store": "Steam",
    "rank_sales": null,
-   "rank_play": 83
+   "rank_play": 90
   },
   "desc": "Genres: Action. Deep Rock Galactic is a 1-4 player co-op FPS featuring dwarven space miners, procedurally-generated destructible environments, and endless hordes of alien monsters. Explore cave systems, mine for minerals, and work together to survive!",
   "blurb": {
@@ -1224,7 +1224,7 @@
    "old": "799₴",
    "new": "199₴",
    "store": "Steam",
-   "rank_sales": 11,
+   "rank_sales": 12,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, Indie, RPG, Strategy. Made in a close partnership with Games Workshop, Warhammer 40,000: Rogue Trader is a story-rich classical RPG from Owlcat Games, developers of the critically acclaimed game, Pathfinder: Wrath of the Righteous.",
