@@ -1302,7 +1302,8 @@
   "score": 92,
   "worth": "Vstup voľný",
   "status": "active",
-  "approved_at": "2026-12-09"
+  "approved_at": "2026-12-09",
+  "fails": 0
  },
  {
   "id": "ff829a46a595",
@@ -1326,7 +1327,8 @@
   "score": 88,
   "worth": "Vstup voľný",
   "status": "active",
-  "approved_at": "2026-12-09"
+  "approved_at": "2026-12-09",
+  "fails": 0
  },
  {
   "id": "7bf8c10ef8f1",
@@ -1350,7 +1352,8 @@
   "score": 88,
   "worth": "Vstup voľný",
   "status": "active",
-  "approved_at": "2026-12-09"
+  "approved_at": "2026-12-09",
+  "fails": 0
  },
  {
   "id": "01412ad2ef7e",
@@ -1374,7 +1377,8 @@
   "score": 90,
   "worth": "Vstup voľný",
   "status": "active",
-  "approved_at": "2026-12-09"
+  "approved_at": "2026-12-09",
+  "fails": 0
  },
  {
   "id": "398e1bdbe5ac",
@@ -1398,7 +1402,8 @@
   "score": 88,
   "worth": "5 EUR",
   "status": "active",
-  "approved_at": "2026-12-09"
+  "approved_at": "2026-12-09",
+  "fails": 0
  },
  {
   "id": "a759c5244e3b",
@@ -1422,6 +1427,7 @@
   "score": 88,
   "worth": "Vstup voľný",
   "status": "active",
-  "approved_at": "2026-12-09"
+  "approved_at": "2026-12-09",
+  "fails": 0
  }
 ]
