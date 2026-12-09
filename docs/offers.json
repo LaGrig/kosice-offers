@@ -1192,5 +1192,86 @@
   "score": 85,
   "worth": "5 EUR",
   "status": "pending"
+ },
+ {
+  "id": "c2dfcf9fe2d5",
+  "title": {
+   "uk": "Warhammer 40,000: Rogue Trader",
+   "ru": "Warhammer 40,000: Rogue Trader",
+   "en": "Warhammer 40,000: Rogue Trader",
+   "sk": "Warhammer 40,000: Rogue Trader"
+  },
+  "text": {
+   "uk": "Warhammer 40,000: Rogue Trader у Steam зараз за 199₴ замість 799₴. Студентський бюджет скаже дякую 🎮",
+   "ru": "Warhammer 40,000: Rogue Trader в Steam сейчас за 199₴ вместо 799₴. Студенческий бюджет скажет спасибо 🎮",
+   "en": "Warhammer 40,000: Rogue Trader on Steam is 199₴ instead of 799₴ right now. Your student budget will thank you 🎮",
+   "sk": "Warhammer 40,000: Rogue Trader v Steam je teraz za 199₴ namiesto 799₴. Tvoj študentský rozpočet poďakuje 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/2186680/",
+  "source": "steam-chart",
+  "found_at": "2026-12-09",
+  "expires_at": "2026-12-17",
+  "score": 90,
+  "worth": 799.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 11,
+  "deal": {
+   "game": "Warhammer 40,000: Rogue Trader",
+   "pct": 75,
+   "old": "799₴",
+   "new": "199₴",
+   "store": "Steam",
+   "rank_sales": 11,
+   "rank_play": null
+  },
+  "desc": "Genres: Action, Adventure, Indie, RPG, Strategy. Made in a close partnership with Games Workshop, Warhammer 40,000: Rogue Trader is a story-rich classical RPG from Owlcat Games, developers of the critically acclaimed game, Pathfinder: Wrath of the Righteous.",
+  "blurb": null,
+  "status": "active"
+ },
+ {
+  "id": "a51ac11800e7",
+  "title": {
+   "uk": "The Walking Dead: The Telltale Definitive Series",
+   "ru": "The Walking Dead: The Telltale Definitive Series",
+   "en": "The Walking Dead: The Telltale Definitive Series",
+   "sk": "The Walking Dead: The Telltale Definitive Series"
+  },
+  "text": {
+   "uk": "The Walking Dead: The Telltale Definitive Series у Steam зараз за 92₴ замість 925₴. Не пропусти 🎮",
+   "ru": "The Walking Dead: The Telltale Definitive Series в Steam сейчас за 92₴ вместо 925₴. Не пропусти 🎮",
+   "en": "The Walking Dead: The Telltale Definitive Series on Steam is 92₴ instead of 925₴ right now. Don't miss it 🎮",
+   "sk": "The Walking Dead: The Telltale Definitive Series v Steam je teraz za 92₴ namiesto 925₴. Nenechaj si ujsť 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/1449690/",
+  "source": "steam-chart",
+  "found_at": "2026-12-09",
+  "expires_at": "2026-12-14",
+  "score": 90,
+  "worth": 925.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 94,
+  "deal": {
+   "game": "The Walking Dead: The Telltale Definitive Series",
+   "pct": 90,
+   "old": "925₴",
+   "new": "92₴",
+   "store": "Steam",
+   "rank_sales": 94,
+   "rank_play": null
+  },
+  "desc": "Genres: Adventure. The Walking Dead: The Telltale Definitive Series contains all 4 Seasons, 400 Days, and The Walking Dead: Michonne, which includes over 50 hours of gameplay across 23 unique episodes.",
+  "blurb": {
+   "uk": "Пригода: виживаєш у світі зомбі та приймаєш складні рішення",
+   "ru": "Приключение: выживаешь в мире зомби и принимаешь сложные решения",
+   "en": "Adventure: survive in a zombie world and make tough choices",
+   "sk": "Dobrodružstvo: prežívaš v zombie svete a robíš ťažké rozhodnutia"
+  },
+  "status": "active"
  }
 ]
