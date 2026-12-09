@@ -1230,7 +1230,8 @@
   "desc": "Genres: Action, Adventure, Indie, RPG, Strategy. Made in a close partnership with Games Workshop, Warhammer 40,000: Rogue Trader is a story-rich classical RPG from Owlcat Games, developers of the critically acclaimed game, Pathfinder: Wrath of the Righteous.",
   "blurb": null,
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "a51ac11800e7",
@@ -1274,7 +1275,8 @@
    "sk": "Dobrodružstvo: prežívaš v zombie svete a robíš ťažké rozhodnutia"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "b5a8962e6ecb",
