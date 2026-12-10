@@ -1198,14 +1198,15 @@
    "price": "$14.99",
    "until": "2026-12-11"
   },
-  "status": "pending",
+  "status": "active",
   "blurb": {
    "uk": "Екшен: стріляєш у стилі аркади серед мальовничих вестерн-пейзажів",
    "ru": "Экшен: стреляешь в стиле аркады среди живописных вестерн-пейзажей",
    "en": "Action: shoot in an arcade style across stunning Western landscapes",
    "sk": "Akcia: streľáš v arkádovom štýle v nádherných westernských krajinách"
   },
-  "miss": 0
+  "miss": 0,
+  "approved_at": "2026-12-10"
  },
  {
   "id": "57e39ea06534",
