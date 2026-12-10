@@ -1204,7 +1204,8 @@
    "ru": "Экшен: стреляешь в стиле аркады среди живописных вестерн-пейзажей",
    "en": "Action: shoot in an arcade style across stunning Western landscapes",
    "sk": "Akcia: streľáš v arkádovom štýle v nádherných westernských krajinách"
-  }
+  },
+  "miss": 0
  },
  {
   "id": "57e39ea06534",
@@ -1249,7 +1250,8 @@
   },
   "status": "active",
   "miss_p": 0,
-  "fails": 0
+  "fails": 0,
+  "miss": 0
  },
  {
   "id": "2a5ae5ef5c56",
@@ -1294,7 +1296,8 @@
   },
   "status": "active",
   "miss_p": 0,
-  "fails": 0
+  "fails": 0,
+  "miss": 0
  },
  {
   "id": "5cbaaf39bd9b",
@@ -1334,6 +1337,7 @@
   "blurb": null,
   "status": "active",
   "miss_p": 0,
-  "fails": 0
+  "fails": 0,
+  "miss": 0
  }
 ]
