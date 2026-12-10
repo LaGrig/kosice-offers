@@ -220,52 +220,6 @@
   "miss": 0
  },
  {
-  "id": "a4b5812420a2",
-  "title": {
-   "uk": "Warhammer 40,000: Darktide",
-   "ru": "Warhammer 40,000: Darktide",
-   "en": "Warhammer 40,000: Darktide",
-   "sk": "Warhammer 40,000: Darktide"
-  },
-  "text": {
-   "uk": "Warhammer 40,000: Darktide у Steam зараз за 189₴ замість 759₴. Студентський бюджет скаже дякую 🎮",
-   "ru": "Warhammer 40,000: Darktide в Steam сейчас за 189₴ вместо 759₴. Студенческий бюджет скажет спасибо 🎮",
-   "en": "Warhammer 40,000: Darktide on Steam is 189₴ instead of 759₴ right now. Your student budget will thank you 🎮",
-   "sk": "Warhammer 40,000: Darktide v Steam je teraz za 189₴ namiesto 759₴. Tvoj študentský rozpočet poďakuje 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/1361210/",
-  "source": "steam-chart",
-  "found_at": "2026-11-27",
-  "expires_at": "2026-12-10",
-  "score": 90,
-  "worth": 759.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 68,
-  "deal": {
-   "game": "Warhammer 40,000: Darktide",
-   "pct": 75,
-   "old": "759₴",
-   "new": "189₴",
-   "store": "Steam",
-   "rank_sales": 18,
-   "rank_play": 60
-  },
-  "desc": "Genres: Action, Adventure, RPG. Take back the city of Tertium from hordes of bloodthirsty foes in this intense and brutal action shooter. Warhammer 40,000: Darktide is the new co-op focused experience from the award-winning team behind the Vermintide series. As Tertium falls, Rejects Will Rise.",
-  "blurb": {
-   "uk": "Екшен-RPG: відбиваєш місто у натовпів кровожерстких ворогів у кооперативному шутері",
-   "ru": "Экшен-RPG: отбиваешь город у толп кровожадных врагов в кооперативном шутере",
-   "en": "Action RPG: take back the city from hordes of bloodthirsty foes in a co-op shooter",
-   "sk": "Akčná RPG: dobývaš mesto späť z drtivých hordov krvavých nepriateľov v kooperatívnej streľacke"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
   "id": "24890bacb7d3",
   "title": {
    "uk": "theHunter: Call of the Wild",
@@ -703,7 +657,7 @@
    "old": "533₴",
    "new": "106₴",
    "store": "Steam",
-   "rank_sales": 70,
+   "rank_sales": 72,
    "rank_play": null
   },
   "desc": "Genres: RPG. Twenty-five years after the bombs fall, you and your fellow Vault Dwellers emerge into post-nuclear America. Join millions of players as you explore, build, quest, and triumph in a massive open-world multiplayer adventure.",
