@@ -1166,5 +1166,168 @@
   "status": "active",
   "approved_at": "2026-12-09",
   "fails": 0
+ },
+ {
+  "id": "248e65e012bd",
+  "title": {
+   "uk": "Call of Juarez: Gunslinger — гра безкоштовно",
+   "ru": "Call of Juarez: Gunslinger — игра бесплатно",
+   "en": "Call of Juarez: Gunslinger — free game",
+   "sk": "Call of Juarez: Gunslinger — hra zadarmo"
+  },
+  "text": {
+   "uk": "Забирай Call of Juarez: Gunslinger безкоштовно в Steam до 11 грудня. Просто перейди на сторінку роздачі та додай гру в бібліотеку 🤠🎮",
+   "ru": "Забирай Call of Juarez: Gunslinger бесплатно в Steam до 11 декабря. Просто перейди на страницу раздачи и добавь игру в библиотеку 🤠🎮",
+   "en": "Get Call of Juarez: Gunslinger for free on Steam until December 11. Just visit the giveaway page and add the game to your library 🤠🎮",
+   "sk": "Zober si Call of Juarez: Gunslinger zadarmo na Steam do 11. decembra. Stačí navštíviť stránku s giveaways a pridať hru do knižnice 🤠🎮"
+  },
+  "category": "games",
+  "link": "https://www.gamerpower.com/open/call-of-juarez-gunslinger",
+  "source": "gamerpower",
+  "found_at": "2026-12-10",
+  "expires_at": "2026-12-11",
+  "score": 100,
+  "worth": 14.99,
+  "pop": {},
+  "meta": null,
+  "kind": null,
+  "chart_rank": null,
+  "give": {
+   "game": "Call of Juarez: Gunslinger",
+   "store": "Steam",
+   "price": "$14.99",
+   "until": "2026-12-11"
+  },
+  "status": "pending",
+  "blurb": {
+   "uk": "Екшен: стріляєш у стилі аркади серед мальовничих вестерн-пейзажів",
+   "ru": "Экшен: стреляешь в стиле аркады среди живописных вестерн-пейзажей",
+   "en": "Action: shoot in an arcade style across stunning Western landscapes",
+   "sk": "Akcia: streľáš v arkádovom štýle v nádherných westernských krajinách"
+  }
+ },
+ {
+  "id": "57e39ea06534",
+  "title": {
+   "uk": "Dying Light 2 Stay Human: Reloaded Edition",
+   "ru": "Dying Light 2 Stay Human: Reloaded Edition",
+   "en": "Dying Light 2 Stay Human: Reloaded Edition",
+   "sk": "Dying Light 2 Stay Human: Reloaded Edition"
+  },
+  "text": {
+   "uk": "Dying Light 2 Stay Human: Reloaded Edition у Steam зараз за 159₴ замість 1 599₴. Саме час додати до бібліотеки 🎮",
+   "ru": "Dying Light 2 Stay Human: Reloaded Edition в Steam сейчас за 159₴ вместо 1 599₴. Самое время добавить в библиотеку 🎮",
+   "en": "Dying Light 2 Stay Human: Reloaded Edition on Steam is 159₴ instead of 1 599₴ right now. Time to add it to your library 🎮",
+   "sk": "Dying Light 2 Stay Human: Reloaded Edition v Steam je teraz za 159₴ namiesto 1 599₴. Čas pridať ju do knižnice 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/534380/",
+  "source": "steam-chart",
+  "found_at": "2026-12-10",
+  "expires_at": "2026-12-17",
+  "score": 90,
+  "worth": 1599.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 34,
+  "deal": {
+   "game": "Dying Light 2 Stay Human: Reloaded Edition",
+   "pct": 90,
+   "old": "1 599₴",
+   "new": "159₴",
+   "store": "Steam",
+   "rank_sales": 34,
+   "rank_play": null
+  },
+  "desc": "Genres: Action, Adventure, RPG. Humanity is fighting a losing battle against the virus. Experience a post-apocalyptic open world overrun by hordes of zombies, where your parkour and combat skills are key to survival. Traverse the City freely during the day, but watch the monsters take over during the night.",
+  "blurb": {
+   "uk": "Екшен-RPG: виживаєш у місті з зомбі, використовуючи паркур та бойові навички",
+   "ru": "Экшен-RPG: выживаешь в городе с зомби, используя паркур и боевые навыки",
+   "en": "Action-RPG: survive in a zombie-infested city using parkour and combat skills",
+   "sk": "Akčné RPG: prežívaš v meste plnom zombiev pomocou parkuru a bojových zručností"
+  },
+  "status": "active"
+ },
+ {
+  "id": "2a5ae5ef5c56",
+  "title": {
+   "uk": "Wartales",
+   "ru": "Wartales",
+   "en": "Wartales",
+   "sk": "Wartales"
+  },
+  "text": {
+   "uk": "Wartales у Steam зараз за 175₴ замість 628₴. Гарний момент забрати 🎮",
+   "ru": "Wartales в Steam сейчас за 175₴ вместо 628₴. Хороший момент забрать 🎮",
+   "en": "Wartales on Steam is 175₴ instead of 628₴ right now. A good moment to grab it 🎮",
+   "sk": "Wartales v Steam je teraz za 175₴ namiesto 628₴. Dobrý čas ju chytiť 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/1527950/",
+  "source": "steam-chart",
+  "found_at": "2026-12-10",
+  "expires_at": "2026-12-17",
+  "score": 90,
+  "worth": 628.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 46,
+  "deal": {
+   "game": "Wartales",
+   "pct": 72,
+   "old": "628₴",
+   "new": "175₴",
+   "store": "Steam",
+   "rank_sales": 46,
+   "rank_play": null
+  },
+  "desc": "Genres: Adventure, Indie, RPG, Strategy. Wartales is an open world RPG in which you lead a group of mercenaries in their search for wealth across a massive medieval universe. Explore the world, recruit companions, collect bounties and unravel the secrets of the tombs of the ancients!",
+  "blurb": {
+   "uk": "RPG: ведеш групу найманців на пошуки багатств у великому середньовічному світі",
+   "ru": "RPG: ведешь группу наемников на поиски богатств в огромном средневековом мире",
+   "en": "RPG: lead a group of mercenaries in search of wealth across a massive medieval universe",
+   "sk": "RPG: vedieš skupinu žoldnierov pri hľadaní bohatstva v obrovskom stredovekom svete"
+  },
+  "status": "active"
+ },
+ {
+  "id": "5cbaaf39bd9b",
+  "title": {
+   "uk": "Planet Coaster 2",
+   "ru": "Planet Coaster 2",
+   "en": "Planet Coaster 2",
+   "sk": "Planet Coaster 2"
+  },
+  "text": {
+   "uk": "Planet Coaster 2 у Steam зараз за 277₴ замість 925₴. Студентський бюджет скаже дякую 🎮",
+   "ru": "Planet Coaster 2 в Steam сейчас за 277₴ вместо 925₴. Студенческий бюджет скажет спасибо 🎮",
+   "en": "Planet Coaster 2 on Steam is 277₴ instead of 925₴ right now. Your student budget will thank you 🎮",
+   "sk": "Planet Coaster 2 v Steam je teraz za 277₴ namiesto 925₴. Tvoj študentský rozpočet poďakuje 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/2688950/",
+  "source": "steam-chart",
+  "found_at": "2026-12-10",
+  "expires_at": "2026-12-17",
+  "score": 90,
+  "worth": 925.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 81,
+  "deal": {
+   "game": "Planet Coaster 2",
+   "pct": 70,
+   "old": "925₴",
+   "new": "277₴",
+   "store": "Steam",
+   "rank_sales": 81,
+   "rank_play": null
+  },
+  "desc": "Genres: Simulation, Strategy. Build and customise thrilling roller coasters and incredible water slides, manage the ultimate theme park experience, and share your epic creations. Are you ready to ride the wave? ",
+  "blurb": null,
+  "status": "active"
  }
 ]
