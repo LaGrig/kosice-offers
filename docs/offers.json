@@ -174,52 +174,6 @@
   "fails": 0
  },
  {
-  "id": "d86fd20c0ba0",
-  "title": {
-   "uk": "Cyberpunk 2077",
-   "ru": "Cyberpunk 2077",
-   "en": "Cyberpunk 2077",
-   "sk": "Cyberpunk 2077"
-  },
-  "text": {
-   "uk": "Cyberpunk 2077 у Steam зараз за 419₴ замість 1 399₴. Гарний момент забрати 🎮",
-   "ru": "Cyberpunk 2077 в Steam сейчас за 419₴ вместо 1 399₴. Хороший момент забрать 🎮",
-   "en": "Cyberpunk 2077 on Steam is 419₴ instead of 1 399₴ right now. A good moment to grab it 🎮",
-   "sk": "Cyberpunk 2077 v Steam je teraz za 419₴ namiesto 1 399₴. Dobrý čas ju chytiť 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/1091500/",
-  "source": "steam-chart",
-  "found_at": "2026-11-27",
-  "expires_at": "2026-12-10",
-  "score": 90,
-  "worth": 1399.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 15,
-  "deal": {
-   "game": "Cyberpunk 2077",
-   "pct": 70,
-   "old": "1 399₴",
-   "new": "419₴",
-   "store": "Steam",
-   "rank_sales": 6,
-   "rank_play": 18
-  },
-  "desc": "Genres: RPG. Cyberpunk 2077 is an open-world, action-adventure RPG set in the dark future of Night City — a dangerous megalopolis obsessed with power, glamor, and ceaseless body modification.",
-  "blurb": {
-   "uk": "RPG: виживаєш у небезпечному мегаполісі майбутнього та модифікуєш своє тіло",
-   "ru": "RPG: выживаешь в опасном мегаполисе будущего и модифицируешь свое тело",
-   "en": "RPG: survive in a dangerous futuristic megalopolis and modify your body",
-   "sk": "RPG: prežívaš v nebezpečnom megapolise budúcnosti a modifikuješ svoje telo"
-  },
-  "status": "active",
-  "miss_p": 0,
-  "fails": 0,
-  "miss": 0
- },
- {
   "id": "24890bacb7d3",
   "title": {
    "uk": "theHunter: Call of the Wild",
@@ -602,31 +556,6 @@
   "fails": 0
  },
  {
-  "id": "ab73336bfa17",
-  "title": {
-   "uk": "Pro Educo — вибір навчання та роботи",
-   "ru": "Pro Educo — выбор учебы и работы",
-   "en": "Pro Educo — choose study and career",
-   "sk": "Pro Educo — výber štúdia a práce"
-  },
-  "text": {
-   "uk": "Це ярмарок освіти 9-10 грудня в Kasárne/Kulturpark. Вхід безкоштовний, приходь шукати університет або роботу.",
-   "ru": "Это ярмарка образования 9-10 декабря в Kasárne/Kulturpark. Вход бесплатный, заходи выбирать вуз или работу.",
-   "en": "It's an education fair on December 9-10 at Kasárne/Kulturpark. Entry is free, come find a university or a job.",
-   "sk": "Je to vzdelávací veľtrh 9. a 10. decembra v Kasárňach/Kulturparku. Vstup je voľný, príď si vybrať školu alebo prácu."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/pro-educo",
-  "source": "visitkosice",
-  "found_at": "2026-12-01",
-  "expires_at": "2026-12-10",
-  "score": 90,
-  "worth": "Vstup voľný",
-  "status": "active",
-  "approved_at": "2026-12-01",
-  "fails": 0
- },
- {
   "id": "331f148ee381",
   "title": {
    "uk": "Fallout 76",
@@ -671,46 +600,6 @@
   "miss_p": 0,
   "fails": 0,
   "miss": 0
- },
- {
-  "id": "34784f1d171e",
-  "title": {
-   "uk": "Strange Antiquities",
-   "ru": "Strange Antiquities",
-   "en": "Strange Antiquities",
-   "sk": "Strange Antiquities"
-  },
-  "text": {
-   "uk": "Безкоштовно в Epic Games Store до 10/12/26. Зазвичай 331₴.",
-   "ru": "Бесплатно в Epic Games Store до 10/12/26. Обычно 331₴.",
-   "en": "Free on Epic Games Store until 10/12/26. Usually 331₴.",
-   "sk": "Zadarmo v Epic Games Store do 10/12/26. Zvyčajne 331₴."
-  },
-  "category": "games",
-  "link": "https://store.epicgames.com/p/strange-antiquities-e37660",
-  "source": "epic-games",
-  "found_at": "2026-12-03",
-  "approved_at": "2026-12-03",
-  "expires_at": "2026-12-10",
-  "score": 95,
-  "worth": 331.0,
-  "status": "active",
-  "announced": false,
-  "desc": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends exploration to uncover strange secrets.",
-  "give": {
-   "game": "Strange Antiquities",
-   "store": "Epic Games Store",
-   "price": "331₴",
-   "until": "2026-12-10"
-  },
-  "blurb": {
-   "uk": "Пригода: досліджуєш окультні артефакти та розгадуєш темні таємниці",
-   "ru": "Приключение: исследуешь оккультные артефакты и разгадываешь темные тайны",
-   "en": "Adventure: explore occult artifacts and solve dark mysteries",
-   "sk": "Dobrodružstvo: skúmaš okultné artefakty a odhaľuješ temné tajomstvá"
-  },
-  "fails": 0,
-  "miss": 1
  },
  {
   "id": "2688a72b50c2",
