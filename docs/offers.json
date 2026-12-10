@@ -1248,7 +1248,8 @@
    "sk": "Akčné RPG: prežívaš v meste plnom zombiev pomocou parkuru a bojových zručností"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "2a5ae5ef5c56",
@@ -1292,7 +1293,8 @@
    "sk": "RPG: vedieš skupinu žoldnierov pri hľadaní bohatstva v obrovskom stredovekom svete"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "5cbaaf39bd9b",
@@ -1331,6 +1333,7 @@
   "desc": "Genres: Simulation, Strategy. Build and customise thrilling roller coasters and incredible water slides, manage the ultimate theme park experience, and share your epic creations. Are you ready to ride the wave? ",
   "blurb": null,
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  }
 ]
