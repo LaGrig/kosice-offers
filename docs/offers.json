@@ -1206,7 +1206,8 @@
    "sk": "Akcia: streľáš v arkádovom štýle v nádherných westernských krajinách"
   },
   "miss": 0,
-  "approved_at": "2026-12-10"
+  "approved_at": "2026-12-10",
+  "fails": 0
  },
  {
   "id": "57e39ea06534",
