@@ -261,7 +261,7 @@
    "sk": "Akčná RPG: dobývaš mesto späť z drtivých hordov krvavých nepriateľov v kooperatívnej streľacke"
   },
   "status": "active",
-  "miss_p": 0,
+  "miss_p": 1,
   "fails": 0,
   "miss": 0
  },
@@ -703,7 +703,7 @@
    "old": "533₴",
    "new": "106₴",
    "store": "Steam",
-   "rank_sales": 72,
+   "rank_sales": 70,
    "rank_play": null
   },
   "desc": "Genres: RPG. Twenty-five years after the bombs fall, you and your fellow Vault Dwellers emerge into post-nuclear America. Join millions of players as you explore, build, quest, and triumph in a massive open-world multiplayer adventure.",
@@ -1241,7 +1241,7 @@
    "old": "628₴",
    "new": "175₴",
    "store": "Steam",
-   "rank_sales": 58,
+   "rank_sales": 60,
    "rank_play": null
   },
   "desc": "Genres: Adventure, Indie, RPG, Strategy. Wartales is an open world RPG in which you lead a group of mercenaries in their search for wealth across a massive medieval universe. Explore the world, recruit companions, collect bounties and unravel the secrets of the tombs of the ancients!",
