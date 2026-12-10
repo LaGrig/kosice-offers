@@ -296,7 +296,7 @@
    "old": "415₴",
    "new": "62₴",
    "store": "Steam",
-   "rank_sales": 58,
+   "rank_sales": 51,
    "rank_play": null
   },
   "desc": "Genres: Adventure, Simulation, Sports. Discover an authentic hunting game in a dynamic open world that reacts to your every move. Track prey, face unscripted encounters, and master the hunt alone or with friends.",
@@ -703,7 +703,7 @@
    "old": "533₴",
    "new": "106₴",
    "store": "Steam",
-   "rank_sales": 80,
+   "rank_sales": 72,
    "rank_play": null
   },
   "desc": "Genres: RPG. Twenty-five years after the bombs fall, you and your fellow Vault Dwellers emerge into post-nuclear America. Join millions of players as you explore, build, quest, and triumph in a massive open-world multiplayer adventure.",
@@ -755,51 +755,6 @@
    "en": "Adventure: explore occult artifacts and solve dark mysteries",
    "sk": "Dobrodružstvo: skúmaš okultné artefakty a odhaľuješ temné tajomstvá"
   },
-  "fails": 0,
-  "miss": 1
- },
- {
-  "id": "76e07b3950cd",
-  "title": {
-   "uk": "SAMURAI SHODOWN",
-   "ru": "SAMURAI SHODOWN",
-   "en": "SAMURAI SHODOWN",
-   "sk": "SAMURAI SHODOWN"
-  },
-  "text": {
-   "uk": "SAMURAI SHODOWN у Epic Games Store зараз за 106₴ замість 709₴. Студентський бюджет скаже дякую 🎮",
-   "ru": "SAMURAI SHODOWN в Epic Games Store сейчас за 106₴ вместо 709₴. Студенческий бюджет скажет спасибо 🎮",
-   "en": "SAMURAI SHODOWN on Epic Games Store is 106₴ instead of 709₴ right now. Your student budget will thank you 🎮",
-   "sk": "SAMURAI SHODOWN v Epic Games Store je teraz za 106₴ namiesto 709₴. Tvoj študentský rozpočet poďakuje 🎮"
-  },
-  "category": "games",
-  "link": "https://store.epicgames.com/p/samurai-shodown-reboot",
-  "source": "epic-charts",
-  "found_at": "2026-12-05",
-  "expires_at": "2026-12-22",
-  "score": 90,
-  "worth": 709.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 58,
-  "deal": {
-   "game": "SAMURAI SHODOWN",
-   "pct": 85,
-   "old": "709₴",
-   "new": "106₴",
-   "store": "Epic Games Store",
-   "rank_sales": 37
-  },
-  "desc": "Genres: Action, Fighting, Online Multiplayer, Single Player. SAMURAI REBOOT! A brand new SAMURAI SHODOWN game takes aim for the world stage!",
-  "blurb": {
-   "uk": "Файтинг: б'єшся на мечах у запеклих поєдинках",
-   "ru": "Файтинг: сражаешься на мечах в запеклых поединках",
-   "en": "Fighting: fight with swords in intense battles",
-   "sk": "Fighting: bojuješ s mečmi v napätých súbojoch"
-  },
-  "status": "active",
-  "miss_p": 1,
   "fails": 0,
   "miss": 1
  },
@@ -1286,7 +1241,7 @@
    "old": "628₴",
    "new": "175₴",
    "store": "Steam",
-   "rank_sales": 49,
+   "rank_sales": 52,
    "rank_play": null
   },
   "desc": "Genres: Adventure, Indie, RPG, Strategy. Wartales is an open world RPG in which you lead a group of mercenaries in their search for wealth across a massive medieval universe. Explore the world, recruit companions, collect bounties and unravel the secrets of the tombs of the ancients!",
