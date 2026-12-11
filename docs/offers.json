@@ -1139,5 +1139,257 @@
   "miss_p": 0,
   "fails": 0,
   "miss": 0
+ },
+ {
+  "id": "22bfbd816268",
+  "title": {
+   "uk": "Spyro Reignited Trilogy",
+   "ru": "Spyro Reignited Trilogy",
+   "en": "Spyro Reignited Trilogy",
+   "sk": "Spyro Reignited Trilogy"
+  },
+  "text": {
+   "uk": "Spyro Reignited Trilogy у Steam зараз за 169₴ замість 1 699₴. Саме час додати до бібліотеки 🎮",
+   "ru": "Spyro Reignited Trilogy в Steam сейчас за 169₴ вместо 1 699₴. Самое время добавить в библиотеку 🎮",
+   "en": "Spyro Reignited Trilogy on Steam is 169₴ instead of 1 699₴ right now. Time to add it to your library 🎮",
+   "sk": "Spyro Reignited Trilogy v Steam je teraz za 169₴ namiesto 1 699₴. Čas pridať ju do knižnice 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/996580/",
+  "source": "steam-chart",
+  "found_at": "2026-12-11",
+  "expires_at": "2026-12-17",
+  "score": 90,
+  "worth": 1699.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 35,
+  "deal": {
+   "game": "Spyro™ Reignited Trilogy",
+   "pct": 90,
+   "old": "1 699₴",
+   "new": "169₴",
+   "store": "Steam",
+   "rank_sales": 35,
+   "rank_play": null
+  },
+  "desc": "Genres: Action, Adventure. Same sick burns, same smoldering attitude, now all scaled up in stunning HD, Spyro is back in the Spyro™ Reignited Trilogy! Rekindle the fire with remastered versions of the original three games, Spyro™ the Dragon, Spyro™ 2: Ripto's Rage! and Spyro™: Year of the Dragon.",
+  "blurb": {
+   "uk": "Пригода: досліджуєш світ та проходиш квести за маленького дракона",
+   "ru": "Приключение: исследуешь мир и проходишь квесты за маленького дракона",
+   "en": "Adventure: explore the world and complete quests as a little dragon",
+   "sk": "Dobrodružstvo: preskúmaš svet a plníš úlohy za malého draka"
+  },
+  "status": "active"
+ },
+ {
+  "id": "48cf31f69ad4",
+  "title": {
+   "uk": "Assassin's Creed Valhalla",
+   "ru": "Assassin's Creed Valhalla",
+   "en": "Assassin's Creed Valhalla",
+   "sk": "Assassin's Creed Valhalla"
+  },
+  "text": {
+   "uk": "Assassin's Creed Valhalla у Steam зараз за 91₴ замість 915₴. Студентський бюджет скаже дякую 🎮",
+   "ru": "Assassin's Creed Valhalla в Steam сейчас за 91₴ вместо 915₴. Студенческий бюджет скажет спасибо 🎮",
+   "en": "Assassin's Creed Valhalla on Steam is 91₴ instead of 915₴ right now. Your student budget will thank you 🎮",
+   "sk": "Assassin's Creed Valhalla v Steam je teraz za 91₴ namiesto 915₴. Tvoj študentský rozpočet poďakuje 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/2208920/",
+  "source": "steam-chart",
+  "found_at": "2026-12-11",
+  "expires_at": "2026-12-17",
+  "score": 90,
+  "worth": 915.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 41,
+  "deal": {
+   "game": "Assassin's Creed Valhalla",
+   "pct": 90,
+   "old": "915₴",
+   "new": "91₴",
+   "store": "Steam",
+   "rank_sales": 41,
+   "rank_play": null
+  },
+  "desc": "Genres: Action, Adventure, RPG. Assassin’s Creed Valhalla is an action-adventure game in which you are a Viking warrior raised on tales of battle and glory. Explore a dynamic open world set in England’s Dark Ages. Raid your enemies and grow your settlement to earn your place among the gods in Valhalla.",
+  "blurb": {
+   "uk": "Екшен-RPG: досліджуєш відкритий світ, нападаєш на ворогів та розвиваєш своє поселення",
+   "ru": "Экшен-RPG: исследуешь открытый мир, нападаешь на врагов и развиваешь свое поселение",
+   "en": "Action-RPG: explore an open world, raid your enemies and grow your settlement",
+   "sk": "Akčné RPG: skúmaš otvorený svet, napadáš nepriateľov a rozvíjaš svoje osadenie"
+  },
+  "status": "active"
+ },
+ {
+  "id": "1d96803c90ea",
+  "title": {
+   "uk": "ASTRONEER",
+   "ru": "ASTRONEER",
+   "en": "ASTRONEER",
+   "sk": "ASTRONEER"
+  },
+  "text": {
+   "uk": "ASTRONEER у Steam зараз за 60₴ замість 600₴. Не пропусти 🎮",
+   "ru": "ASTRONEER в Steam сейчас за 60₴ вместо 600₴. Не пропусти 🎮",
+   "en": "ASTRONEER on Steam is 60₴ instead of 600₴ right now. Don't miss it 🎮",
+   "sk": "ASTRONEER v Steam je teraz za 60₴ namiesto 600₴. Nenechaj si ujsť 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/361420/",
+  "source": "steam-chart",
+  "found_at": "2026-12-11",
+  "expires_at": "2026-12-17",
+  "score": 90,
+  "worth": 600.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 47,
+  "deal": {
+   "game": "ASTRONEER",
+   "pct": 90,
+   "old": "600₴",
+   "new": "60₴",
+   "store": "Steam",
+   "rank_sales": 47,
+   "rank_play": null
+  },
+  "desc": "Genres: Adventure, Indie. Interact with strange new worlds in a unique and tactile way, molding the environment itself as if it were clay in your hands. Build your base, master resource management, automate your production lines, and more as you unravel the mysteries of the universe, alone or with friends.",
+  "blurb": {
+   "uk": "Пригода: досліджуєш дивні світи, змінюєш ландшафт та будуєш базу разом із друзями",
+   "ru": "Приключение: исследуешь странные миры, меняешь ландшафт и строишь базу с друзьями",
+   "en": "Adventure: explore strange worlds, reshape the environment and build a base with friends",
+   "sk": "Dobrodružstvo: skúmaš zvláštne svety, meníš krajinu a s kamarátmi si stavíš základňu"
+  },
+  "status": "active"
+ },
+ {
+  "id": "18b78d17015d",
+  "title": {
+   "uk": "Battlefield 6",
+   "ru": "Battlefield 6",
+   "en": "Battlefield 6",
+   "sk": "Battlefield 6"
+  },
+  "text": {
+   "uk": "Battlefield 6 у Epic Games Store зараз за 425₴ замість 1 699₴. Саме час додати до бібліотеки 🎮",
+   "ru": "Battlefield 6 в Epic Games Store сейчас за 425₴ вместо 1 699₴. Самое время добавить в библиотеку 🎮",
+   "en": "Battlefield 6 on Epic Games Store is 425₴ instead of 1 699₴ right now. Time to add it to your library 🎮",
+   "sk": "Battlefield 6 v Epic Games Store je teraz za 425₴ namiesto 1 699₴. Čas pridať ju do knižnice 🎮"
+  },
+  "category": "games",
+  "link": "https://store.epicgames.com/p/battlefield-6",
+  "source": "epic-charts",
+  "found_at": "2026-12-11",
+  "expires_at": "2027-01-07",
+  "score": 90,
+  "worth": 1699.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 65,
+  "deal": {
+   "game": "Battlefield™ 6",
+   "pct": 75,
+   "old": "1 699₴",
+   "new": "425₴",
+   "store": "Epic Games Store",
+   "rank_sales": 65
+  },
+  "desc": "Genres: First Person, Shooter, Multiplayer, Single Player. The Best Selling Shooter of 2025",
+  "blurb": null,
+  "status": "active"
+ },
+ {
+  "id": "f96877bee0de",
+  "title": {
+   "uk": "BioShock (2007)",
+   "ru": "BioShock (2007)",
+   "en": "BioShock (2007)",
+   "sk": "BioShock (2007)"
+  },
+  "text": {
+   "uk": "BioShock (2007) у Steam зараз за 58₴ замість 289₴. Саме час додати до бібліотеки 🎮",
+   "ru": "BioShock (2007) в Steam сейчас за 58₴ вместо 289₴. Самое время добавить в библиотеку 🎮",
+   "en": "BioShock (2007) on Steam is 58₴ instead of 289₴ right now. Time to add it to your library 🎮",
+   "sk": "BioShock (2007) v Steam je teraz za 58₴ namiesto 289₴. Čas pridať ju do knižnice 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/7670/",
+  "source": "steam-chart",
+  "found_at": "2026-12-11",
+  "expires_at": "2026-12-18",
+  "score": 90,
+  "worth": 289.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 94,
+  "deal": {
+   "game": "BioShock™ (2007)",
+   "pct": 80,
+   "old": "289₴",
+   "new": "58₴",
+   "store": "Steam",
+   "rank_sales": 94,
+   "rank_play": null
+  },
+  "desc": "Genres: Action, RPG. BioShock is a shooter unlike any you've ever played, loaded with weapons and tactics never seen. You'll have a complete arsenal at your disposal from simple revolvers to grenade launchers and chemical throwers, but you'll also be forced to genetically modify your DNA to create an even more deadly weapon: you.",
+  "blurb": {
+   "uk": "Екшен-RPG: використовуєш різну зброю та модифікуєш власну ДНК, щоб вижити",
+   "ru": "Экшен-RPG: используешь разное оружие и модифицируешь свою ДНК, чтобы выжить",
+   "en": "Action RPG: use various weapons and modify your own DNA to survive",
+   "sk": "Akčné RPG: používaš rôzne zbrane a modifikuješ vlastné DNA, aby si prežil"
+  },
+  "status": "active"
+ },
+ {
+  "id": "6cb7dff85c77",
+  "title": {
+   "uk": "REMNANT II",
+   "ru": "REMNANT II",
+   "en": "REMNANT II",
+   "sk": "REMNANT II"
+  },
+  "text": {
+   "uk": "REMNANT II у Steam зараз за 129₴ замість 1 299₴. Студентський бюджет скаже дякую 🎮",
+   "ru": "REMNANT II в Steam сейчас за 129₴ вместо 1 299₴. Студенческий бюджет скажет спасибо 🎮",
+   "en": "REMNANT II on Steam is 129₴ instead of 1 299₴ right now. Your student budget will thank you 🎮",
+   "sk": "REMNANT II v Steam je teraz za 129₴ namiesto 1 299₴. Tvoj študentský rozpočet poďakuje 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/1282100/",
+  "source": "steam-chart",
+  "found_at": "2026-12-11",
+  "expires_at": "2026-12-17",
+  "score": 90,
+  "worth": 1299.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 95,
+  "deal": {
+   "game": "REMNANT II®",
+   "pct": 90,
+   "old": "1 299₴",
+   "new": "129₴",
+   "store": "Steam",
+   "rank_sales": 95,
+   "rank_play": null
+  },
+  "desc": "Genres: Action, Adventure, RPG. REMNANT II® pits survivors of humanity against new deadly creatures and god-like bosses across terrifying worlds. Play solo or co-op with two other friends to explore the depths of the unknown to stop an evil from destroying reality itself.",
+  "blurb": {
+   "uk": "Екшен-RPG: б'єшся з монстрами та босами у різних світах, щоб врятувати реальність",
+   "ru": "Экшен-RPG: сражаешься с монстрами и боссами в разных мирах, чтобы спасти реальность",
+   "en": "Action RPG: fight deadly creatures and god-like bosses across worlds to save reality",
+   "sk": "Akčné RPG: bojuješ proti príšerám a bossom v rôznych svetoch, aby si zachránil realitu"
+  },
+  "status": "active"
  }
 ]
