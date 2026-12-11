@@ -1510,28 +1510,5 @@
   "worth": "Vstup voľný",
   "status": "active",
   "approved_at": "2026-12-11"
- },
- {
-  "id": "ccc9b3d04f03",
-  "title": {
-   "uk": "Ateliér Bez StropU & ŠUP Košice: Tre Ponti — театральна комедія",
-   "ru": "Ateliér Bez StropU & ŠUP Košice: Tre Ponti — театральная комедия",
-   "en": "Ateliér Bez StropU & ŠUP Košice: Tre Ponti — theater comedy",
-   "sk": "Ateliér Bez StropU & ŠUP Košice: Tre Ponti — divadelná komédia"
-  },
-  "text": {
-   "uk": "Зазирни на виставу 12 грудня о 15:00 у Tabačka Kulturfabrik. Дізнайся про ціну у організаторів та приходь дивитися.",
-   "ru": "Загляни на спектакль 12 декабря в 15:00 в Tabačka Kulturfabrik. Уточни стоимость у организаторов и приходи смотреть.",
-   "en": "Check out the play on December 12 at 15:00 at Tabačka Kulturfabrik. Ask the organizers about the price and come watch.",
-   "sk": "Príď na predstavenie 12. decembra o 15:00 do Tabačka Kulturfabrik. Vstup a cenu si over u organizátora."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/atelier-bez-stropu-sup-kosice-tre-ponti",
-  "source": "visitkosice",
-  "found_at": "2026-12-11",
-  "expires_at": "2026-12-12",
-  "score": 88,
-  "worth": "Info u prevádzkovateľa",
-  "status": "pending"
  }
 ]
