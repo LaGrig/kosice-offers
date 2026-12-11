@@ -1187,7 +1187,8 @@
    "sk": "Dobrodružstvo: preskúmaš svet a plníš úlohy za malého draka"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "48cf31f69ad4",
@@ -1231,7 +1232,8 @@
    "sk": "Akčné RPG: skúmaš otvorený svet, napadáš nepriateľov a rozvíjaš svoje osadenie"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "1d96803c90ea",
@@ -1275,7 +1277,8 @@
    "sk": "Dobrodružstvo: skúmaš zvláštne svety, meníš krajinu a s kamarátmi si stavíš základňu"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "18b78d17015d",
@@ -1313,7 +1316,8 @@
   "desc": "Genres: First Person, Shooter, Multiplayer, Single Player. The Best Selling Shooter of 2025",
   "blurb": null,
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "f96877bee0de",
@@ -1357,7 +1361,8 @@
    "sk": "Akčné RPG: používaš rôzne zbrane a modifikuješ vlastné DNA, aby si prežil"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "6cb7dff85c77",
@@ -1401,7 +1406,8 @@
    "sk": "Akčné RPG: bojuješ proti príšerám a bossom v rôznych svetoch, aby si zachránil realitu"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "d72528aa4c43",
