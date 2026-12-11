@@ -1402,5 +1402,143 @@
   },
   "status": "active",
   "miss_p": 0
+ },
+ {
+  "id": "d72528aa4c43",
+  "title": {
+   "uk": "ADVENT V MÚZEU — передріздня атмосфера та воркшопи",
+   "ru": "ADVENT V MÚZEU — предрождественская атмосфера и воркшопы",
+   "en": "ADVENT V MÚZEU — pre-Christmas atmosphere and workshops",
+   "sk": "ADVENT V MÚZEU — predvianočná atmosféra a workshopy"
+  },
+  "text": {
+   "uk": "Зазирни на творчі майстер-класи та концерти 11 грудня о 13:00 у Múzeum Vojtecha Löfflera. Уточни ціну в організаторів та приходь за натхненням.",
+   "ru": "Загляни на творческие мастер-классы и концерты 11 декабря в 13:00 в Múzeum Vojtecha Löfflera. Уточни цену у организаторов и приходи за вдохновением.",
+   "en": "Check out creative workshops and concerts on December 11 at 13:00 at Múzeum Vojtecha Löfflera. Ask the organizers about the price and come for some inspiration.",
+   "sk": "Príď na kreatívne workshopy a koncerty 11. decembra o 13:00 do Múzea Vojtecha Löfflera. Vypýtaj si cenu u organizátora a príď sa naladiť na Vianoce."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/advent-v-muzeu",
+  "source": "visitkosice",
+  "found_at": "2026-12-11",
+  "expires_at": "2026-12-11",
+  "score": 90,
+  "worth": "Info u organizátora",
+  "status": "pending"
+ },
+ {
+  "id": "8bd5fbcbc3d7",
+  "title": {
+   "uk": "Košice International Film Festival — світове кіно в місті",
+   "ru": "Košice International Film Festival — мировое кино в городе",
+   "en": "Košice International Film Festival — world cinema in town",
+   "sk": "Košice International Film Festival — svetové kino v meste"
+  },
+  "text": {
+   "uk": "Зазирни на фестиваль 11 грудня о 15:30 у Kino Úsmev. Уточни ціну квитків на місці та обирай фільм.",
+   "ru": "Загляни на фестиваль 11 декабря в 15:30 в Kino Úsmev. Уточни цену билетов на месте и выбирай фильм.",
+   "en": "Check out the festival on December 11 at 15:30 at Kino Úsmev. Ask about the ticket price there and pick a movie.",
+   "sk": "Príď na festival 11. decembra o 15:30 do Kino Úsmev. Vstupné si over pri prevádzkovateľovi a vyber si film."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/kosice-international-film-festival",
+  "source": "visitkosice",
+  "found_at": "2026-12-11",
+  "expires_at": "2026-12-11",
+  "score": 90,
+  "worth": "Info u prevádzkovateľa",
+  "status": "pending"
+ },
+ {
+  "id": "d189e1f5612d",
+  "title": {
+   "uk": "Veľký predvianočný swap kníh — обмін книгами",
+   "ru": "Veľký predvianočný swap kníh — обмен книгами",
+   "en": "Veľký predvianočný swap kníh — book swap",
+   "sk": "Veľký predvianočný swap kníh — výmena kníh"
+  },
+  "text": {
+   "uk": "Приходь 12 грудня о 10:00 у Výmenník Brigádnická. Вхід за донат, просто принеси до 10 книг у гарному стані та обміняй їх на нові.",
+   "ru": "Приходи 12 декабря в 10:00 в Výmenník Brigádnická. Вход за донат, просто принеси до 10 книг в хорошем состоянии и обменяй их на новые.",
+   "en": "Come on December 12th at 10:00 to Výmenník Brigádnická. Entry is by donation, just bring up to 10 books in good condition and swap them.",
+   "sk": "Príď 12. decembra o 10:00 do Výmenníka Brigádnická. Vstupné je dobrovoľné, prines do 10 kníh v dobrom stave a vymieň si ich za nové."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/velky-predvianocny-swap-knih",
+  "source": "visitkosice",
+  "found_at": "2026-12-11",
+  "expires_at": "2026-12-12",
+  "score": 88,
+  "worth": "Dobrovoľné vstupné",
+  "status": "pending"
+ },
+ {
+  "id": "030fc60db139",
+  "title": {
+   "uk": "Komunitné Vianoce vo Výmenníku Wuppertálska — затишні свята разом",
+   "ru": "Komunitné Vianoce vo Výmenníku Wuppertálska — уютные праздники вместе",
+   "en": "Komunitné Vianoce vo Výmenníku Wuppertálska — cozy community Christmas",
+   "sk": "Komunitné Vianoce vo Výmenníku Wuppertálska — gemütné spoločné Vianoce"
+  },
+  "text": {
+   "uk": "Завітай 12 грудня о 13:00 у Výmenník Wuppertálska на Titogradská. Вхід безкоштовний, приходь робити прикраси та свічки.",
+   "ru": "Загляни 12 декабря в 13:00 в Výmenník Wuppertálska на Titogradská. Вход бесплатный, приходи делать украшения и свечи.",
+   "en": "Visit Výmenník Wuppertálska on Titogradská on December 12 at 13:00. Entry is free, come and make ornaments and candles.",
+   "sk": "Príď 12. decembra o 13:00 do Výmenníka Wuppertálska na Titogradskú. Vstup je voľný, príď si vyrobiť ozdoby a sviečky."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/komunitne-vianoce-vo-vymenniku-wuppertalska",
+  "source": "visitkosice",
+  "found_at": "2026-12-11",
+  "expires_at": "2026-12-12",
+  "score": 85,
+  "worth": "Vstup voľný",
+  "status": "pending"
+ },
+ {
+  "id": "0ea577a8470a",
+  "title": {
+   "uk": "Pestré Vianoce v Tabačke — інклюзивне різдвяне свято",
+   "ru": "Pestré Vianoce v Tabačke — инклюзивный рождественский праздник",
+   "en": "Pestré Vianoce v Tabačke — inclusive Christmas celebration",
+   "sk": "Pestré Vianoce v Tabačke — inkluzívne vianočné oslavy"
+  },
+  "text": {
+   "uk": "Зазирай 12 грудня о 14:00 в Tabačka Kulturfabrik на творчі майстер-класи та знайомство з культурами. Вхід безкоштовний, просто приходь і святкуй.",
+   "ru": "Заглядывай 12 декабря в 14:00 в Tabačka Kulturfabrik на творческие мастер-классы и знакомство с культурами. Вход бесплатный, просто приходи и празднуй.",
+   "en": "Drop by Tabačka Kulturfabrik on December 12 at 14:00 for creative workshops and cultural exchange. Entry is free, just come and join the fun.",
+   "sk": "Príď 12. decembra o 14:00 do Tabačky Kulturfabrik na tvorivé dielne a spoznávanie kultúr. Vstup je voľný, stačí prísť a oslávať."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/pestre-vianoce-v-tabacke",
+  "source": "visitkosice",
+  "found_at": "2026-12-11",
+  "expires_at": "2026-12-12",
+  "score": 90,
+  "worth": "Vstup voľný",
+  "status": "pending"
+ },
+ {
+  "id": "ccc9b3d04f03",
+  "title": {
+   "uk": "Ateliér Bez StropU & ŠUP Košice: Tre Ponti — театральна комедія",
+   "ru": "Ateliér Bez StropU & ŠUP Košice: Tre Ponti — театральная комедия",
+   "en": "Ateliér Bez StropU & ŠUP Košice: Tre Ponti — theater comedy",
+   "sk": "Ateliér Bez StropU & ŠUP Košice: Tre Ponti — divadelná komédia"
+  },
+  "text": {
+   "uk": "Зазирни на виставу 12 грудня о 15:00 у Tabačka Kulturfabrik. Дізнайся про ціну у організаторів та приходь дивитися.",
+   "ru": "Загляни на спектакль 12 декабря в 15:00 в Tabačka Kulturfabrik. Уточни стоимость у организаторов и приходи смотреть.",
+   "en": "Check out the play on December 12 at 15:00 at Tabačka Kulturfabrik. Ask the organizers about the price and come watch.",
+   "sk": "Príď na predstavenie 12. decembra o 15:00 do Tabačka Kulturfabrik. Vstup a cenu si over u organizátora."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/atelier-bez-stropu-sup-kosice-tre-ponti",
+  "source": "visitkosice",
+  "found_at": "2026-12-11",
+  "expires_at": "2026-12-12",
+  "score": 88,
+  "worth": "Info u prevádzkovateľa",
+  "status": "pending"
  }
 ]
