@@ -1460,7 +1460,8 @@
   "expires_at": "2026-12-11",
   "score": 90,
   "worth": "Info u prevádzkovateľa",
-  "status": "pending"
+  "status": "active",
+  "approved_at": "2026-12-11"
  },
  {
   "id": "d189e1f5612d",
