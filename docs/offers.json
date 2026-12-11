@@ -715,7 +715,7 @@
   "score": 92,
   "status": "active",
   "approved_at": "2026-12-07",
-  "fails": 1
+  "fails": 0
  },
  {
   "id": "042a0ee14ac2",
@@ -917,48 +917,6 @@
   "worth": "Vstup voľný",
   "status": "active",
   "approved_at": "2026-12-09",
-  "fails": 0
- },
- {
-  "id": "248e65e012bd",
-  "title": {
-   "uk": "Call of Juarez: Gunslinger — гра безкоштовно",
-   "ru": "Call of Juarez: Gunslinger — игра бесплатно",
-   "en": "Call of Juarez: Gunslinger — free game",
-   "sk": "Call of Juarez: Gunslinger — hra zadarmo"
-  },
-  "text": {
-   "uk": "Забирай Call of Juarez: Gunslinger безкоштовно в Steam до 11 грудня. Просто перейди на сторінку роздачі та додай гру в бібліотеку 🤠🎮",
-   "ru": "Забирай Call of Juarez: Gunslinger бесплатно в Steam до 11 декабря. Просто перейди на страницу раздачи и добавь игру в библиотеку 🤠🎮",
-   "en": "Get Call of Juarez: Gunslinger for free on Steam until December 11. Just visit the giveaway page and add the game to your library 🤠🎮",
-   "sk": "Zober si Call of Juarez: Gunslinger zadarmo na Steam do 11. decembra. Stačí navštíviť stránku s giveaways a pridať hru do knižnice 🤠🎮"
-  },
-  "category": "games",
-  "link": "https://www.gamerpower.com/open/call-of-juarez-gunslinger",
-  "source": "gamerpower",
-  "found_at": "2026-12-10",
-  "expires_at": "2026-12-11",
-  "score": 100,
-  "worth": 14.99,
-  "pop": {},
-  "meta": null,
-  "kind": null,
-  "chart_rank": null,
-  "give": {
-   "game": "Call of Juarez: Gunslinger",
-   "store": "Steam",
-   "price": "$14.99",
-   "until": "2026-12-11"
-  },
-  "status": "active",
-  "blurb": {
-   "uk": "Екшен: стріляєш у стилі аркади серед мальовничих вестерн-пейзажів",
-   "ru": "Экшен: стреляешь в стиле аркады среди живописных вестерн-пейзажей",
-   "en": "Action: shoot in an arcade style across stunning Western landscapes",
-   "sk": "Akcia: streľáš v arkádovom štýle v nádherných westernských krajinách"
-  },
-  "miss": 0,
-  "approved_at": "2026-12-10",
   "fails": 0
  },
  {
@@ -1368,56 +1326,6 @@
   "miss_p": 0,
   "fails": 0,
   "miss": 0
- },
- {
-  "id": "d72528aa4c43",
-  "title": {
-   "uk": "ADVENT V MÚZEU — передріздня атмосфера та воркшопи",
-   "ru": "ADVENT V MÚZEU — предрождественская атмосфера и воркшопы",
-   "en": "ADVENT V MÚZEU — pre-Christmas atmosphere and workshops",
-   "sk": "ADVENT V MÚZEU — predvianočná atmosféra a workshopy"
-  },
-  "text": {
-   "uk": "Зазирни на творчі майстер-класи та концерти 11 грудня о 13:00 у Múzeum Vojtecha Löfflera. Уточни ціну в організаторів та приходь за натхненням.",
-   "ru": "Загляни на творческие мастер-классы и концерты 11 декабря в 13:00 в Múzeum Vojtecha Löfflera. Уточни цену у организаторов и приходи за вдохновением.",
-   "en": "Check out creative workshops and concerts on December 11 at 13:00 at Múzeum Vojtecha Löfflera. Ask the organizers about the price and come for some inspiration.",
-   "sk": "Príď na kreatívne workshopy a koncerty 11. decembra o 13:00 do Múzea Vojtecha Löfflera. Vypýtaj si cenu u organizátora a príď sa naladiť na Vianoce."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/advent-v-muzeu",
-  "source": "visitkosice",
-  "found_at": "2026-12-11",
-  "expires_at": "2026-12-11",
-  "score": 90,
-  "worth": "Info u organizátora",
-  "status": "active",
-  "approved_at": "2026-12-11",
-  "fails": 0
- },
- {
-  "id": "8bd5fbcbc3d7",
-  "title": {
-   "uk": "Košice International Film Festival — світове кіно в місті",
-   "ru": "Košice International Film Festival — мировое кино в городе",
-   "en": "Košice International Film Festival — world cinema in town",
-   "sk": "Košice International Film Festival — svetové kino v meste"
-  },
-  "text": {
-   "uk": "Зазирни на фестиваль 11 грудня о 15:30 у Kino Úsmev. Уточни ціну квитків на місці та обирай фільм.",
-   "ru": "Загляни на фестиваль 11 декабря в 15:30 в Kino Úsmev. Уточни цену билетов на месте и выбирай фильм.",
-   "en": "Check out the festival on December 11 at 15:30 at Kino Úsmev. Ask about the ticket price there and pick a movie.",
-   "sk": "Príď na festival 11. decembra o 15:30 do Kino Úsmev. Vstupné si over pri prevádzkovateľovi a vyber si film."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/kosice-international-film-festival",
-  "source": "visitkosice",
-  "found_at": "2026-12-11",
-  "expires_at": "2026-12-11",
-  "score": 90,
-  "worth": "Info u prevádzkovateľa",
-  "status": "active",
-  "approved_at": "2026-12-11",
-  "fails": 0
  },
  {
   "id": "030fc60db139",
