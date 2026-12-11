@@ -1464,29 +1464,6 @@
   "approved_at": "2026-12-11"
  },
  {
-  "id": "d189e1f5612d",
-  "title": {
-   "uk": "Veľký predvianočný swap kníh — обмін книгами",
-   "ru": "Veľký predvianočný swap kníh — обмен книгами",
-   "en": "Veľký predvianočný swap kníh — book swap",
-   "sk": "Veľký predvianočný swap kníh — výmena kníh"
-  },
-  "text": {
-   "uk": "Приходь 12 грудня о 10:00 у Výmenník Brigádnická. Вхід за донат, просто принеси до 10 книг у гарному стані та обміняй їх на нові.",
-   "ru": "Приходи 12 декабря в 10:00 в Výmenník Brigádnická. Вход за донат, просто принеси до 10 книг в хорошем состоянии и обменяй их на новые.",
-   "en": "Come on December 12th at 10:00 to Výmenník Brigádnická. Entry is by donation, just bring up to 10 books in good condition and swap them.",
-   "sk": "Príď 12. decembra o 10:00 do Výmenníka Brigádnická. Vstupné je dobrovoľné, prines do 10 kníh v dobrom stave a vymieň si ich za nové."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/velky-predvianocny-swap-knih",
-  "source": "visitkosice",
-  "found_at": "2026-12-11",
-  "expires_at": "2026-12-12",
-  "score": 88,
-  "worth": "Dobrovoľné vstupné",
-  "status": "pending"
- },
- {
   "id": "030fc60db139",
   "title": {
    "uk": "Komunitné Vianoce vo Výmenníku Wuppertálska — затишні свята разом",
