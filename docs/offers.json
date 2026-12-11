@@ -1514,5 +1514,29 @@
   "status": "active",
   "approved_at": "2026-12-11",
   "fails": 0
+ },
+ {
+  "id": "dfcf1110df77",
+  "title": {
+   "uk": "Skull and Bones безкоштовно",
+   "ru": "Skull and Bones бесплатно",
+   "en": "Skull and Bones for free",
+   "sk": "Skull and Bones zadarmo"
+  },
+  "text": {
+   "uk": "Ти пірат чи торговець? Досліджуй острови та порти, бийся в морі та на суші",
+   "ru": "Ты пират или торговец? Исследуй острова и порты, сражайся в море и на суше",
+   "en": "Are you a pirate or a trader? Explore islands and ports, fight at sea and on land",
+   "sk": "Si pirát alebo obchodník? Preskúmaj ostrovy a prístavy, bojuj na mori aj na súche"
+  },
+  "category": "games",
+  "link": "https://store.epicgames.com/p/skull-and-bones--deluxe-edition",
+  "source": "manual",
+  "found_at": "2026-12-11",
+  "approved_at": "2026-12-11",
+  "expires_at": "2026-12-18",
+  "score": 90,
+  "status": "active",
+  "no_digest": true
  }
 ]
