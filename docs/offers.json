@@ -761,7 +761,7 @@
   "score": 92,
   "status": "active",
   "approved_at": "2026-12-07",
-  "fails": 0
+  "fails": 1
  },
  {
   "id": "042a0ee14ac2",
@@ -1537,6 +1537,7 @@
   "expires_at": "2026-12-18",
   "score": 90,
   "status": "active",
-  "no_digest": true
+  "no_digest": true,
+  "fails": 0
  }
 ]
