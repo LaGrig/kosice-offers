@@ -1134,7 +1134,12 @@
    "rank_play": null
   },
   "desc": "Genres: Simulation, Strategy. Build and customise thrilling roller coasters and incredible water slides, manage the ultimate theme park experience, and share your epic creations. Are you ready to ride the wave? ",
-  "blurb": null,
+  "blurb": {
+   "uk": "Симулятор: будуєш круті американські гірки та водні гірки, керуючи власним тематичним парком",
+   "ru": "Симулятор: строишь крутые американские горки и водные аттракционы, управляя своим тематическим парком",
+   "en": "Simulation: build thrilling roller coasters and water slides while managing your own theme park",
+   "sk": "Simulátor: staváš šialené horské dráhy a vodné atrakcie a spravuješ vlastný tematický park"
+  },
   "status": "active",
   "miss_p": 0,
   "fails": 0,
