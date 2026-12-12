@@ -1401,5 +1401,90 @@
   "status": "active",
   "no_digest": true,
   "fails": 0
+ },
+ {
+  "id": "95fa90e2c978",
+  "title": {
+   "uk": "Call of Juarez: Gunslinger",
+   "ru": "Call of Juarez: Gunslinger",
+   "en": "Call of Juarez: Gunslinger",
+   "sk": "Call of Juarez: Gunslinger"
+  },
+  "text": {
+   "uk": "Call of Juarez: Gunslinger у Steam зараз за 39₴ замість 390₴. Гарний момент забрати 🎮",
+   "ru": "Call of Juarez: Gunslinger в Steam сейчас за 39₴ вместо 390₴. Хороший момент забрать 🎮",
+   "en": "Call of Juarez: Gunslinger on Steam is 39₴ instead of 390₴ right now. A good moment to grab it 🎮",
+   "sk": "Call of Juarez: Gunslinger v Steam je teraz za 39₴ namiesto 390₴. Dobrý čas ju chytiť 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/204450/",
+  "source": "steam-chart",
+  "found_at": "2026-12-12",
+  "expires_at": "2026-12-17",
+  "score": 90,
+  "worth": 390.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 53,
+  "deal": {
+   "game": "Call of Juarez: Gunslinger",
+   "pct": 90,
+   "old": "390₴",
+   "new": "39₴",
+   "store": "Steam",
+   "rank_sales": null,
+   "rank_play": 53
+  },
+  "desc": "Genres: Action. From the dust of a gold mine to the dirt of a saloon, Call of Juarez® Gunslinger is a real homage to the Wild West tales. Live the epic and violent journey of a ruthless bounty hunter on the trail of the West’s most notorious outlaws.",
+  "blurb": {
+   "uk": "Екшен: полюєш на найнебезпечніших бандитів дикого заходу",
+   "ru": "Экшен: охотишься на самых опасных бандитов дикого запада",
+   "en": "Action: hunt down the most notorious outlaws of the wild west",
+   "sk": "Akcia: lovíš najnebezpečnejších bandity divokého západu"
+  },
+  "status": "active"
+ },
+ {
+  "id": "8ae929f02f6c",
+  "title": {
+   "uk": "Warhammer 40,000: Space Marine 2",
+   "ru": "Warhammer 40,000: Space Marine 2",
+   "en": "Warhammer 40,000: Space Marine 2",
+   "sk": "Warhammer 40,000: Space Marine 2"
+  },
+  "text": {
+   "uk": "Warhammer 40,000: Space Marine 2 у Epic Games Store зараз за 325₴ замість 1 299₴. Студентський бюджет скаже дякую 🎮",
+   "ru": "Warhammer 40,000: Space Marine 2 в Epic Games Store сейчас за 325₴ вместо 1 299₴. Студенческий бюджет скажет спасибо 🎮",
+   "en": "Warhammer 40,000: Space Marine 2 on Epic Games Store is 325₴ instead of 1 299₴ right now. Your student budget will thank you 🎮",
+   "sk": "Warhammer 40,000: Space Marine 2 v Epic Games Store je teraz za 325₴ namiesto 1 299₴. Tvoj študentský rozpočet poďakuje 🎮"
+  },
+  "category": "games",
+  "link": "https://store.epicgames.com/p/warhammer-40000-space-marine-2",
+  "source": "epic-charts",
+  "found_at": "2026-12-12",
+  "expires_at": "2027-01-07",
+  "score": 90,
+  "worth": 1299.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 93,
+  "deal": {
+   "game": "Warhammer 40,000: Space Marine 2",
+   "pct": 75,
+   "old": "1 299₴",
+   "new": "325₴",
+   "store": "Epic Games Store",
+   "rank_sales": 93
+  },
+  "desc": "Genres: Action, Adventure, Co-op, Multiplayer, Single Player. Mankind is in peril. The Imperium needs you. \n\nEmbody the superhuman skill and brutality of a Space Marine, the greatest of the Emperor’s warriors, unleashing deadly abilities and devastating weaponry to obliterate the relentless Tyranid hordes.",
+  "blurb": {
+   "uk": "Екшен-пригода: втілюєш роль космічного десантника та знищуєш орди тиранідів смертоносним озброєнням",
+   "ru": "Экшен-приключение: становишься космическим десантником и уничтожаешь орды тиранидов мощным оружием",
+   "en": "Action-adventure: embody a space marine and obliterate relentless tyranid hordes with deadly weaponry",
+   "sk": "Akčné dobrodružstvo: staneš satým kozmickým vojakom a ničíš hordy tyranidov ničivou zbrojou"
+  },
+  "status": "active"
  }
 ]
