@@ -1328,56 +1328,6 @@
   "miss": 0
  },
  {
-  "id": "030fc60db139",
-  "title": {
-   "uk": "Komunitné Vianoce vo Výmenníku Wuppertálska — затишні свята разом",
-   "ru": "Komunitné Vianoce vo Výmenníku Wuppertálska — уютные праздники вместе",
-   "en": "Komunitné Vianoce vo Výmenníku Wuppertálska — cozy community Christmas",
-   "sk": "Komunitné Vianoce vo Výmenníku Wuppertálska — gemütné spoločné Vianoce"
-  },
-  "text": {
-   "uk": "Завітай 12 грудня о 13:00 у Výmenník Wuppertálska на Titogradská. Вхід безкоштовний, приходь робити прикраси та свічки.",
-   "ru": "Загляни 12 декабря в 13:00 в Výmenník Wuppertálska на Titogradská. Вход бесплатный, приходи делать украшения и свечи.",
-   "en": "Visit Výmenník Wuppertálska on Titogradská on December 12 at 13:00. Entry is free, come and make ornaments and candles.",
-   "sk": "Príď 12. decembra o 13:00 do Výmenníka Wuppertálska na Titogradskú. Vstup je voľný, príď si vyrobiť ozdoby a sviečky."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/komunitne-vianoce-vo-vymenniku-wuppertalska",
-  "source": "visitkosice",
-  "found_at": "2026-12-11",
-  "expires_at": "2026-12-12",
-  "score": 85,
-  "worth": "Vstup voľný",
-  "status": "active",
-  "approved_at": "2026-12-11",
-  "fails": 0
- },
- {
-  "id": "0ea577a8470a",
-  "title": {
-   "uk": "Pestré Vianoce v Tabačke — інклюзивне різдвяне свято",
-   "ru": "Pestré Vianoce v Tabačke — инклюзивный рождественский праздник",
-   "en": "Pestré Vianoce v Tabačke — inclusive Christmas celebration",
-   "sk": "Pestré Vianoce v Tabačke — inkluzívne vianočné oslavy"
-  },
-  "text": {
-   "uk": "Зазирай 12 грудня о 14:00 в Tabačka Kulturfabrik на творчі майстер-класи та знайомство з культурами. Вхід безкоштовний, просто приходь і святкуй.",
-   "ru": "Заглядывай 12 декабря в 14:00 в Tabačka Kulturfabrik на творческие мастер-классы и знакомство с культурами. Вход бесплатный, просто приходи и празднуй.",
-   "en": "Drop by Tabačka Kulturfabrik on December 12 at 14:00 for creative workshops and cultural exchange. Entry is free, just come and join the fun.",
-   "sk": "Príď 12. decembra o 14:00 do Tabačky Kulturfabrik na tvorivé dielne a spoznávanie kultúr. Vstup je voľný, stačí prísť a oslávať."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/pestre-vianoce-v-tabacke",
-  "source": "visitkosice",
-  "found_at": "2026-12-11",
-  "expires_at": "2026-12-12",
-  "score": 90,
-  "worth": "Vstup voľný",
-  "status": "active",
-  "approved_at": "2026-12-11",
-  "fails": 0
- },
- {
   "id": "dfcf1110df77",
   "title": {
    "uk": "Skull and Bones безкоштовно",
