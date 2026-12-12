@@ -1444,7 +1444,8 @@
    "sk": "Akcia: lovíš najnebezpečnejších bandity divokého západu"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "8ae929f02f6c",
@@ -1487,6 +1488,7 @@
    "sk": "Akčné dobrodružstvo: staneš satým kozmickým vojakom a ničíš hordy tyranidov ničivou zbrojou"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  }
 ]
