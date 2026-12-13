@@ -1489,7 +1489,8 @@
    "sk": "Akčné RPG: prežívaš v chaose občianskej vojny v otvorenom svete"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "41dd4de0081f",
