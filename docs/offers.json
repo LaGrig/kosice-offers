@@ -1229,7 +1229,12 @@
    "rank_sales": 16
   },
   "desc": "Genres: First Person, Shooter, Multiplayer, Single Player. The Best Selling Shooter of 2025",
-  "blurb": null,
+  "blurb": {
+   "uk": "Шутер: б'єшся в масштабних сутичках в одиночку або з друзями",
+   "ru": "Шутер: сражаешься в масштабных боях в одиночку или с друзьями",
+   "en": "Shooter: fight in massive battles solo or with friends",
+   "sk": "Strieľacia hra: bojuješ v masívnych bitkách sám alebo s priateľmi"
+  },
   "status": "active",
   "miss_p": 0,
   "fails": 0,
