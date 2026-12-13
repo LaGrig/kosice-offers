@@ -1494,29 +1494,6 @@
   "miss": 0
  },
  {
-  "id": "41dd4de0081f",
-  "title": {
-   "uk": "Divadlo Per Absurdus — прем'єра вистави Sliepky",
-   "ru": "Divadlo Per Absurdus — премьера спектакля Sliepky",
-   "en": "Divadlo Per Absurdus — Sliepky play premiere",
-   "sk": "Divadlo Per Absurdus — premiéra divadelnej hry Sliepky"
-  },
-  "text": {
-   "uk": "Приходь на прем'єру 13 грудня о 18:00 у Výmenník Brigádnická. Вхід коштує 4 €, просто купуй квиток.",
-   "ru": "Загляни на премьеру 13 декабря в 18:00 в Výmenník Brigádnická. Вход стоит 4 €, просто бери билет.",
-   "en": "Check out the premiere on December 13 at 18:00 at Výmenník Brigádnická. It costs 4 €, just get a ticket.",
-   "sk": "Choď na premiéru 13. decembra o 18:00 do Výmenníka Brigádnická. Vstupné je 4 €, stačí si kúpiť lístok."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/divadlo-per-absurdus-premiera-sliepky",
-  "source": "visitkosice",
-  "found_at": "2026-12-13",
-  "expires_at": "2026-12-13",
-  "score": 88,
-  "worth": "4 EUR",
-  "status": "pending"
- },
- {
   "id": "833763760e68",
   "title": {
    "uk": "Kreatívne bubnovanie — ритм та розслаблення",
