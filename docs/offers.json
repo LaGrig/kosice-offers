@@ -1490,5 +1490,51 @@
   },
   "status": "active",
   "miss_p": 0
+ },
+ {
+  "id": "41dd4de0081f",
+  "title": {
+   "uk": "Divadlo Per Absurdus — прем'єра вистави Sliepky",
+   "ru": "Divadlo Per Absurdus — премьера спектакля Sliepky",
+   "en": "Divadlo Per Absurdus — Sliepky play premiere",
+   "sk": "Divadlo Per Absurdus — premiéra divadelnej hry Sliepky"
+  },
+  "text": {
+   "uk": "Приходь на прем'єру 13 грудня о 18:00 у Výmenník Brigádnická. Вхід коштує 4 €, просто купуй квиток.",
+   "ru": "Загляни на премьеру 13 декабря в 18:00 в Výmenník Brigádnická. Вход стоит 4 €, просто бери билет.",
+   "en": "Check out the premiere on December 13 at 18:00 at Výmenník Brigádnická. It costs 4 €, just get a ticket.",
+   "sk": "Choď na premiéru 13. decembra o 18:00 do Výmenníka Brigádnická. Vstupné je 4 €, stačí si kúpiť lístok."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/divadlo-per-absurdus-premiera-sliepky",
+  "source": "visitkosice",
+  "found_at": "2026-12-13",
+  "expires_at": "2026-12-13",
+  "score": 88,
+  "worth": "4 EUR",
+  "status": "pending"
+ },
+ {
+  "id": "833763760e68",
+  "title": {
+   "uk": "Kreatívne bubnovanie — ритм та розслаблення",
+   "ru": "Kreatívne bubnovanie — ритм и расслабление",
+   "en": "Kreatívne bubnovanie — rhythm and relaxation",
+   "sk": "Kreatívne bubnovanie — rytmus a uvoľnenie"
+  },
+  "text": {
+   "uk": "Приходь на творче барабанення 15 грудня о 16:30 у Výmenník Wuppertálska. Вхід коштує 5 €, бери з собою джембе або будь-який інший інструмент.",
+   "ru": "Заходи на творческое барабанье 15 декабря в 16:30 в Výmenník Wuppertálska. Вход стоит 5 €, бери с собой джембе или любой другой инструмент.",
+   "en": "Come to creative drumming on December 15 at 16:30 at Výmenník Wuppertálska. It costs 5 €, bring your own djembe or any other percussion instrument.",
+   "sk": "Príď na kreatívne bubnovanie 15. decembra o 16:30 do Výmenníka Wuppertálska. Vstup stojí 5 €, vezmi si djembe alebo iný rytmický nástroj."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/kreativne-bubnovanie-UhBmRbhnno",
+  "source": "visitkosice",
+  "found_at": "2026-12-13",
+  "expires_at": "2026-12-15",
+  "score": 90,
+  "worth": "5 EUR",
+  "status": "pending"
  }
 ]
