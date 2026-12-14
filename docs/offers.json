@@ -1514,7 +1514,8 @@
   "expires_at": null,
   "score": 78,
   "status": "active",
-  "approved_at": "2026-12-14"
+  "approved_at": "2026-12-14",
+  "fails": 0
  },
  {
   "id": "fab697ad59c6",
@@ -1537,6 +1538,7 @@
   "expires_at": null,
   "score": 90,
   "status": "active",
-  "approved_at": "2026-12-14"
+  "approved_at": "2026-12-14",
+  "fails": 0
  }
 ]
