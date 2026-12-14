@@ -1535,6 +1535,7 @@
   "found_at": "2026-12-14",
   "expires_at": null,
   "score": 90,
-  "status": "pending"
+  "status": "active",
+  "approved_at": "2026-12-14"
  }
 ]
