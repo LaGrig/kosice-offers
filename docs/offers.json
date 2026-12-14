@@ -1514,5 +1514,27 @@
   "expires_at": null,
   "score": 78,
   "status": "pending"
+ },
+ {
+  "id": "fab697ad59c6",
+  "title": {
+   "uk": "Štátna filharmónia Košice — знижка 30% на квитки",
+   "ru": "Štátna filharmónia Košice — скидка 30% на билеты",
+   "en": "Štátna filharmónia Košice — 30% off tickets",
+   "sk": "Štátna filharmónia Košice — zľava 30 % na vstupenky"
+  },
+  "text": {
+   "uk": "Слухай класику в Dom umenia та економ 30% від ціни квитка. Просто покажи ISIC на касі або при покупці.",
+   "ru": "Слушай классику в Dom umenia и экономь 30% от стоимости билета. Просто покажи ISIC на кассе или при покупке.",
+   "en": "Enjoy classical music at Dom umenia and save 30% on your ticket. Just show your ISIC at the counter or when buying.",
+   "sk": "Choď si vypočuť klasiku v Dom umelecnov a ušetri 30 % z ceny vstupenky. Stačí predložiť ISIC pri kúpe."
+  },
+  "category": "events",
+  "link": "https://www.sfk.sk/kalendar-podujati",
+  "source": "discovery",
+  "found_at": "2026-12-14",
+  "expires_at": null,
+  "score": 90,
+  "status": "pending"
  }
 ]
