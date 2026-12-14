@@ -1492,5 +1492,27 @@
   "miss_p": 0,
   "fails": 0,
   "miss": 0
+ },
+ {
+  "id": "dc6fc2d1c378",
+  "title": {
+   "uk": "Pizza & Kebab — третя піца за 1,90 €",
+   "ru": "Pizza & Kebab — третья пицца за 1,90 €",
+   "en": "Pizza & Kebab — third pizza for 1.90 €",
+   "sk": "Pizza & Kebab — tretia pizza za 1,90 €"
+  },
+  "text": {
+   "uk": "Бери дві піци, а третю отримаєш лише за 1,90 €. Замовляй онлайн на сайті або через додаток.",
+   "ru": "Бери две пиццы, а третью получишь всего за 1,90 €. Заказывай онлайн на сайте или через приложение.",
+   "en": "Get two pizzas and grab the third one for just 1.90 €. Order online via the website or app.",
+   "sk": "Objednaj si dve pizze a tretú získaš už za 1,90 €. Objednaj online cez stránku alebo aplikáciu."
+  },
+  "category": "food",
+  "link": "https://www.pizzaakebab.sk/",
+  "source": "discovery",
+  "found_at": "2026-12-14",
+  "expires_at": null,
+  "score": 78,
+  "status": "pending"
  }
 ]
