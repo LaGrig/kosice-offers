@@ -1537,7 +1537,8 @@
    "sk": "Simulátor prežitia: preskúmaš divočinu, staváš si základňu a plníš misie"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "634bf5774e27",
@@ -1581,7 +1582,8 @@
    "sk": "Fighting: bojuješ v dynamických 2D bitkách za známych postáv"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "1d3ac01ec1d0",
