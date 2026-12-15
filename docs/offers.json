@@ -1582,5 +1582,97 @@
   },
   "status": "active",
   "miss_p": 0
+ },
+ {
+  "id": "1d3ac01ec1d0",
+  "title": {
+   "uk": "Reklama vlastnými rukami — основи маркетингу",
+   "ru": "Reklama vlastnými rukami — основы маркетинга",
+   "en": "Reklama vlastnými rukami — marketing basics",
+   "sk": "Reklama vlastnými rukami — základy marketingu"
+  },
+  "text": {
+   "uk": "Зазирни на креативний воркшоп 15 грудня о 17:00 у Múzeum Vojtecha Löfflera. Вхід коштує 5 €, приходь надихатися та створювати стратегію.",
+   "ru": "Загляни на креативный воркшоп 15 декабря в 17:00 в Múzeum Vojtecha Löfflera. Вход стоит 5 €, приходи за идеями для своего проекта.",
+   "en": "Check out the creative workshop on December 15 at 17:00 at Múzeum Vojtecha Löfflera. It costs 5 €, come and learn how to promote your project.",
+   "sk": "Príď na kreatívny workshop 15. decembra o 17:00 do Múzeuma Vojtecha Löfflera. Vstup stojí 5 €, príď sa naučiť základy reklamy."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/reklama-vlastnymi-rukami-zpm4JqWanT",
+  "source": "visitkosice",
+  "found_at": "2026-12-15",
+  "expires_at": "2026-12-15",
+  "score": 88,
+  "worth": "5 EUR",
+  "status": "pending"
+ },
+ {
+  "id": "e69215f835cb",
+  "title": {
+   "uk": "Večerná kresba v múzeu — малюй з профі",
+   "ru": "Večerná kresba v múzeu — рисуй с профи",
+   "en": "Večerná kresba v múzeu — draw with a pro",
+   "sk": "Večerná kresba v múzeu — kresli s profesionálom"
+  },
+  "text": {
+   "uk": "Приходь на вечірній малюнок 16 грудня о 17:00 у Múzeum Vojtecha Löfflera. Вхід коштує 5 €, всі матеріали тобі дадуть на місці.",
+   "ru": "Загляни на вечерний рисунок 16 декабря в 17:00 в Múzeum Vojtecha Löfflera. Вход стоит 5 €, все материалы тебе выдадут.",
+   "en": "Come to the evening drawing session on December 16 at 17:00 at Múzeum Vojtecha Löfflera. It costs 5 €, and you'll get all the materials there.",
+   "sk": "Príď na večernú kresbu 16. decembra o 17:00 do Múzea Vojtecha Löfflera. Vstup stojí 5 €, materiál ti poskytne múzeum."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/vecerna-kresba-v-muzeu-WweVhnebCE",
+  "source": "visitkosice",
+  "found_at": "2026-12-15",
+  "expires_at": "2026-12-16",
+  "score": 88,
+  "worth": "5 EUR",
+  "status": "pending"
+ },
+ {
+  "id": "5225cd53e90a",
+  "title": {
+   "uk": "Drahovský & Pásztor Architekti — виставка архітектури",
+   "ru": "Drahovský & Pásztor Architekti — выставка архитектуры",
+   "en": "Drahovský & Pásztor Architekti — architecture exhibition",
+   "sk": "Drahovský & Pásztor Architekti — výstavu architektúry"
+  },
+  "text": {
+   "uk": "Зазирни на відкриття виставки 16 грудня о 17:00 у Kasárne/Kulturpark. Вхід вільний, просто приходь і надихайся.",
+   "ru": "Загляни на открытие выставки 16 декабря в 17:00 в Kasárne/Kulturpark. Вход бесплатный, просто приходи и вдохновляйся.",
+   "en": "Check out the exhibition opening on December 16 at 17:00 at Kasárne/Kulturpark. Admission is free, just come and enjoy.",
+   "sk": "Choď na vernisáž výstavy 16. decembra o 17:00 v Kasárňach/Kulturparku. Vstup je voľný, stačí prísť."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/drahovsky-pasztor-architekti-vernisaz-vystavy",
+  "source": "visitkosice",
+  "found_at": "2026-12-15",
+  "expires_at": "2026-12-16",
+  "score": 90,
+  "worth": "Vstup voľný",
+  "status": "pending"
+ },
+ {
+  "id": "f4818e897805",
+  "title": {
+   "uk": "Giuseppe Verdi: NABUCCO — легендарна опера",
+   "ru": "Giuseppe Verdi: NABUCCO — легендарная опера",
+   "en": "Giuseppe Verdi: NABUCCO — legendary opera",
+   "sk": "Giuseppe Verdi: NABUCCO — legendárna opera"
+  },
+  "text": {
+   "uk": "Йди на оперу Nabucco 16 грудня о 19:00 в Národné divadlo Košice. Квиток коштує 5 €, просто купуй і насолоджуйся.",
+   "ru": "Сходи на оперу Nabucco 16 декабря в 19:00 в Národné divadlo Košice. Вход стоит 5 €, бери билет и иди.",
+   "en": "Check out Nabucco opera on December 16 at 19:00 at Národné divadlo Košice. It costs 5 €, just grab a ticket.",
+   "sk": "Choď na operu Nabucco 16. decembra o 19:00 do Národného divadla Košice. Vstup stojí 5 €, kúp si lístok a choď."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/giuseppe-verdi-nabucco",
+  "source": "visitkosice",
+  "found_at": "2026-12-15",
+  "expires_at": "2026-12-16",
+  "score": 85,
+  "worth": "5 EUR",
+  "status": "pending"
  }
 ]
