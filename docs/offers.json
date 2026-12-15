@@ -1494,5 +1494,91 @@
   "status": "active",
   "approved_at": "2026-12-14",
   "fails": 0
+ },
+ {
+  "id": "a45a2c5750d6",
+  "title": {
+   "uk": "ICARUS",
+   "ru": "ICARUS",
+   "en": "ICARUS",
+   "sk": "ICARUS"
+  },
+  "text": {
+   "uk": "ICARUS у Steam зараз за 75₴ замість 755₴. Студентський бюджет скаже дякую 🎮",
+   "ru": "ICARUS в Steam сейчас за 75₴ вместо 755₴. Студенческий бюджет скажет спасибо 🎮",
+   "en": "ICARUS on Steam is 75₴ instead of 755₴ right now. Your student budget will thank you 🎮",
+   "sk": "ICARUS v Steam je teraz za 75₴ namiesto 755₴. Tvoj študentský rozpočet poďakuje 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/1149460/",
+  "source": "steam-chart",
+  "found_at": "2026-12-15",
+  "expires_at": "2026-12-17",
+  "score": 90,
+  "worth": 755.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 30,
+  "deal": {
+   "game": "ICARUS",
+   "pct": 90,
+   "old": "755₴",
+   "new": "75₴",
+   "store": "Steam",
+   "rank_sales": 30,
+   "rank_play": null
+  },
+  "desc": "Genres: Action, Adventure, Simulation. ICARUS is a solo or multiplayer PvE survival game. Explore a savage wilderness in the aftermath of terraforming gone wrong. Complete narrative quests as either Open World operations or Individual Missions. Explore, build, craft and hunt while seeking your fortune and prospecting for exotic matter.",
+  "blurb": {
+   "uk": "Симулятор виживання: досліджуєш дику природу, будуєш базу та виконуєш місії",
+   "ru": "Симулятор выживания: исследуешь дикую природу, строишь базу и выполняешь миссии",
+   "en": "Survival simulation: explore the savage wilderness, build a base and complete missions",
+   "sk": "Simulátor prežitia: preskúmaš divočinu, staváš si základňu a plníš misie"
+  },
+  "status": "active"
+ },
+ {
+  "id": "634bf5774e27",
+  "title": {
+   "uk": "MELTY BLOOD: TYPE LUMINA",
+   "ru": "MELTY BLOOD: TYPE LUMINA",
+   "en": "MELTY BLOOD: TYPE LUMINA",
+   "sk": "MELTY BLOOD: TYPE LUMINA"
+  },
+  "text": {
+   "uk": "MELTY BLOOD: TYPE LUMINA у Steam зараз за 57₴ замість 579₴. Не пропусти 🎮",
+   "ru": "MELTY BLOOD: TYPE LUMINA в Steam сейчас за 57₴ вместо 579₴. Не пропусти 🎮",
+   "en": "MELTY BLOOD: TYPE LUMINA on Steam is 57₴ instead of 579₴ right now. Don't miss it 🎮",
+   "sk": "MELTY BLOOD: TYPE LUMINA v Steam je teraz za 57₴ namiesto 579₴. Nenechaj si ujsť 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/1372280/",
+  "source": "steam-chart",
+  "found_at": "2026-12-15",
+  "expires_at": "2026-12-17",
+  "score": 90,
+  "worth": 579.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 83,
+  "deal": {
+   "game": "MELTY BLOOD: TYPE LUMINA",
+   "pct": 90,
+   "old": "579₴",
+   "new": "57₴",
+   "store": "Steam",
+   "rank_sales": 83,
+   "rank_play": null
+  },
+  "desc": "Genres: Action. This is the latest addition to the series of 2D fighting games based on TYPE-MOON's visual novel, Tsukihime. The curtain rises once more on dramatic battles played out with familiar characters from Tsukihime: A Piece of Blue Glass Moon.",
+  "blurb": {
+   "uk": "Файтинг: б'єшся в динамічних 2D-битвах за допомогою знайомих персонажів",
+   "ru": "Файтинг: сражаешься в динамичных 2D-битвах за знакомых персонажей",
+   "en": "Fighting: fight in dynamic 2D battles using familiar characters",
+   "sk": "Fighting: bojuješ v dynamických 2D bitkách za známych postáv"
+  },
+  "status": "active"
  }
 ]
