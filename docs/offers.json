@@ -1588,31 +1588,6 @@
   "miss": 0
  },
  {
-  "id": "1d3ac01ec1d0",
-  "title": {
-   "uk": "Reklama vlastnými rukami — основи маркетингу",
-   "ru": "Reklama vlastnými rukami — основы маркетинга",
-   "en": "Reklama vlastnými rukami — marketing basics",
-   "sk": "Reklama vlastnými rukami — základy marketingu"
-  },
-  "text": {
-   "uk": "Зазирни на креативний воркшоп 15 грудня о 17:00 у Múzeum Vojtecha Löfflera. Вхід коштує 5 €, приходь надихатися та створювати стратегію.",
-   "ru": "Загляни на креативный воркшоп 15 декабря в 17:00 в Múzeum Vojtecha Löfflera. Вход стоит 5 €, приходи за идеями для своего проекта.",
-   "en": "Check out the creative workshop on December 15 at 17:00 at Múzeum Vojtecha Löfflera. It costs 5 €, come and learn how to promote your project.",
-   "sk": "Príď na kreatívny workshop 15. decembra o 17:00 do Múzeuma Vojtecha Löfflera. Vstup stojí 5 €, príď sa naučiť základy reklamy."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/reklama-vlastnymi-rukami-zpm4JqWanT",
-  "source": "visitkosice",
-  "found_at": "2026-12-15",
-  "expires_at": "2026-12-15",
-  "score": 88,
-  "worth": "5 EUR",
-  "status": "active",
-  "approved_at": "2026-12-15",
-  "fails": 0
- },
- {
   "id": "e69215f835cb",
   "title": {
    "uk": "Večerná kresba v múzeu — малюй з профі",
