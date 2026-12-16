@@ -510,52 +510,6 @@
   "fails": 0
  },
  {
-  "id": "331f148ee381",
-  "title": {
-   "uk": "Fallout 76",
-   "ru": "Fallout 76",
-   "en": "Fallout 76",
-   "sk": "Fallout 76"
-  },
-  "text": {
-   "uk": "Fallout 76 у Steam зараз за 106₴ замість 533₴. Саме час додати до бібліотеки 🎮",
-   "ru": "Fallout 76 в Steam сейчас за 106₴ вместо 533₴. Самое время добавить в библиотеку 🎮",
-   "en": "Fallout 76 on Steam is 106₴ instead of 533₴ right now. Time to add it to your library 🎮",
-   "sk": "Fallout 76 v Steam je teraz za 106₴ namiesto 533₴. Čas pridať ju do knižnice 🎮"
-  },
-  "category": "games",
-  "link": "https://store.steampowered.com/app/1151340/",
-  "source": "steam-chart",
-  "found_at": "2026-12-03",
-  "expires_at": "2026-12-16",
-  "score": 90,
-  "worth": 533.0,
-  "pop": {},
-  "meta": null,
-  "kind": "deal",
-  "chart_rank": 34,
-  "deal": {
-   "game": "Fallout 76",
-   "pct": 80,
-   "old": "533₴",
-   "new": "106₴",
-   "store": "Steam",
-   "rank_sales": 66,
-   "rank_play": null
-  },
-  "desc": "Genres: RPG. Twenty-five years after the bombs fall, you and your fellow Vault Dwellers emerge into post-nuclear America. Join millions of players as you explore, build, quest, and triumph in a massive open-world multiplayer adventure.",
-  "blurb": {
-   "uk": "RPG: досліджуєш відкритий світ після ядерної війни, будуєш та виконуєш завдання разом з іншими гравцями",
-   "ru": "RPG: исследуешь открытый мир после ядерной войны, строишь и выполняешь задания вместе с другими игроками",
-   "en": "RPG: explore an open world after the nuclear war, build and complete quests together with other players",
-   "sk": "RPG: skúmaš otvorený svet po nukleárnej vojne, staváš a plníš úlohy spolu s ostatnými hráčmi"
-  },
-  "status": "active",
-  "miss_p": 1,
-  "fails": 0,
-  "miss": 0
- },
- {
   "id": "2688a72b50c2",
   "title": {
    "uk": "Deep Rock Galactic",
@@ -838,7 +792,7 @@
    "old": "799₴",
    "new": "199₴",
    "store": "Steam",
-   "rank_sales": 60,
+   "rank_sales": 62,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, Indie, RPG, Strategy. Made in a close partnership with Games Workshop, Warhammer 40,000: Rogue Trader is a story-rich classical RPG from Owlcat Games, developers of the critically acclaimed game, Pathfinder: Wrath of the Righteous.",
@@ -1042,7 +996,7 @@
    "old": "1 699₴",
    "new": "169₴",
    "store": "Steam",
-   "rank_sales": 74,
+   "rank_sales": 72,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Same sick burns, same smoldering attitude, now all scaled up in stunning HD, Spyro is back in the Spyro™ Reignited Trilogy! Rekindle the fire with remastered versions of the original three games, Spyro™ the Dragon, Spyro™ 2: Ripto's Rage! and Spyro™: Year of the Dragon.",
@@ -1088,7 +1042,7 @@
    "old": "915₴",
    "new": "91₴",
    "store": "Steam",
-   "rank_sales": 34,
+   "rank_sales": 35,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Assassin’s Creed Valhalla is an action-adventure game in which you are a Viking warrior raised on tales of battle and glory. Explore a dynamic open world set in England’s Dark Ages. Raid your enemies and grow your settlement to earn your place among the gods in Valhalla.",
@@ -1271,7 +1225,7 @@
    "old": "1 299₴",
    "new": "129₴",
    "store": "Steam",
-   "rank_sales": 44,
+   "rank_sales": 45,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. REMNANT II® pits survivors of humanity against new deadly creatures and god-like bosses across terrifying worlds. Play solo or co-op with two other friends to explore the depths of the unknown to stop an evil from destroying reality itself.",
