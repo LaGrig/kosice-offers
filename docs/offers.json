@@ -1495,5 +1495,74 @@
   "miss_p": 0,
   "fails": 0,
   "miss": 0
+ },
+ {
+  "id": "c7156a1c4ada",
+  "title": {
+   "uk": "Vedecká kaviareň — розмова про стрес",
+   "ru": "Vedecká kaviareň — разговор о стрессе",
+   "en": "Vedecká kaviareň — talk about stress",
+   "sk": "Vedecká kaviareň — rozhovor o strese"
+  },
+  "text": {
+   "uk": "Заходь послухати про стрес 17 грудня о 18:00 у Tabačka Kulturfabrik. Уточни ціну на вході та приходь.",
+   "ru": "Загляни послушать про стресс 17 декабря в 18:00 в Tabačka Kulturfabrik. Уточни стоимость входа на месте и приходи.",
+   "en": "Come learn about stress on December 17 at 18:00 at Tabačka Kulturfabrik. Check the entrance fee at the venue and join in.",
+   "sk": "Poď sa dozvedieť viac o strese 17. decembra o 18:00 v Tabačka Kulturfabrik. Vstupné si over u organizátora a príď."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/vedecka-kaviaren",
+  "source": "visitkosice",
+  "found_at": "2026-12-17",
+  "expires_at": "2026-12-17",
+  "score": 88,
+  "worth": "Info u prevádzkovateľa",
+  "status": "pending"
+ },
+ {
+  "id": "ff5b8a0a8dea",
+  "title": {
+   "uk": "Suggestum: Na hrane možného — літературно-музичний вечір",
+   "ru": "Suggestum: Na hrane možného — литературно-музыкальный вечер",
+   "en": "Suggestum: Na hrane možného — literary and music evening",
+   "sk": "Suggestum: Na hrane možného — literárno-hudobný večer"
+  },
+  "text": {
+   "uk": "Заходь на публічний запис у Divadlo Na Peróne 17 грудня о 19:00. Вхід за донат, просто приходь і слухай.",
+   "ru": "Загляни на публичную запись в Divadlo Na Peróne 17 декабря в 19:00. Вход за донат, просто приходи и слушай.",
+   "en": "Check out the public recording at Divadlo Na Peróne on December 17 at 19:00. Entry is by donation, just come and listen.",
+   "sk": "Príď na verejný nahrávku do Divadla Na Peróne 17. decembra o 19:00. Vstup je dobrovoľný, stačí prísť a počúvať."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/suggestum-na-hrane-moznehoeugen-gindl-dead-janitor-verejna-nahravka",
+  "source": "visitkosice",
+  "found_at": "2026-12-17",
+  "expires_at": "2026-12-17",
+  "score": 90,
+  "worth": "Dobrovoľné vstupné",
+  "status": "pending"
+ },
+ {
+  "id": "d655e44dd1e0",
+  "title": {
+   "uk": "Svetlo rómskych Vianoc — різдвяна магія циганської музики",
+   "ru": "Svetlo rómskych Vianoc — рождественская магия цыганской музыки",
+   "en": "Svetlo rómskych Vianoc — Christmas magic of Roma music",
+   "sk": "Svetlo rómskych Vianoc — vianočná mágia rómskej hudby"
+  },
+  "text": {
+   "uk": "Заціни програму Karačoňakero 18 грудня о 18:00 у Východoslovenská Galéria. Уточни ціну в організаторів та йди слухати крутий оркестр.",
+   "ru": "Зацени программу Karačoňakero 18 декабря в 18:00 в Východoslovenská Galéria. Уточни цену у организаторов и иди слушать крутой оркестр.",
+   "en": "Check out the Karačoňakero program on December 18 at 18:00 at Východoslovenská Galéria. Ask the organizers about the price and enjoy the great orchestra.",
+   "sk": "Choď na program Karačoňakero 18. decembra o 18:00 do Východoslovenskej galérie. Cena je k dovedeniu u organizátora, tak sa opýtaj a príď si užiť orchestr."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/svetlo-romskych-vianoc-pride-do-kosic",
+  "source": "visitkosice",
+  "found_at": "2026-12-17",
+  "expires_at": "2026-12-18",
+  "score": 85,
+  "worth": "Info u organizátora",
+  "status": "pending"
  }
 ]
