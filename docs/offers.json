@@ -967,7 +967,8 @@
    "en": "Action: survive the zombie apocalypse and fight through cities and swamps with your friends",
    "sk": "Akcia: prežívaš v zombie apokalypse a prebiješ sa mestami a bahniskami spolu s kamarátmi"
   },
-  "status": "active"
+  "status": "active",
+  "miss_p": 0
  },
  {
   "id": "2725c3f26d2e",
@@ -1000,7 +1001,7 @@
    "old": "1 050₴",
    "new": "105₴",
    "store": "Steam",
-   "rank_sales": 42,
+   "rank_sales": 43,
    "rank_play": null
   },
   "desc": "Genres: Action, Casual, Sports. DJMAX RESPECT V is the latest installment from the creators of the critically acclaimed rhythm game franchise ‘DJMAX.’ Experience tracks from popular artists such as Marshmello, Porter Robinson, and Yukika, exclusive Full HD Music Videos, online multiplayer, new game modes, and more!",
@@ -1010,7 +1011,8 @@
    "en": "Rhythm game: press buttons to the beat of tracks by popular artists",
    "sk": "Rytmická hra: stláčaš tlačidlá v rytme skladieb známych umelcov"
   },
-  "status": "active"
+  "status": "active",
+  "miss_p": 0
  },
  {
   "id": "93465e36bf58",
@@ -1043,7 +1045,7 @@
    "old": "1 899₴",
    "new": "189₴",
    "store": "Steam",
-   "rank_sales": 95,
+   "rank_sales": 96,
    "rank_play": 90
   },
   "desc": "Genres: Action, Strategy. The cataclysmic conclusion to the Total War: WARHAMMER trilogy is here. Rally your forces and step into the Realm of Chaos, a dimension of mind-bending horror where the very fate of the world will be decided. Will you conquer your Daemons… or command them?",
@@ -1053,7 +1055,8 @@
    "en": "Strategy: rally your forces and conquer the Realm of Chaos",
    "sk": "Stratégia: zbieraš vojská a dobývaš Realm of Chaos"
   },
-  "status": "active"
+  "status": "active",
+  "miss_p": 0
  },
  {
   "id": "42d673741aa9",
@@ -1086,7 +1089,7 @@
    "old": "600₴",
    "new": "162₴",
    "store": "Steam",
-   "rank_sales": 96,
+   "rank_sales": 91,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, Indie, Simulation. Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator.",
@@ -1096,6 +1099,7 @@
    "en": "Survival simulator: build a shelter and survive on an island with cannibals",
    "sk": "Simulátor prežitia: staváš útočisko a prežívaš na ostrove s kanibalami"
   },
-  "status": "active"
+  "status": "active",
+  "miss_p": 0
  }
 ]
