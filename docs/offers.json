@@ -925,5 +925,177 @@
   "score": 85,
   "worth": "Info u organizátora",
   "status": "pending"
+ },
+ {
+  "id": "985f78b6450a",
+  "title": {
+   "uk": "Left 4 Dead 2",
+   "ru": "Left 4 Dead 2",
+   "en": "Left 4 Dead 2",
+   "sk": "Left 4 Dead 2"
+  },
+  "text": {
+   "uk": "Left 4 Dead 2 у Steam зараз за 48₴ замість 240₴. Гарний момент забрати 🎮",
+   "ru": "Left 4 Dead 2 в Steam сейчас за 48₴ вместо 240₴. Хороший момент забрать 🎮",
+   "en": "Left 4 Dead 2 on Steam is 48₴ instead of 240₴ right now. A good moment to grab it 🎮",
+   "sk": "Left 4 Dead 2 v Steam je teraz za 48₴ namiesto 240₴. Dobrý čas ju chytiť 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/550/",
+  "source": "steam-chart",
+  "found_at": "2026-12-18",
+  "expires_at": "2027-01-04",
+  "score": 90,
+  "worth": 240.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 37,
+  "deal": {
+   "game": "Left 4 Dead 2",
+   "pct": 80,
+   "old": "240₴",
+   "new": "48₴",
+   "store": "Steam",
+   "rank_sales": null,
+   "rank_play": 37
+  },
+  "desc": "Genres: Action. Set in the zombie apocalypse, Left 4 Dead 2 is a co-operative action horror FPS takes you and your friends through the cities, swamps and cemeteries of the Deep South, from Savannah to New Orleans across five expansive campaigns.",
+  "blurb": {
+   "uk": "Екшен: виживаєш у зомбі-апокаліпсисі та пробиваєшся крізь міста й болота разом із друзями",
+   "ru": "Экшен: выживаешь в зомби-апокалипсисе и пробиваешься через города и болота вместе с друзьями",
+   "en": "Action: survive the zombie apocalypse and fight through cities and swamps with your friends",
+   "sk": "Akcia: prežívaš v zombie apokalypse a prebiješ sa mestami a bahniskami spolu s kamarátmi"
+  },
+  "status": "active"
+ },
+ {
+  "id": "2725c3f26d2e",
+  "title": {
+   "uk": "DJMAX RESPECT V",
+   "ru": "DJMAX RESPECT V",
+   "en": "DJMAX RESPECT V",
+   "sk": "DJMAX RESPECT V"
+  },
+  "text": {
+   "uk": "DJMAX RESPECT V у Steam зараз за 105₴ замість 1 050₴. Саме час додати до бібліотеки 🎮",
+   "ru": "DJMAX RESPECT V в Steam сейчас за 105₴ вместо 1 050₴. Самое время добавить в библиотеку 🎮",
+   "en": "DJMAX RESPECT V on Steam is 105₴ instead of 1 050₴ right now. Time to add it to your library 🎮",
+   "sk": "DJMAX RESPECT V v Steam je teraz za 105₴ namiesto 1 050₴. Čas pridať ju do knižnice 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/960170/",
+  "source": "steam-chart",
+  "found_at": "2026-12-18",
+  "expires_at": "2027-01-04",
+  "score": 90,
+  "worth": 1050.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 42,
+  "deal": {
+   "game": "DJMAX RESPECT V",
+   "pct": 90,
+   "old": "1 050₴",
+   "new": "105₴",
+   "store": "Steam",
+   "rank_sales": 42,
+   "rank_play": null
+  },
+  "desc": "Genres: Action, Casual, Sports. DJMAX RESPECT V is the latest installment from the creators of the critically acclaimed rhythm game franchise ‘DJMAX.’ Experience tracks from popular artists such as Marshmello, Porter Robinson, and Yukika, exclusive Full HD Music Videos, online multiplayer, new game modes, and more!",
+  "blurb": {
+   "uk": "Ритм-гра: натискаєш кнопки в такт музиці під треки відомих артистів",
+   "ru": "Ритм-игра: нажимаешь кнопки в такт музыке под треки известных артистов",
+   "en": "Rhythm game: press buttons to the beat of tracks by popular artists",
+   "sk": "Rytmická hra: stláčaš tlačidlá v rytme skladieb známych umelcov"
+  },
+  "status": "active"
+ },
+ {
+  "id": "93465e36bf58",
+  "title": {
+   "uk": "Total War: WARHAMMER III",
+   "ru": "Total War: WARHAMMER III",
+   "en": "Total War: WARHAMMER III",
+   "sk": "Total War: WARHAMMER III"
+  },
+  "text": {
+   "uk": "Total War: WARHAMMER III у Steam зараз за 189₴ замість 1 899₴. Гарний момент забрати 🎮",
+   "ru": "Total War: WARHAMMER III в Steam сейчас за 189₴ вместо 1 899₴. Хороший момент забрать 🎮",
+   "en": "Total War: WARHAMMER III on Steam is 189₴ instead of 1 899₴ right now. A good moment to grab it 🎮",
+   "sk": "Total War: WARHAMMER III v Steam je teraz za 189₴ namiesto 1 899₴. Dobrý čas ju chytiť 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/1142710/",
+  "source": "steam-chart",
+  "found_at": "2026-12-18",
+  "expires_at": "2027-01-04",
+  "score": 90,
+  "worth": 1899.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 90,
+  "deal": {
+   "game": "Total War: WARHAMMER III",
+   "pct": 90,
+   "old": "1 899₴",
+   "new": "189₴",
+   "store": "Steam",
+   "rank_sales": 95,
+   "rank_play": 90
+  },
+  "desc": "Genres: Action, Strategy. The cataclysmic conclusion to the Total War: WARHAMMER trilogy is here. Rally your forces and step into the Realm of Chaos, a dimension of mind-bending horror where the very fate of the world will be decided. Will you conquer your Daemons… or command them?",
+  "blurb": {
+   "uk": "Стратегія: збираєш війська та завойовуєш Царство Хаосу",
+   "ru": "Стратегия: собираешь войска и завоевываешь Царство Хаоса",
+   "en": "Strategy: rally your forces and conquer the Realm of Chaos",
+   "sk": "Stratégia: zbieraš vojská a dobývaš Realm of Chaos"
+  },
+  "status": "active"
+ },
+ {
+  "id": "42d673741aa9",
+  "title": {
+   "uk": "Sons Of The Forest",
+   "ru": "Sons Of The Forest",
+   "en": "Sons Of The Forest",
+   "sk": "Sons Of The Forest"
+  },
+  "text": {
+   "uk": "Sons Of The Forest у Steam зараз за 162₴ замість 600₴. Гарний момент забрати 🎮",
+   "ru": "Sons Of The Forest в Steam сейчас за 162₴ вместо 600₴. Хороший момент забрать 🎮",
+   "en": "Sons Of The Forest on Steam is 162₴ instead of 600₴ right now. A good moment to grab it 🎮",
+   "sk": "Sons Of The Forest v Steam je teraz za 162₴ namiesto 600₴. Dobrý čas ju chytiť 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/1326470/",
+  "source": "steam-chart",
+  "found_at": "2026-12-18",
+  "expires_at": "2027-01-04",
+  "score": 90,
+  "worth": 600.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 96,
+  "deal": {
+   "game": "Sons Of The Forest",
+   "pct": 73,
+   "old": "600₴",
+   "new": "162₴",
+   "store": "Steam",
+   "rank_sales": 96,
+   "rank_play": null
+  },
+  "desc": "Genres: Action, Adventure, Indie, Simulation. Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator.",
+  "blurb": {
+   "uk": "Симулятор виживання: будуєш сховище та виживаєш на острові з канібалами",
+   "ru": "Симулятор выживания: строишь убежище и выживаешь на острове с каннибалами",
+   "en": "Survival simulator: build a shelter and survive on an island with cannibals",
+   "sk": "Simulátor prežitia: staváš útočisko a prežívaš na ostrove s kanibalami"
+  },
+  "status": "active"
  }
 ]
