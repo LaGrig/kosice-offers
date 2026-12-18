@@ -411,7 +411,7 @@
   "expires_at": null,
   "score": 92,
   "status": "active",
-  "fails": 0
+  "fails": 1
  },
  {
   "id": "f55f31343b7e",
@@ -968,7 +968,8 @@
    "sk": "Akcia: prežívaš v zombie apokalypse a prebiješ sa mestami a bahniskami spolu s kamarátmi"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "2725c3f26d2e",
@@ -1012,7 +1013,8 @@
    "sk": "Rytmická hra: stláčaš tlačidlá v rytme skladieb známych umelcov"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "93465e36bf58",
@@ -1056,7 +1058,8 @@
    "sk": "Stratégia: zbieraš vojská a dobývaš Realm of Chaos"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "42d673741aa9",
@@ -1100,6 +1103,7 @@
    "sk": "Simulátor prežitia: staváš útočisko a prežívaš na ostrove s kanibalami"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  }
 ]
