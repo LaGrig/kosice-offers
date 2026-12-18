@@ -390,30 +390,6 @@
   "fails": 0
  },
  {
-  "id": "d33512bebc5a",
-  "title": {
-   "uk": "ANTIK SmartWay — міські велосипеди та самокати в Кошице",
-   "ru": "ANTIK SmartWay — городские велосипеды и самокаты в Кошице",
-   "en": "ANTIK SmartWay — bike & scooter sharing in Košice",
-   "sk": "ANTIK SmartWay — zdieľané bicykle a kolobežky v Košiciach"
-  },
-  "text": {
-   "uk": "Зручний прокат міських велосипедів і самокатів по всьому Кошице — швидко доїхати між кампусом, гуртожитком і центром. Завантажуй додаток ANTIK SmartWay, поповнюй баланс і розблоковуй байк по QR-коду.",
-   "ru": "Удобный прокат городских велосипедов и самокатов по всему Кошице — быстро добраться между кампусом, общагой и центром. Ставь приложение ANTIK SmartWay, пополняй баланс и бери байк по QR-коду.",
-   "en": "Handy shared bikes and e-scooters all around Košice for quick rides between campus, dorms, and the center. Download the ANTIK SmartWay app, top up your balance, and unlock via QR code.",
-   "sk": "Šikovné zdieľané bicykle a kolobežky po celých Košiciach na rýchle presuny medzi kampusom, intrákom a centrom. Stiahni si aplikáciu ANTIK SmartWay, dobi kredit a odomkni cez QR kód."
-  },
-  "category": "services",
-  "link": "https://www.antiksmartway.sk/sk",
-  "source": "manual",
-  "found_at": "2026-11-30",
-  "approved_at": "2026-11-30",
-  "expires_at": null,
-  "score": 92,
-  "status": "active",
-  "fails": 1
- },
- {
   "id": "f55f31343b7e",
   "title": {
    "uk": "dm active beauty — бали та купони на побут і косметику",
