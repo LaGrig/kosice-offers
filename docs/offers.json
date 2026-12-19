@@ -763,29 +763,6 @@
   "fails": 0
  },
  {
-  "id": "c7156a1c4ada",
-  "title": {
-   "uk": "Vedecká kaviareň — розмова про стрес",
-   "ru": "Vedecká kaviareň — разговор о стрессе",
-   "en": "Vedecká kaviareň — talk about stress",
-   "sk": "Vedecká kaviareň — rozhovor o strese"
-  },
-  "text": {
-   "uk": "Заходь послухати про стрес 17 грудня о 18:00 у Tabačka Kulturfabrik. Уточни ціну на вході та приходь.",
-   "ru": "Загляни послушать про стресс 17 декабря в 18:00 в Tabačka Kulturfabrik. Уточни стоимость входа на месте и приходи.",
-   "en": "Come learn about stress on December 17 at 18:00 at Tabačka Kulturfabrik. Check the entrance fee at the venue and join in.",
-   "sk": "Poď sa dozvedieť viac o strese 17. decembra o 18:00 v Tabačka Kulturfabrik. Vstupné si over u organizátora a príď."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/vedecka-kaviaren",
-  "source": "visitkosice",
-  "found_at": "2026-12-17",
-  "expires_at": "2026-12-17",
-  "score": 88,
-  "worth": "Info u prevádzkovateľa",
-  "status": "pending"
- },
- {
   "id": "ff5b8a0a8dea",
   "title": {
    "uk": "Suggestum: Na hrane možného — літературно-музичний вечір",
