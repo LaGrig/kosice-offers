@@ -1025,14 +1025,15 @@
    "price": "$24.99",
    "until": "2026-12-19"
   },
-  "status": "pending",
+  "status": "active",
   "blurb": {
    "uk": "Симулятор виживання: досліджуєш космос, створюєш інструменти та керуєш станціями",
    "ru": "Симулятор выживания: исследуешь космос, создаешь инструменты и управляешь станциями",
    "en": "Survival simulation: explore space, craft tools and take control of space stations",
    "sk": "Simulátor prežitia: skúmaš vesmír, vyrábaš nástroje a ovládaš vesmírne stanice"
   },
-  "miss": 0
+  "miss": 0,
+  "approved_at": "2026-12-19"
  },
  {
   "id": "fab1262822b9",
