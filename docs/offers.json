@@ -1014,5 +1014,216 @@
   "miss_p": 0,
   "fails": 0,
   "miss": 0
+ },
+ {
+  "id": "4ccb82a72485",
+  "title": {
+   "uk": "Breathedge — забирай безкоштовно",
+   "ru": "Breathedge — забирай бесплатно",
+   "en": "Breathedge — get it for free",
+   "sk": "Breathedge — zober si zadarmo"
+  },
+  "text": {
+   "uk": "Забирай Breathedge безкоштовно в Steam до 19.12.2026. Підпишись на розсилку Fanatical та прив'яжи свій Steam-аккаунт 🚀",
+   "ru": "Забирай Breathedge бесплатно в Steam до 19.12.2026. Подпишись на рассылку Fanatical и привяжи свой Steam-аккаунт 🚀",
+   "en": "Get Breathedge for free on Steam until 19.12.2026. Subscribe to the Fanatical newsletter and link your Steam account 🚀",
+   "sk": "Zober si Breathedge zadarmo na Steam do 19.12.2026. Prihlás sa k newsletteru Fanatical a prepoj svoj Steam účet 🚀"
+  },
+  "category": "games",
+  "link": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway",
+  "source": "gamerpower",
+  "found_at": "2026-12-19",
+  "expires_at": "2026-12-19",
+  "score": 100,
+  "worth": 24.99,
+  "pop": {},
+  "meta": null,
+  "kind": null,
+  "chart_rank": null,
+  "give": {
+   "game": "Breathedge",
+   "store": "Steam",
+   "price": "$24.99",
+   "until": "2026-12-19"
+  },
+  "status": "pending",
+  "blurb": {
+   "uk": "Симулятор виживання: досліджуєш космос, створюєш інструменти та керуєш станціями",
+   "ru": "Симулятор выживания: исследуешь космос, создаешь инструменты и управляешь станциями",
+   "en": "Survival simulation: explore space, craft tools and take control of space stations",
+   "sk": "Simulátor prežitia: skúmaš vesmír, vyrábaš nástroje a ovládaš vesmírne stanice"
+  }
+ },
+ {
+  "id": "fab1262822b9",
+  "title": {
+   "uk": "Overcooked! 2",
+   "ru": "Overcooked! 2",
+   "en": "Overcooked! 2",
+   "sk": "Overcooked! 2"
+  },
+  "text": {
+   "uk": "Overcooked! 2 у Steam зараз за 104₴ замість 419₴. Гарний момент забрати 🎮",
+   "ru": "Overcooked! 2 в Steam сейчас за 104₴ вместо 419₴. Хороший момент забрать 🎮",
+   "en": "Overcooked! 2 on Steam is 104₴ instead of 419₴ right now. A good moment to grab it 🎮",
+   "sk": "Overcooked! 2 v Steam je teraz za 104₴ namiesto 419₴. Dobrý čas ju chytiť 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/728880/",
+  "source": "steam-chart",
+  "found_at": "2026-12-19",
+  "expires_at": "2027-01-04",
+  "score": 90,
+  "worth": 419.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 57,
+  "deal": {
+   "game": "Overcooked! 2",
+   "pct": 75,
+   "old": "419₴",
+   "new": "104₴",
+   "store": "Steam",
+   "rank_sales": 57,
+   "rank_play": null
+  },
+  "desc": "Genres: Action, Casual, Indie. Overcooked returns with a brand-new helping of chaotic cooking action! Journey back to the Onion Kingdom and assemble your team of chefs in classic couch co-op or online play for up to four players. Hold onto your aprons… it’s time to save the world again!",
+  "blurb": {
+   "uk": "Екшен: готуєш страви разом із командою в умовах повного хаосу",
+   "ru": "Экшен: готовишь блюда вместе с командой в условиях полного хаоса",
+   "en": "Action: cook meals together with your team amidst total chaos",
+   "sk": "Akčná hra: varíš jedlá spolu s tvojím tímom v totálnom chaose"
+  },
+  "status": "active"
+ },
+ {
+  "id": "0fb8bd84be6d",
+  "title": {
+   "uk": "Warhammer 40,000: Space Marine 2",
+   "ru": "Warhammer 40,000: Space Marine 2",
+   "en": "Warhammer 40,000: Space Marine 2",
+   "sk": "Warhammer 40,000: Space Marine 2"
+  },
+  "text": {
+   "uk": "Warhammer 40,000: Space Marine 2 у Steam зараз за 374₴ замість 1 559₴. Студентський бюджет скаже дякую 🎮",
+   "ru": "Warhammer 40,000: Space Marine 2 в Steam сейчас за 374₴ вместо 1 559₴. Студенческий бюджет скажет спасибо 🎮",
+   "en": "Warhammer 40,000: Space Marine 2 on Steam is 374₴ instead of 1 559₴ right now. Your student budget will thank you 🎮",
+   "sk": "Warhammer 40,000: Space Marine 2 v Steam je teraz za 374₴ namiesto 1 559₴. Tvoj študentský rozpočet poďakuje 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/2183900/",
+  "source": "steam-chart",
+  "found_at": "2026-12-19",
+  "expires_at": "2027-01-04",
+  "score": 90,
+  "worth": 1559.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 63,
+  "deal": {
+   "game": "Warhammer 40,000: Space Marine 2",
+   "pct": 76,
+   "old": "1 559₴",
+   "new": "374₴",
+   "store": "Steam",
+   "rank_sales": 63,
+   "rank_play": null
+  },
+  "desc": "Genres: Action, Adventure, RPG. Embody the superhuman skill and brutality of a Space Marine. Unleash deadly abilities and devastating weaponry to obliterate the relentless Tyranid swarms. Defend the Imperium in spectacular third-person action in solo or multiplayer modes.",
+  "blurb": {
+   "uk": "Екшен-пригода: винищуєш натовпи тиранідів за допомогою потужної зброї та здібностей",
+   "ru": "Экшен-приключение: истребляешь толпы тиранидов с помощью мощного оружия и способностей",
+   "en": "Action-adventure: obliterate tyranid swarms using deadly abilities and devastating weaponry",
+   "sk": "Akčné dobrodružstvo: vyvádzaš tyranidské hordy z rada pomocou ničivých zbraní a schopností"
+  },
+  "status": "active"
+ },
+ {
+  "id": "fabfaa6aa2e7",
+  "title": {
+   "uk": "Yakuza Kiwami",
+   "ru": "Yakuza Kiwami",
+   "en": "Yakuza Kiwami",
+   "sk": "Yakuza Kiwami"
+  },
+  "text": {
+   "uk": "Yakuza Kiwami у Steam зараз за 64₴ замість 649₴. Саме час додати до бібліотеки 🎮",
+   "ru": "Yakuza Kiwami в Steam сейчас за 64₴ вместо 649₴. Самое время добавить в библиотеку 🎮",
+   "en": "Yakuza Kiwami on Steam is 64₴ instead of 649₴ right now. Time to add it to your library 🎮",
+   "sk": "Yakuza Kiwami v Steam je teraz za 64₴ namiesto 649₴. Čas pridať ju do knižnice 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/3717330/",
+  "source": "steam-chart",
+  "found_at": "2026-12-19",
+  "expires_at": "2027-01-04",
+  "score": 90,
+  "worth": 649.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 74,
+  "deal": {
+   "game": "Yakuza Kiwami",
+   "pct": 90,
+   "old": "649₴",
+   "new": "64₴",
+   "store": "Steam",
+   "rank_sales": 74,
+   "rank_play": null
+  },
+  "desc": "Genres: Action, Adventure, RPG. Unwind a 10 billion yen conspiracy in Tokyo's red-light district, fueled by your fists and unyielding resolve that will make you a legend.",
+  "blurb": {
+   "uk": "Екшен-RPG: розплутуєш змову на мільярди єн у кварталі розваг, б'ючись кулаками",
+   "ru": "Экшен-RPG: распутываешь заговор на миллиарды иен в квартале развлечений, сражаясь кулаками",
+   "en": "Action RPG: unravel a billion-yen conspiracy in the red-light district using your fists",
+   "sk": "Akčné RPG: rozplýtaš konšpiráciu o miliardy jenov v červenej štvrti pomocou svojich pestí"
+  },
+  "status": "active"
+ },
+ {
+  "id": "57e5be64f044",
+  "title": {
+   "uk": "Stellaris",
+   "ru": "Stellaris",
+   "en": "Stellaris",
+   "sk": "Stellaris"
+  },
+  "text": {
+   "uk": "Stellaris у Steam зараз за 134₴ замість 1 349₴. Гарний момент забрати 🎮",
+   "ru": "Stellaris в Steam сейчас за 134₴ вместо 1 349₴. Хороший момент забрать 🎮",
+   "en": "Stellaris on Steam is 134₴ instead of 1 349₴ right now. A good moment to grab it 🎮",
+   "sk": "Stellaris v Steam je teraz za 134₴ namiesto 1 349₴. Dobrý čas ju chytiť 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/281990/",
+  "source": "steam-chart",
+  "found_at": "2026-12-19",
+  "expires_at": "2027-01-04",
+  "score": 90,
+  "worth": 1349.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 84,
+  "deal": {
+   "game": "Stellaris",
+   "pct": 90,
+   "old": "1 349₴",
+   "new": "134₴",
+   "store": "Steam",
+   "rank_sales": 84,
+   "rank_play": null
+  },
+  "desc": "Genres: Simulation, Strategy. Explore a galaxy full of wonders in this sci-fi grand strategy game from Paradox Development Studios. Interact with diverse alien races, discover strange new worlds with unexpected events and expand the reach of your empire. Each new adventure holds almost limitless possibilities.",
+  "blurb": {
+   "uk": "Стратегія: досліджуєш галактику, взаємодієш з інопланетянами та розширюєш свою імперію",
+   "ru": "Стратегия: исследуешь галактику, взаимодействуешь с пришельцами и расширяешь свою империю",
+   "en": "Strategy: explore the galaxy, interact with alien races and expand your empire",
+   "sk": "Stratégia: preskúmaš galaxiu, komunikuješ s cudzincami a rozširuješ svoje impérium"
+  },
+  "status": "active"
  }
 ]
