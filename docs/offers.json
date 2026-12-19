@@ -783,7 +783,8 @@
   "expires_at": "2026-12-17",
   "score": 90,
   "worth": "Dobrovoľné vstupné",
-  "status": "pending"
+  "status": "active",
+  "approved_at": "2026-12-19"
  },
  {
   "id": "d655e44dd1e0",
