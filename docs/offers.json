@@ -807,7 +807,8 @@
   "expires_at": "2026-12-18",
   "score": 85,
   "worth": "Info u organizátora",
-  "status": "pending"
+  "status": "active",
+  "approved_at": "2026-12-19"
  },
  {
   "id": "985f78b6450a",
