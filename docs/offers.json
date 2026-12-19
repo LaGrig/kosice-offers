@@ -908,7 +908,7 @@
    "old": "1 050₴",
    "new": "105₴",
    "store": "Steam",
-   "rank_sales": 79,
+   "rank_sales": 74,
    "rank_play": null
   },
   "desc": "Genres: Action, Casual, Sports. DJMAX RESPECT V is the latest installment from the creators of the critically acclaimed rhythm game franchise ‘DJMAX.’ Experience tracks from popular artists such as Marshmello, Porter Robinson, and Yukika, exclusive Full HD Music Videos, online multiplayer, new game modes, and more!",
@@ -954,7 +954,7 @@
    "old": "1 899₴",
    "new": "189₴",
    "store": "Steam",
-   "rank_sales": 62,
+   "rank_sales": 63,
    "rank_play": 88
   },
   "desc": "Genres: Action, Strategy. The cataclysmic conclusion to the Total War: WARHAMMER trilogy is here. Rally your forces and step into the Realm of Chaos, a dimension of mind-bending horror where the very fate of the world will be decided. Will you conquer your Daemons… or command them?",
@@ -1000,7 +1000,7 @@
    "old": "600₴",
    "new": "162₴",
    "store": "Steam",
-   "rank_sales": 45,
+   "rank_sales": 47,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, Indie, Simulation. Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator.",
@@ -1095,7 +1095,8 @@
    "en": "Action: cook meals together with your team amidst total chaos",
    "sk": "Akčná hra: varíš jedlá spolu s tvojím tímom v totálnom chaose"
   },
-  "status": "active"
+  "status": "active",
+  "miss_p": 0
  },
  {
   "id": "0fb8bd84be6d",
@@ -1128,7 +1129,7 @@
    "old": "1 559₴",
    "new": "374₴",
    "store": "Steam",
-   "rank_sales": 63,
+   "rank_sales": 62,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Embody the superhuman skill and brutality of a Space Marine. Unleash deadly abilities and devastating weaponry to obliterate the relentless Tyranid swarms. Defend the Imperium in spectacular third-person action in solo or multiplayer modes.",
@@ -1138,7 +1139,8 @@
    "en": "Action-adventure: obliterate tyranid swarms using deadly abilities and devastating weaponry",
    "sk": "Akčné dobrodružstvo: vyvádzaš tyranidské hordy z rada pomocou ničivých zbraní a schopností"
   },
-  "status": "active"
+  "status": "active",
+  "miss_p": 0
  },
  {
   "id": "fabfaa6aa2e7",
@@ -1171,7 +1173,7 @@
    "old": "649₴",
    "new": "64₴",
    "store": "Steam",
-   "rank_sales": 74,
+   "rank_sales": 73,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure, RPG. Unwind a 10 billion yen conspiracy in Tokyo's red-light district, fueled by your fists and unyielding resolve that will make you a legend.",
@@ -1181,7 +1183,8 @@
    "en": "Action RPG: unravel a billion-yen conspiracy in the red-light district using your fists",
    "sk": "Akčné RPG: rozplýtaš konšpiráciu o miliardy jenov v červenej štvrti pomocou svojich pestí"
   },
-  "status": "active"
+  "status": "active",
+  "miss_p": 0
  },
  {
   "id": "57e5be64f044",
@@ -1214,7 +1217,7 @@
    "old": "1 349₴",
    "new": "134₴",
    "store": "Steam",
-   "rank_sales": 84,
+   "rank_sales": 82,
    "rank_play": null
   },
   "desc": "Genres: Simulation, Strategy. Explore a galaxy full of wonders in this sci-fi grand strategy game from Paradox Development Studios. Interact with diverse alien races, discover strange new worlds with unexpected events and expand the reach of your empire. Each new adventure holds almost limitless possibilities.",
@@ -1224,6 +1227,7 @@
    "en": "Strategy: explore the galaxy, interact with alien races and expand your empire",
    "sk": "Stratégia: preskúmaš galaxiu, komunikuješ s cudzincami a rozširuješ svoje impérium"
   },
-  "status": "active"
+  "status": "active",
+  "miss_p": 0
  }
 ]
