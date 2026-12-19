@@ -1052,7 +1052,8 @@
    "ru": "Симулятор выживания: исследуешь космос, создаешь инструменты и управляешь станциями",
    "en": "Survival simulation: explore space, craft tools and take control of space stations",
    "sk": "Simulátor prežitia: skúmaš vesmír, vyrábaš nástroje a ovládaš vesmírne stanice"
-  }
+  },
+  "miss": 0
  },
  {
   "id": "fab1262822b9",
@@ -1097,7 +1098,8 @@
   },
   "status": "active",
   "miss_p": 0,
-  "fails": 0
+  "fails": 0,
+  "miss": 0
  },
  {
   "id": "0fb8bd84be6d",
@@ -1142,7 +1144,8 @@
   },
   "status": "active",
   "miss_p": 0,
-  "fails": 0
+  "fails": 0,
+  "miss": 0
  },
  {
   "id": "fabfaa6aa2e7",
@@ -1187,7 +1190,8 @@
   },
   "status": "active",
   "miss_p": 0,
-  "fails": 0
+  "fails": 0,
+  "miss": 0
  },
  {
   "id": "57e5be64f044",
@@ -1232,7 +1236,8 @@
   },
   "status": "active",
   "miss_p": 0,
-  "fails": 0
+  "fails": 0,
+  "miss": 0
  },
  {
   "id": "ab467034831c",
