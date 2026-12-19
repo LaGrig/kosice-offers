@@ -1229,5 +1229,74 @@
   },
   "status": "active",
   "miss_p": 0
+ },
+ {
+  "id": "ab467034831c",
+  "title": {
+   "uk": "Gurmánska tržnica v Slávii — різдвяні смаколики та шоу",
+   "ru": "Gurmánska tržnica v Slávii — рождественские вкусности и шоу",
+   "en": "Gurmánska tržnica v Slávii — Christmas treats and shows",
+   "sk": "Gurmánska tržnica v Slávii — vianočné delicacies a show"
+  },
+  "text": {
+   "uk": "Це гастроринок 19 грудня з 9:00 в Boutique Hotel Slávia. Запитай про ціну на місці та купуй локальні продукти.",
+   "ru": "Это гастрорынок 19 декабря с 9:00 в Boutique Hotel Slávia. Уточни стоимость у организаторов и покупай локальные продукты.",
+   "en": "It's a food market on December 19 from 9:00 at Boutique Hotel Slávia. Check the price with the organizers and buy local treats.",
+   "sk": "Je to gurmánsky trh 19. decembra od 9:00 v Boutique Hotel Slávia. Vstup a ceny produktov si over u organizátora."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/gurmanska-trznica-v-slavii-vianocna-edicia",
+  "source": "visitkosice",
+  "found_at": "2026-12-19",
+  "expires_at": "2026-12-19",
+  "score": 90,
+  "worth": "Info u organizátora",
+  "status": "pending"
+ },
+ {
+  "id": "d3bbc566b7ef",
+  "title": {
+   "uk": "Charitatívne vianočné trhy s alpakami — допомога дітям та альпаки",
+   "ru": "Charitatívne vianočné trhy s alpakami — помощь детям и альпаки",
+   "en": "Charitatívne vianočné trhy s alpakami — help kids and alpacas",
+   "sk": "Charitatívne vianočné trhy s alpakami — pomoc detom a alpaky"
+  },
+  "text": {
+   "uk": "Заходь 19 грудня о 10:00 в AlpaCafé Košice погодувати альпак. Ціну уточни у організаторів та підтримай дітей.",
+   "ru": "Заходи 19 декабря в 10:00 в AlpaCafé Košice покормить альпак. Цену уточни у организаторов и помоги детям.",
+   "en": "Visit AlpaCafé Košice on December 19th at 10:00 to feed alpacas. Check the price with the organizers and help the kids.",
+   "sk": "Príď 19. decembra o 10:00 do AlpaCafé Košice nakŕmiť alpaky. Cenau si over u organizátora a pomôž detom."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/charitativne-vianocne-trhy-s-alpakami",
+  "source": "visitkosice",
+  "found_at": "2026-12-19",
+  "expires_at": "2026-12-19",
+  "score": 90,
+  "worth": "Info u organizátora",
+  "status": "pending"
+ },
+ {
+  "id": "d1386472f374",
+  "title": {
+   "uk": "A December to Remember — вечірка в крафтовому барі",
+   "ru": "A December to Remember — вечеринка в крафтовом баре",
+   "en": "A December to Remember — party at craft brewery",
+   "sk": "A December to Remember — párty v remeselnom pivovare"
+  },
+  "text": {
+   "uk": "Це DJ-сет 19 грудня з 21:00 у Pivovar Hostinec. Вхід безкоштовний, просто приходь і відривайся.",
+   "ru": "Это DJ-сет 19 декабря с 21:00 в Pivovar Hostinec. Вход бесплатный, просто приходи и зажигай.",
+   "en": "It's a DJ set on December 19th from 9 pm at Pivovar Hostinec. Entry is free, just come and enjoy.",
+   "sk": "Je to DJ set 19. decembra od 21:00 v Pivovare Hostinec. Vstup je voľný, tak príď a zabav sa."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/a-december-to-remember",
+  "source": "visitkosice",
+  "found_at": "2026-12-19",
+  "expires_at": "2026-12-19",
+  "score": 90,
+  "worth": "Vstup voľný",
+  "status": "pending"
  }
 ]
