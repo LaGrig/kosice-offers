@@ -1203,29 +1203,6 @@
   "approved_at": "2026-12-19"
  },
  {
-  "id": "d3bbc566b7ef",
-  "title": {
-   "uk": "Charitatívne vianočné trhy s alpakami — допомога дітям та альпаки",
-   "ru": "Charitatívne vianočné trhy s alpakami — помощь детям и альпаки",
-   "en": "Charitatívne vianočné trhy s alpakami — help kids and alpacas",
-   "sk": "Charitatívne vianočné trhy s alpakami — pomoc detom a alpaky"
-  },
-  "text": {
-   "uk": "Заходь 19 грудня о 10:00 в AlpaCafé Košice погодувати альпак. Ціну уточни у організаторів та підтримай дітей.",
-   "ru": "Заходи 19 декабря в 10:00 в AlpaCafé Košice покормить альпак. Цену уточни у организаторов и помоги детям.",
-   "en": "Visit AlpaCafé Košice on December 19th at 10:00 to feed alpacas. Check the price with the organizers and help the kids.",
-   "sk": "Príď 19. decembra o 10:00 do AlpaCafé Košice nakŕmiť alpaky. Cenau si over u organizátora a pomôž detom."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/charitativne-vianocne-trhy-s-alpakami",
-  "source": "visitkosice",
-  "found_at": "2026-12-19",
-  "expires_at": "2026-12-19",
-  "score": 90,
-  "worth": "Info u organizátora",
-  "status": "pending"
- },
- {
   "id": "d1386472f374",
   "title": {
    "uk": "A December to Remember — вечірка в крафтовому барі",
