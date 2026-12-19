@@ -1096,7 +1096,8 @@
    "sk": "Akčná hra: varíš jedlá spolu s tvojím tímom v totálnom chaose"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "0fb8bd84be6d",
@@ -1140,7 +1141,8 @@
    "sk": "Akčné dobrodružstvo: vyvádzaš tyranidské hordy z rada pomocou ničivých zbraní a schopností"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "fabfaa6aa2e7",
@@ -1184,7 +1186,8 @@
    "sk": "Akčné RPG: rozplýtaš konšpiráciu o miliardy jenov v červenej štvrti pomocou svojich pestí"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "57e5be64f044",
@@ -1228,7 +1231,8 @@
    "sk": "Stratégia: preskúmaš galaxiu, komunikuješ s cudzincami a rozširuješ svoje impérium"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  },
  {
   "id": "ab467034831c",
