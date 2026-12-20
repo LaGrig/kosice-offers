@@ -655,7 +655,7 @@
    "old": "1 699₴",
    "new": "425₴",
    "store": "Epic Games Store",
-   "rank_sales": 5
+   "rank_sales": 10
   },
   "desc": "Genres: First Person, Shooter, Multiplayer, Single Player. The Best Selling Shooter of 2025",
   "blurb": {
@@ -700,7 +700,7 @@
    "old": "1 599₴",
    "new": "480₴",
    "store": "Epic Games Store",
-   "rank_sales": 24
+   "rank_sales": 26
   },
   "desc": "Genres: Action, First Person, RPG, Open World, Controller Support, Single Player. Kingdom Come: Deliverance II is a thrilling Action RPG, set amid the chaos of a civil war in 15th Century Bohemia.",
   "blurb": {
@@ -839,7 +839,7 @@
    "old": "1 050₴",
    "new": "105₴",
    "store": "Steam",
-   "rank_sales": null,
+   "rank_sales": 96,
    "rank_play": null
   },
   "desc": "Genres: Action, Casual, Sports. DJMAX RESPECT V is the latest installment from the creators of the critically acclaimed rhythm game franchise ‘DJMAX.’ Experience tracks from popular artists such as Marshmello, Porter Robinson, and Yukika, exclusive Full HD Music Videos, online multiplayer, new game modes, and more!",
@@ -885,7 +885,7 @@
    "old": "1 899₴",
    "new": "189₴",
    "store": "Steam",
-   "rank_sales": 66,
+   "rank_sales": 63,
    "rank_play": 79
   },
   "desc": "Genres: Action, Strategy. The cataclysmic conclusion to the Total War: WARHAMMER trilogy is here. Rally your forces and step into the Realm of Chaos, a dimension of mind-bending horror where the very fate of the world will be decided. Will you conquer your Daemons… or command them?",
@@ -931,7 +931,7 @@
    "old": "600₴",
    "new": "162₴",
    "store": "Steam",
-   "rank_sales": 43,
+   "rank_sales": 42,
    "rank_play": 93
   },
   "desc": "Genres: Action, Adventure, Indie, Simulation. Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator.",
@@ -977,7 +977,7 @@
    "old": "419₴",
    "new": "104₴",
    "store": "Steam",
-   "rank_sales": 61,
+   "rank_sales": 59,
    "rank_play": null
   },
   "desc": "Genres: Action, Casual, Indie. Overcooked returns with a brand-new helping of chaotic cooking action! Journey back to the Onion Kingdom and assemble your team of chefs in classic couch co-op or online play for up to four players. Hold onto your aprons… it’s time to save the world again!",
@@ -1023,7 +1023,7 @@
    "old": "1 559₴",
    "new": "374₴",
    "store": "Steam",
-   "rank_sales": 56,
+   "rank_sales": 52,
    "rank_play": 97
   },
   "desc": "Genres: Action, Adventure, RPG. Embody the superhuman skill and brutality of a Space Marine. Unleash deadly abilities and devastating weaponry to obliterate the relentless Tyranid swarms. Defend the Imperium in spectacular third-person action in solo or multiplayer modes.",
@@ -1115,7 +1115,7 @@
    "old": "1 349₴",
    "new": "134₴",
    "store": "Steam",
-   "rank_sales": 71,
+   "rank_sales": 70,
    "rank_play": null
   },
   "desc": "Genres: Simulation, Strategy. Explore a galaxy full of wonders in this sci-fi grand strategy game from Paradox Development Studios. Interact with diverse alien races, discover strange new worlds with unexpected events and expand the reach of your empire. Each new adventure holds almost limitless possibilities.",
@@ -1161,7 +1161,7 @@
    "old": "1 285₴",
    "new": "321₴",
    "store": "Steam",
-   "rank_sales": 100,
+   "rank_sales": 99,
    "rank_play": null
   },
   "desc": "Genres: Action, Adventure. Sea of Thieves is a smash-hit pirate adventure game, offering the quintessential pirate experience of plundering lost treasures, intense battles, vanquishing sea monsters and more. Dive in with this revised edition of the game, which includes access to digital bonus media.",
