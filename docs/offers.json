@@ -1172,6 +1172,7 @@
    "sk": "Dobrodružstvo: hľadáš poklady, bojuješ s monštrami a hraješ za pirátov"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  }
 ]
