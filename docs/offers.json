@@ -1129,5 +1129,48 @@
   "miss_p": 0,
   "fails": 0,
   "miss": 0
+ },
+ {
+  "id": "642cc08bfa91",
+  "title": {
+   "uk": "Sea of Thieves: 2026 Edition",
+   "ru": "Sea of Thieves: 2026 Edition",
+   "en": "Sea of Thieves: 2026 Edition",
+   "sk": "Sea of Thieves: 2026 Edition"
+  },
+  "text": {
+   "uk": "Sea of Thieves: 2026 Edition у Steam зараз за 321₴ замість 1 285₴. Гарний момент забрати 🎮",
+   "ru": "Sea of Thieves: 2026 Edition в Steam сейчас за 321₴ вместо 1 285₴. Хороший момент забрать 🎮",
+   "en": "Sea of Thieves: 2026 Edition on Steam is 321₴ instead of 1 285₴ right now. A good moment to grab it 🎮",
+   "sk": "Sea of Thieves: 2026 Edition v Steam je teraz za 321₴ namiesto 1 285₴. Dobrý čas ju chytiť 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/1172620/",
+  "source": "steam-chart",
+  "found_at": "2026-12-20",
+  "expires_at": "2027-01-04",
+  "score": 90,
+  "worth": 1285.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 92,
+  "deal": {
+   "game": "Sea of Thieves: 2026 Edition",
+   "pct": 75,
+   "old": "1 285₴",
+   "new": "321₴",
+   "store": "Steam",
+   "rank_sales": 92,
+   "rank_play": null
+  },
+  "desc": "Genres: Action, Adventure. Sea of Thieves is a smash-hit pirate adventure game, offering the quintessential pirate experience of plundering lost treasures, intense battles, vanquishing sea monsters and more. Dive in with this revised edition of the game, which includes access to digital bonus media.",
+  "blurb": {
+   "uk": "Пригода: шукаєш скарби, б'єшся з монстрами та граєш за піратів",
+   "ru": "Приключение: ищешь сокровища, сражаешься с монстрами и играешь за пиратов",
+   "en": "Adventure: hunt for treasures, fight sea monsters and live the pirate life",
+   "sk": "Dobrodružstvo: hľadáš poklady, bojuješ s monštrami a hraješ za pirátov"
+  },
+  "status": "active"
  }
 ]
