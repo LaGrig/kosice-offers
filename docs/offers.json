@@ -1177,29 +1177,6 @@
   "miss": 0
  },
  {
-  "id": "df9fe860011d",
-  "title": {
-   "uk": "Prisahám, že za to nemôžem — кіно з аудіодескрипцією",
-   "ru": "Prisahám, že za to nemôžem — кино с аудиодескрипцией",
-   "en": "Prisahám, že za to nemôžem — blind-friendly cinema",
-   "sk": "Prisahám, že za to nemôžem — blind-friendly kino"
-  },
-  "text": {
-   "uk": "Дивись британський фільм з аудіокоментуванням 22 грудня о 15:30 у Kino Úsmev. Вхід коштує 3 €, квиток купуй онлайн або на місці.",
-   "ru": "Смотри британский фильм с аудиокомментариями 22 декабря в 15:30 в Kino Úsmev. Вход стоит 3 €, бери билет онлайн или в кассе.",
-   "en": "Watch a British film with audio description on December 22 at 15:30 in Kino Úsmev. Entry is 3 €, buy your ticket online or at the venue.",
-   "sk": "Pozri si britský film s audiokomentárom 22. decembra o 15:30 v Kino Úsmev. Vstup stojí 3 €, lístok si kúp online alebo pri uvádzačovi."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/blind-friendly-prisaham-ze-za-to-nemozem",
-  "source": "visitkosice",
-  "found_at": "2026-12-21",
-  "expires_at": "2026-12-22",
-  "score": 88,
-  "worth": "3 EUR",
-  "status": "pending"
- },
- {
   "id": "299890a451fb",
   "title": {
    "uk": "DISKUSNÝ KLUB V ANGLIČTINE — практика англійської",
