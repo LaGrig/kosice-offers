@@ -1177,30 +1177,6 @@
   "miss": 0
  },
  {
-  "id": "a34789fe4c67",
-  "title": {
-   "uk": "Pavol Krška: Te Deum — сакральна музика безкоштовно",
-   "ru": "Pavol Krška: Te Deum — сакральная музыка бесплатно",
-   "en": "Pavol Krška: Te Deum — sacred music for free",
-   "sk": "Pavol Krška: Te Deum — sakrálna hudba zadarmo"
-  },
-  "text": {
-   "uk": "Заходь на концерт 22 грудня о 19:30 у Dominikánsky kostol Nanebovzatia Panny Marie. Вхід безкоштовний, просто приходь і слухай.",
-   "ru": "Заходи на концерт 22 декабря в 19:30 в Dominikánsky kostol Nanebovzatia Panny Marie. Вход бесплатный, просто приходи и слушай.",
-   "en": "Check out the concert on December 22 at 19:30 at Dominikánsky kostol Nanebovzatia Panny Marie. Admission is free, just come and enjoy.",
-   "sk": "Choď na koncert 22. decembra o 19:30 do Dominikánskeho kostola Nanebovzatia Panny Márie. Vstup je voľný, stačí prísť."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/pavol-krska-te-deum",
-  "source": "visitkosice",
-  "found_at": "2026-12-21",
-  "expires_at": "2026-12-22",
-  "score": 88,
-  "worth": "Vstup voľný",
-  "status": "active",
-  "approved_at": "2026-12-23"
- },
- {
   "id": "fb03d9a25cbc",
   "title": {
    "uk": "Večerná kresba v múzeu — малюй разом з профі",
@@ -1222,7 +1198,8 @@
   "score": 88,
   "worth": "5 EUR",
   "status": "active",
-  "approved_at": "2026-12-23"
+  "approved_at": "2026-12-23",
+  "fails": 0
  },
  {
   "id": "26ed7bffaf03",
@@ -1246,7 +1223,8 @@
   "score": 92,
   "worth": "Info u organizátora",
   "status": "active",
-  "approved_at": "2026-12-23"
+  "approved_at": "2026-12-23",
+  "fails": 0
  },
  {
   "id": "ffe598f8a09b",
@@ -1270,7 +1248,8 @@
   "score": 90,
   "worth": "Vstup voľný",
   "status": "active",
-  "approved_at": "2026-12-23"
+  "approved_at": "2026-12-23",
+  "fails": 0
  },
  {
   "id": "b0e7efd4bbe6",
@@ -1294,7 +1273,8 @@
   "score": 82,
   "worth": "12 EUR",
   "status": "active",
-  "approved_at": "2026-12-23"
+  "approved_at": "2026-12-23",
+  "fails": 0
  },
  {
   "id": "9f3e1bb43ac7",
@@ -1318,7 +1298,8 @@
   "score": 85,
   "worth": "Info u organizátora",
   "status": "active",
-  "approved_at": "2026-12-23"
+  "approved_at": "2026-12-23",
+  "fails": 0
  },
  {
   "id": "fbeeb5758474",
@@ -1342,7 +1323,8 @@
   "score": 80,
   "worth": "10 EUR",
   "status": "active",
-  "approved_at": "2026-12-23"
+  "approved_at": "2026-12-23",
+  "fails": 0
  },
  {
   "id": "4bbcfa3f2be8",
@@ -1366,6 +1348,7 @@
   "score": 88,
   "worth": "5 EUR",
   "status": "active",
-  "approved_at": "2026-12-23"
+  "approved_at": "2026-12-23",
+  "fails": 0
  }
 ]
