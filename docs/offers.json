@@ -1313,5 +1313,120 @@
   "score": 92,
   "worth": "Info u organizátora",
   "status": "pending"
+ },
+ {
+  "id": "ffe598f8a09b",
+  "title": {
+   "uk": "Štefánska bowl session 2026 — скейтінг та трюки",
+   "ru": "Štefánska bowl session 2026 — скейтинг и трюки",
+   "en": "Štefánska bowl session 2026 — skating and tricks",
+   "sk": "Štefánska bowl session 2026 — skating a triky"
+  },
+  "text": {
+   "uk": "Це скейтерська сесія 26 грудня о 13:00 у Výmenník Ľudová. Вхід безкоштовний, бери дошку та приходь зарайдити.",
+   "ru": "Это скейтерская сессия 26 декабря в 13:00 в Výmenník Ľudová. Вход бесплатный, бери доску и приходи кататься.",
+   "en": "It's a skate session on December 26 at 13:00 at Výmenník Ľudová. Entry is free, just grab your board and come over.",
+   "sk": "Je to skate session 26. decembra o 13:00 vo Výmenníku Ľudová. Vstup je voľný, ber dosku a príď jazdiť."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/stefanska-bowl-session-2026",
+  "source": "visitkosice",
+  "found_at": "2026-12-23",
+  "expires_at": "2026-12-26",
+  "score": 90,
+  "worth": "Vstup voľný",
+  "status": "pending"
+ },
+ {
+  "id": "b0e7efd4bbe6",
+  "title": {
+   "uk": "ŠTEFAN — велика зустріч міста",
+   "ru": "ŠTEFAN — большая встреча города",
+   "en": "ŠTEFAN — big city meetup",
+   "sk": "ŠTEFAN — veľkéstretnutie mesta"
+  },
+  "text": {
+   "uk": "Забігай 26 грудня о 19:00 в Tabačka Kulturfabrik на концерти та двіж. Вхід коштує 12 €, просто приходь і відпочивай.",
+   "ru": "Загляни 26 декабря в 19:00 в Tabačka Kulturfabrik на концерты и движ. Вход стоит 12 €, просто приходи и отдыхай.",
+   "en": "Drop by Tabačka Kulturfabrik on December 26 at 19:00 for concerts and vibes. It costs 12 €, just come and enjoy.",
+   "sk": "Zaskoč 26. decembra o 19:00 do Tabačka Kulturfabrik na koncerty a pohodu. Vstup stojí 12 €, príď a zabav sa."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/stefan",
+  "source": "visitkosice",
+  "found_at": "2026-12-23",
+  "expires_at": "2026-12-26",
+  "score": 82,
+  "worth": "12 EUR",
+  "status": "pending"
+ },
+ {
+  "id": "9f3e1bb43ac7",
+  "title": {
+   "uk": "Vianočný koncert: Dominika Gurbaľová — різдвяний концерт",
+   "ru": "Vianočný koncert: Dominika Gurbaľová — рождественский концерт",
+   "en": "Vianočný koncert: Dominika Gurbaľová — Christmas concert",
+   "sk": "Vianočný koncert: Dominika Gurbaľová — vianočný koncert"
+  },
+  "text": {
+   "uk": "Приходь на концерт 27 грудня о 16:00 у Kostol sv. Bartolomeja. Дізнавайся про ціну в організаторів та купуй квиток.",
+   "ru": "Приходи на концерт 27 декабря в 16:00 в Kostol sv. Bartolomeja. Узнавай цену у организаторов и бери билеты.",
+   "en": "Come to the concert on December 27 at 4 PM at Kostol sv. Bartolomeja. Check the price with the organizers and get your ticket.",
+   "sk": "Príď na koncert 27. 12. o 16:00 do Kostola sv. Bartolomeja. Cena je k dispozícii u organizátora, tak sa opýtaj."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/vianocny-koncert-dominika-gurbalova",
+  "source": "visitkosice",
+  "found_at": "2026-12-23",
+  "expires_at": "2026-12-27",
+  "score": 85,
+  "worth": "Info u organizátora",
+  "status": "pending"
+ },
+ {
+  "id": "fbeeb5758474",
+  "title": {
+   "uk": "Vianočný double feature — різдвяні горори та пуканці",
+   "ru": "Vianočný double feature — рождественские хорроры и пуканцы",
+   "en": "Vianočný double feature — Christmas horrors and treats",
+   "sk": "Vianočný double feature — vianočné horory a pukance"
+  },
+  "text": {
+   "uk": "Дивись два різдвяних горори 27 грудня о 18:00 у Kino Úsmev. Вхід коштує 10 €, у ціну входять обидва фільми та безкоштовні пуканці.",
+   "ru": "Смотри два рождественских хоррора 27 декабря в 18:00 в Kino Úsmev. Вход стоит 10 €, в цену входят оба фильма и бесплатные пуканцы.",
+   "en": "Watch two Christmas horror movies on December 27 at 18:00 in Kino Úsmev. It costs 10 € for both films and includes free pukance.",
+   "sk": "Pozri si dva vianočné horory 27. decembra o 18:00 v Kino Úsmev. Vstup stojí 10 €, v cene sú oba filmy a malé pukance zadarmo."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/vianocny-double-feature",
+  "source": "visitkosice",
+  "found_at": "2026-12-23",
+  "expires_at": "2026-12-27",
+  "score": 80,
+  "worth": "10 EUR",
+  "status": "pending"
+ },
+ {
+  "id": "4bbcfa3f2be8",
+  "title": {
+   "uk": "CARMEN — пристрасна опера в Кошице",
+   "ru": "CARMEN — страстная опера в Кошице",
+   "en": "CARMEN — passionate opera in Košice",
+   "sk": "CARMEN — vášnivná opera v Košiciach"
+  },
+  "text": {
+   "uk": "Заходь на оперу 28 грудня о 19:00 у Národné divadlo Košice. Квиток коштує 5 €, просто купуй і йди.",
+   "ru": "Заходи на оперу 28 декабря в 19:00 в Národné divadlo Košice. Билет стоит 5 €, просто покупай и иди.",
+   "en": "Check out the opera on December 28 at 19:00 at Národné divadlo Košice. It costs 5 €, just grab a ticket and go.",
+   "sk": "Choď na operu 28. decembra o 19:00 do Národného divadla Košice. Vstup stojí 5 €, stačí si kúpiť lístok."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/georges-bizet-rodion-scedrin-deep-forest-carmen",
+  "source": "visitkosice",
+  "found_at": "2026-12-23",
+  "expires_at": "2026-12-28",
+  "score": 88,
+  "worth": "5 EUR",
+  "status": "pending"
  }
 ]
