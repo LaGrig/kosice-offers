@@ -1245,7 +1245,8 @@
   "expires_at": "2026-12-23",
   "score": 92,
   "worth": "Info u organizátora",
-  "status": "pending"
+  "status": "active",
+  "approved_at": "2026-12-23"
  },
  {
   "id": "ffe598f8a09b",
