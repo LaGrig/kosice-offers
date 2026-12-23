@@ -1177,56 +1177,6 @@
   "miss": 0
  },
  {
-  "id": "fb03d9a25cbc",
-  "title": {
-   "uk": "Večerná kresba v múzeu — малюй разом з профі",
-   "ru": "Večerná kresba v múzeu — рисуй вместе с профи",
-   "en": "Večerná kresba v múzeu — draw with a pro",
-   "sk": "Večerná kresba v múzeu — kresli s profesionálom"
-  },
-  "text": {
-   "uk": "Приходь малювати 23 грудня о 17:00 у Múzeum Vojtecha Löfflera. Вхід коштує 5 €, всі матеріали тобі нададуть на місці.",
-   "ru": "Приходи рисовать 23 декабря в 17:00 в Múzeum Vojtecha Löfflera. Вход стоит 5 €, все материалы тебе дадут на месте.",
-   "en": "Come draw on December 23 at 17:00 at Múzeum Vojtecha Löfflera. It costs 5 €, and you get all the materials there.",
-   "sk": "Príď kresliť 23. decembra o 17:00 do Múzea Vojtecha Löfflera. Vstup stojí 5 €, materiál ti poskytne múzeum."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/vecerna-kresba-v-muzeu-mscWInn9rX",
-  "source": "visitkosice",
-  "found_at": "2026-12-21",
-  "expires_at": "2026-12-23",
-  "score": 88,
-  "worth": "5 EUR",
-  "status": "active",
-  "approved_at": "2026-12-23",
-  "fails": 0
- },
- {
-  "id": "26ed7bffaf03",
-  "title": {
-   "uk": "Stredy v Jazze — тусовка для студентів",
-   "ru": "Stredy v Jazze — тусовка для студентов",
-   "en": "Stredy v Jazze — student party night",
-   "sk": "Stredy v Jazze — študentská párty"
-  },
-  "text": {
-   "uk": "Залітай на музику та коктейлі 23 грудня о 21:00 в JAZZ Košice. Уточни ціну входу на місці та забирай свій welcome shot.",
-   "ru": "Залетай на музыку и коктейли 23 декабря в 21:00 в JAZZ Košice. Уточни цену входа на месте и забирай свой welcome shot.",
-   "en": "Come for music and drinks on December 23 at 21:00 at JAZZ Košice. Check the entry price on site and grab your welcome shot.",
-   "sk": "Príď si dať drink a hudbu 23. decembra o 21:00 do JAZZ Košice. Vstupné si over u organizátora a vyber si welcome shot."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/stredy-v-jazze-9Uj3UF5GEc",
-  "source": "visitkosice",
-  "found_at": "2026-12-21",
-  "expires_at": "2026-12-23",
-  "score": 92,
-  "worth": "Info u organizátora",
-  "status": "active",
-  "approved_at": "2026-12-23",
-  "fails": 0
- },
- {
   "id": "ffe598f8a09b",
   "title": {
    "uk": "Štefánska bowl session 2026 — скейтінг та трюки",
