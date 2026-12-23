@@ -1177,29 +1177,6 @@
   "miss": 0
  },
  {
-  "id": "0c2de73946a6",
-  "title": {
-   "uk": "Cinestudio: Koolhaas Houselife — архітектура та дискусія",
-   "ru": "Cinestudio: Koolhaas Houselife — архитектура и дискуссия",
-   "en": "Cinestudio: Koolhaas Houselife — architecture and discussion",
-   "sk": "Cinestudio: Koolhaas Houselife — architektúra a diskusia"
-  },
-  "text": {
-   "uk": "Дивись документалку про дім Ремма Кульхаса 21 грудня о 18:00 у Kino Úsmev. Дізнайся ціну на місці або онлайн та купуй квиток.",
-   "ru": "Смотри документалку про дом Рема Колхаса 21 декабря в 18:00 в Kino Úsmev. Уточни цену на месте или онлайн и покупай билет.",
-   "en": "Watch a documentary about Rem Koolhaas' house on December 21 at 18:00 in Kino Úsmev. Check the price on site or online and buy a ticket.",
-   "sk": "Pozri si dokument o dome Rema Koolhaasa 21. decembra o 18:00 v Kino Úsmev. Zisti cenu na mieste alebo online a kúp si lístok."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/cinestudio-cyklus-architektury-vo-filme-koolhaas-houselife-diskusia",
-  "source": "visitkosice",
-  "found_at": "2026-12-21",
-  "expires_at": "2026-12-21",
-  "score": 92,
-  "worth": "Info u prevádzkovateľa",
-  "status": "pending"
- },
- {
   "id": "df9fe860011d",
   "title": {
    "uk": "Prisahám, že za to nemôžem — кіно з аудіодескрипцією",
