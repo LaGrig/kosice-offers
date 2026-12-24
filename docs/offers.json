@@ -1300,5 +1300,48 @@
   "status": "active",
   "approved_at": "2026-12-23",
   "fails": 0
+ },
+ {
+  "id": "3f77251276e3",
+  "title": {
+   "uk": "PAYDAY 2",
+   "ru": "PAYDAY 2",
+   "en": "PAYDAY 2",
+   "sk": "PAYDAY 2"
+  },
+  "text": {
+   "uk": "PAYDAY 2 у Steam зараз за 19₴ замість 194₴. Саме час додати до бібліотеки 🎮",
+   "ru": "PAYDAY 2 в Steam сейчас за 19₴ вместо 194₴. Самое время добавить в библиотеку 🎮",
+   "en": "PAYDAY 2 on Steam is 19₴ instead of 194₴ right now. Time to add it to your library 🎮",
+   "sk": "PAYDAY 2 v Steam je teraz za 19₴ namiesto 194₴. Čas pridať ju do knižnice 🎮"
+  },
+  "category": "games",
+  "link": "https://store.steampowered.com/app/218620/",
+  "source": "steam-chart",
+  "found_at": "2026-12-24",
+  "expires_at": "2027-01-04",
+  "score": 90,
+  "worth": 194.0,
+  "pop": {},
+  "meta": null,
+  "kind": "deal",
+  "chart_rank": 97,
+  "deal": {
+   "game": "PAYDAY 2",
+   "pct": 90,
+   "old": "194₴",
+   "new": "19₴",
+   "store": "Steam",
+   "rank_sales": null,
+   "rank_play": 97
+  },
+  "desc": "Genres: Action, RPG. PAYDAY 2 is an action-packed, four-player co-op shooter that once again lets gamers don the masks of the original PAYDAY crew - Dallas, Hoxton, Wolf and Chains - as they descend on Washington DC for an epic crime spree.",
+  "blurb": {
+   "uk": "Екшен-RPG: граєш у кооперативі на чотирьох та влаштовуєш масштабні пограбування",
+   "ru": "Экшен-RPG: играешь в кооперативе на четверых и устраиваешь масштабные ограбления",
+   "en": "Action RPG: play four-player co-op and pull off epic crime sprees",
+   "sk": "Akčná RPG: hraješ v štyroch v kooperácii a plánuješ veľké okrádačky"
+  },
+  "status": "active"
  }
 ]
