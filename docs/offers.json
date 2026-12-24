@@ -1343,6 +1343,7 @@
    "sk": "Akčná RPG: hraješ v štyroch v kooperácii a plánuješ veľké okrádačky"
   },
   "status": "active",
-  "miss_p": 0
+  "miss_p": 0,
+  "fails": 0
  }
 ]
