@@ -1346,5 +1346,28 @@
   "miss_p": 0,
   "fails": 0,
   "miss": 0
+ },
+ {
+  "id": "d9b607ae0e39",
+  "title": {
+   "uk": "Štefan — велика вечірка в місті",
+   "ru": "Štefan — большая вечеринка в городе",
+   "en": "Štefan — big city party",
+   "sk": "Štefan — veľká mestská párty"
+  },
+  "text": {
+   "uk": "Це зустріч усіх своїх 26 грудня о 19:00 у Kino Úsmev. Уточни ціну на місці та залітай на концерти.",
+   "ru": "Это встреча всех своих 26 декабря в 19:00 в Kino Úsmev. Уточни цену на месте и залетай на концерты.",
+   "en": "Meet everyone on December 26 at 19:00 at Kino Úsmev. Check the price on-site and join the concerts.",
+   "sk": "Príď sa stretnúť s kamošmi 26. decembra o 19:00 v Kine Úsmev. Zisti cenu pri vopredajcovi a príď na koncerty."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/stefan-BSpxfzwHsu",
+  "source": "visitkosice",
+  "found_at": "2026-12-25",
+  "expires_at": "2026-12-26",
+  "score": 88,
+  "worth": "Info u prevádzkovateľa",
+  "status": "pending"
  }
 ]
