@@ -1177,56 +1177,6 @@
   "miss": 0
  },
  {
-  "id": "ffe598f8a09b",
-  "title": {
-   "uk": "Štefánska bowl session 2026 — скейтінг та трюки",
-   "ru": "Štefánska bowl session 2026 — скейтинг и трюки",
-   "en": "Štefánska bowl session 2026 — skating and tricks",
-   "sk": "Štefánska bowl session 2026 — skating a triky"
-  },
-  "text": {
-   "uk": "Це скейтерська сесія 26 грудня о 13:00 у Výmenník Ľudová. Вхід безкоштовний, бери дошку та приходь зарайдити.",
-   "ru": "Это скейтерская сессия 26 декабря в 13:00 в Výmenník Ľudová. Вход бесплатный, бери доску и приходи кататься.",
-   "en": "It's a skate session on December 26 at 13:00 at Výmenník Ľudová. Entry is free, just grab your board and come over.",
-   "sk": "Je to skate session 26. decembra o 13:00 vo Výmenníku Ľudová. Vstup je voľný, ber dosku a príď jazdiť."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/stefanska-bowl-session-2026",
-  "source": "visitkosice",
-  "found_at": "2026-12-23",
-  "expires_at": "2026-12-26",
-  "score": 90,
-  "worth": "Vstup voľný",
-  "status": "active",
-  "approved_at": "2026-12-23",
-  "fails": 0
- },
- {
-  "id": "b0e7efd4bbe6",
-  "title": {
-   "uk": "ŠTEFAN — велика зустріч міста",
-   "ru": "ŠTEFAN — большая встреча города",
-   "en": "ŠTEFAN — big city meetup",
-   "sk": "ŠTEFAN — veľkéstretnutie mesta"
-  },
-  "text": {
-   "uk": "Забігай 26 грудня о 19:00 в Tabačka Kulturfabrik на концерти та двіж. Вхід коштує 12 €, просто приходь і відпочивай.",
-   "ru": "Загляни 26 декабря в 19:00 в Tabačka Kulturfabrik на концерты и движ. Вход стоит 12 €, просто приходи и отдыхай.",
-   "en": "Drop by Tabačka Kulturfabrik on December 26 at 19:00 for concerts and vibes. It costs 12 €, just come and enjoy.",
-   "sk": "Zaskoč 26. decembra o 19:00 do Tabačka Kulturfabrik na koncerty a pohodu. Vstup stojí 12 €, príď a zabav sa."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/stefan",
-  "source": "visitkosice",
-  "found_at": "2026-12-23",
-  "expires_at": "2026-12-26",
-  "score": 82,
-  "worth": "12 EUR",
-  "status": "active",
-  "approved_at": "2026-12-23",
-  "fails": 0
- },
- {
   "id": "9f3e1bb43ac7",
   "title": {
    "uk": "Vianočný koncert: Dominika Gurbaľová — різдвяний концерт",
@@ -1346,31 +1296,6 @@
   "miss_p": 0,
   "fails": 0,
   "miss": 0
- },
- {
-  "id": "d9b607ae0e39",
-  "title": {
-   "uk": "Štefan — велика вечірка в місті",
-   "ru": "Štefan — большая вечеринка в городе",
-   "en": "Štefan — big city party",
-   "sk": "Štefan — veľká mestská párty"
-  },
-  "text": {
-   "uk": "Це зустріч усіх своїх 26 грудня о 19:00 у Kino Úsmev. Уточни ціну на місці та залітай на концерти.",
-   "ru": "Это встреча всех своих 26 декабря в 19:00 в Kino Úsmev. Уточни цену на месте и залетай на концерты.",
-   "en": "Meet everyone on December 26 at 19:00 at Kino Úsmev. Check the price on-site and join the concerts.",
-   "sk": "Príď sa stretnúť s kamošmi 26. decembra o 19:00 v Kine Úsmev. Zisti cenu pri vopredajcovi a príď na koncerty."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/stefan-BSpxfzwHsu",
-  "source": "visitkosice",
-  "found_at": "2026-12-25",
-  "expires_at": "2026-12-26",
-  "score": 88,
-  "worth": "Info u prevádzkovateľa",
-  "status": "active",
-  "approved_at": "2026-12-25",
-  "fails": 0
  },
  {
   "id": "6d175812f16d",
