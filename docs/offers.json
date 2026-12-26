@@ -1371,5 +1371,44 @@
   "status": "active",
   "approved_at": "2026-12-25",
   "fails": 0
+ },
+ {
+  "id": "6d175812f16d",
+  "title": {
+   "uk": "Memoria — безкоштовна гра в GOG",
+   "ru": "Memoria — бесплатная игра в GOG",
+   "en": "Memoria — free game on GOG",
+   "sk": "Memoria — hra zadarmo v GOG"
+  },
+  "text": {
+   "uk": "Забирай Memoria безкоштовно в GOG до 28 грудня. Це фентезійна пригода у всесвіті The Dark Eye, просто авторизуйся у своєму акаунті 🎮",
+   "ru": "Забирай Memoria бесплатно в GOG до 28 декабря. Это фэнтези-приключение во вселенной The Dark Eye, просто авторизуйся в своём аккаунте 🎮",
+   "en": "Get Memoria for free on GOG until December 28. It's a fantasy adventure set in The Dark Eye universe, just log into your account 🎮",
+   "sk": "Zober si Memoria zadarmo v GOG do 28. decembra. Je to fantasy dobrodružstvo vo svete The Dark Eye, stačí sa prihlásiť do svojho účtu 🎮"
+  },
+  "category": "games",
+  "link": "https://www.gamerpower.com/open/memoria-gog-giveaway",
+  "source": "gamerpower",
+  "found_at": "2026-12-26",
+  "expires_at": "2026-12-28",
+  "score": 100,
+  "worth": 19.99,
+  "pop": {},
+  "meta": null,
+  "kind": null,
+  "chart_rank": null,
+  "give": {
+   "game": "Memoria",
+   "store": "GOG",
+   "price": "$19.99",
+   "until": "2026-12-28"
+  },
+  "status": "pending",
+  "blurb": {
+   "uk": "Пригода: розслідуєш таємниці у фентезійному світі за двох героїв з різних епох",
+   "ru": "Приключение: расследуешь тайны в фэнтези-мире за двух героев из разных эпох",
+   "en": "Adventure: uncover mysteries in a fantasy world as two heroes separated by centuries",
+   "sk": "Dobrodružstvo: objavuješ tajomstvá vo fantasy svete za dvoch hrdinov z rôznych epoch"
+  }
  }
 ]
