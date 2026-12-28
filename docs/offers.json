@@ -1177,31 +1177,6 @@
   "miss": 0
  },
  {
-  "id": "4bbcfa3f2be8",
-  "title": {
-   "uk": "CARMEN — пристрасна опера в Кошице",
-   "ru": "CARMEN — страстная опера в Кошице",
-   "en": "CARMEN — passionate opera in Košice",
-   "sk": "CARMEN — vášnivná opera v Košiciach"
-  },
-  "text": {
-   "uk": "Заходь на оперу 28 грудня о 19:00 у Národné divadlo Košice. Квиток коштує 5 €, просто купуй і йди.",
-   "ru": "Заходи на оперу 28 декабря в 19:00 в Národné divadlo Košice. Билет стоит 5 €, просто покупай и иди.",
-   "en": "Check out the opera on December 28 at 19:00 at Národné divadlo Košice. It costs 5 €, just grab a ticket and go.",
-   "sk": "Choď na operu 28. decembra o 19:00 do Národného divadla Košice. Vstup stojí 5 €, stačí si kúpiť lístok."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/georges-bizet-rodion-scedrin-deep-forest-carmen",
-  "source": "visitkosice",
-  "found_at": "2026-12-23",
-  "expires_at": "2026-12-28",
-  "score": 88,
-  "worth": "5 EUR",
-  "status": "active",
-  "approved_at": "2026-12-23",
-  "fails": 0
- },
- {
   "id": "3f77251276e3",
   "title": {
    "uk": "PAYDAY 2",
