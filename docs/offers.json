@@ -1286,5 +1286,49 @@
    "sk": "Dobrodružstvo: objavuješ tajomstvá vo fantasy svete za dvoch hrdinov z rôznych epoch"
   },
   "miss": 0
+ },
+ {
+  "id": "9eb4ffc53ca4",
+  "title": {
+   "uk": "DPMK — дешевий проїзд по ISIC",
+   "ru": "DPMK — дешевый проезд по ISIC",
+   "en": "DPMK — cheap travel with ISIC",
+   "sk": "DPMK — lacnejšie cestovanie s ISIC"
+  },
+  "text": {
+   "uk": "Отримуй знижку на проїзд у транспорті Кошице, купивши марку ISIC за 10 €. Активуй свою картку в центрі DPMK на Rooseveltovej.",
+   "ru": "Получай скидку на проезд в транспорте Кошице, купив марку ISIC за 10 €. Активируй свою карту в центре DPMK на Rooseveltovej.",
+   "en": "Get a student discount for Košice public transport by buying an ISIC sticker for 10 €. Activate your card at the DPMK center on Rooseveltovej.",
+   "sk": "Získaj zľavu na MHD v Košiciach kúpou známky ISIC za 10 €. Aktivuj si svoju kartu v centre DPMK na Rooseveltovej."
+  },
+  "category": "places",
+  "link": "https://www.dpmk.sk/aktuality/2020/dpmk-informuje-o-postupe-pri-aktivacii-zlavy-na-isic-u-pre-studentov",
+  "source": "discovery",
+  "found_at": "2026-12-28",
+  "expires_at": null,
+  "score": 90,
+  "status": "pending"
+ },
+ {
+  "id": "688cc4289af3",
+  "title": {
+   "uk": "Lezecká stena Košice — скеле climbs за 6 €",
+   "ru": "Lezecká stena Košice — скалолазание за 6 €",
+   "en": "Lezecká stena Košice — climbing for 6 €",
+   "sk": "Lezecká stena Košice — climbing za 6 €"
+  },
+  "text": {
+   "uk": "Займайся спортом і плати лише 6 € за вхід. Покажи ISIC на касі, щоб отримати знижку.",
+   "ru": "Занимайся спортом и плати всего 6 € за вход. Покажи ISIC на кассе, чтобы получить скидку.",
+   "en": "Stay active and pay only 6 € for entry. Just show your ISIC card at the desk.",
+   "sk": "Kvartuj šport a zaplati len 6 € za vstup. Ukáž ISIC pri pokladni a ušetri."
+  },
+  "category": "places",
+  "link": "https://www.lezeckastenakosice.sk/cennik/",
+  "source": "discovery",
+  "found_at": "2026-12-28",
+  "expires_at": null,
+  "score": 95,
+  "status": "pending"
  }
 ]
