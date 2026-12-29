@@ -1243,7 +1243,8 @@
   "expires_at": null,
   "score": 90,
   "status": "active",
-  "approved_at": "2026-12-29"
+  "approved_at": "2026-12-29",
+  "fails": 0
  },
  {
   "id": "688cc4289af3",
@@ -1266,7 +1267,8 @@
   "expires_at": null,
   "score": 95,
   "status": "active",
-  "approved_at": "2026-12-29"
+  "approved_at": "2026-12-29",
+  "fails": 0
  },
  {
   "id": "a33fbd2ce6d8",
@@ -1290,7 +1292,8 @@
   "score": 88,
   "worth": "5 EUR",
   "status": "active",
-  "approved_at": "2026-12-29"
+  "approved_at": "2026-12-29",
+  "fails": 0
  },
  {
   "id": "0d813261a227",
@@ -1314,7 +1317,8 @@
   "score": 92,
   "worth": "Info u organizátora",
   "status": "active",
-  "approved_at": "2026-12-29"
+  "approved_at": "2026-12-29",
+  "fails": 0
  },
  {
   "id": "827eab30da86",
@@ -1338,6 +1342,7 @@
   "score": 88,
   "worth": "5 EUR",
   "status": "active",
-  "approved_at": "2026-12-29"
+  "approved_at": "2026-12-29",
+  "fails": 0
  }
 ]
