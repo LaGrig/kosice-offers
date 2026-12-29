@@ -1265,5 +1265,74 @@
   "expires_at": null,
   "score": 95,
   "status": "pending"
+ },
+ {
+  "id": "a33fbd2ce6d8",
+  "title": {
+   "uk": "Večerná kresba v múzeu — вечірній малюнок з профі",
+   "ru": "Večerná kresba v múzeu — вечерний рисунок с профи",
+   "en": "Večerná kresba v múzeu — evening drawing with a pro",
+   "sk": "Večerná kresba v múzeu — večerné kreslenie s profíkom"
+  },
+  "text": {
+   "uk": "Приходь малювати 30 грудня о 17:00 у Múzeum Vojtecha Löfflera. Вхід коштує 5 €, матеріали тобі дадуть на місці.",
+   "ru": "Приходи рисовать 30 декабря в 17:00 в Múzeum Vojtecha Löfflera. Вход стоит 5 €, материалы тебе выдадут на месте.",
+   "en": "Come draw on December 30 at 17:00 at Múzeum Vojtecha Löfflera. It costs 5 €, and you'll get all materials there.",
+   "sk": "Príď si kresliť 30. decembra o 17:00 do Múzea Vojtecha Löfflera. Vstup stojí 5 €, materiál ti poskytne múzeum."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/vecerna-kresba-v-muzeu-tnzS5PcEMM",
+  "source": "visitkosice",
+  "found_at": "2026-12-29",
+  "expires_at": "2026-12-30",
+  "score": 88,
+  "worth": "5 EUR",
+  "status": "pending"
+ },
+ {
+  "id": "0d813261a227",
+  "title": {
+   "uk": "Stredy v Jazze — тусовка для студентів",
+   "ru": "Stredy v Jazze — тусовка для студентов",
+   "en": "Stredy v Jazze — student party night",
+   "sk": "Stredy v Jazze — študentská párty"
+  },
+  "text": {
+   "uk": "Це вечірка з музикою 30 грудня о 21:00 у JAZZ Košice. Уточни ціну входу у організаторів та бери ISIC для знижки.",
+   "ru": "Это вечеринка с музыкой 30 декабря в 21:00 в JAZZ Košice. Уточни цену входа у организаторов и бери ISIC для скидки.",
+   "en": "It's a music party on December 30th at 21:00 in JAZZ Košice. Check the price with the organizers and bring your ISIC for a discount.",
+   "sk": "Je to párty s hudbou 30. decembra o 21:00 v JAZZ Košice. Vstupné si over u organizátora a nezabudni na ISIC zľavu."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/stredy-v-jazze-sEAJwPuQpW",
+  "source": "visitkosice",
+  "found_at": "2026-12-29",
+  "expires_at": "2026-12-30",
+  "score": 92,
+  "worth": "Info u organizátora",
+  "status": "pending"
+ },
+ {
+  "id": "827eab30da86",
+  "title": {
+   "uk": "Emmerich Kálmán: CIRKUSOVÁ PRINCEZNÁ — класична віденська оперета",
+   "ru": "Emmerich Kálmán: CIRKUSOVÁ PRINCEZNÁ — классическая венская оперетта",
+   "en": "Emmerich Kálmán: CIRKUSOVÁ PRINCEZNÁ — classic Viennese operetta",
+   "sk": "Emmerich Kálmán: CIRKUSOVÁ PRINCEZNÁ — klasická viedenská opereta"
+  },
+  "text": {
+   "uk": "Заціни цю оперету 31 грудня о 16:00 у Národné divadlo Košice. Вхід коштує 5 €, просто купуй квиток.",
+   "ru": "Зацени эту оперетту 31 декабря в 16:00 в Národné divadlo Košice. Вход стоит 5 €, просто купи билет.",
+   "en": "Check out this operetta on December 31 at 16:00 at Národné divadlo Košice. It costs 5 €, just get a ticket.",
+   "sk": "Choď si dať operetu 31. decembra o 16:00 v Národnom divadle Košice. Vstup stojí 5 €, stačí si kúpiť lístok."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/emmerich-kalman-cirkusova-princezna",
+  "source": "visitkosice",
+  "found_at": "2026-12-29",
+  "expires_at": "2026-12-31",
+  "score": 88,
+  "worth": "5 EUR",
+  "status": "pending"
  }
 ]
