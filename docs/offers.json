@@ -462,30 +462,6 @@
   "fails": 0
  },
  {
-  "id": "726ca75f9161",
-  "title": {
-   "uk": "Košické rozprávkové Vianoce 2026 — ярмарок на Hlavná",
-   "ru": "Košické rozprávkové Vianoce 2026 — ярмарка на Hlavná",
-   "en": "Košické rozprávkové Vianoce 2026 — Christmas market",
-   "sk": "Košické rozprávkové Vianoce 2026 — vianočné trhy na Hlavnej"
-  },
-  "text": {
-   "uk": "З 1 по 30 грудня центр Кошице перетворюється на різдвяне містечко з безкоштовними концертами, пуншем і святковою програмою. Заходь на Hlavná ввечері після пар — актуальний розклад дивись за посиланням.",
-   "ru": "С 1 по 30 декабря центр Кошице превращается в рождественский городок с бесплатными концертами, пуншем и праздничной программой. Заглядывай на Hlavná вечером после пар — актуальную афишу смотри по ссылке.",
-   "en": "From December 1 to 30, Košice's Hlavná street hosts the Christmas market with free concerts, warm punch, and festive events. Drop by in the evening after classes and check the program via the link.",
-   "sk": "Od 1. do 30. decembra ožije Hlavná ulica v Košiciach vianočnými trhmi, bezplatnými koncertmi a punčom. Zastav sa večer po prednáškach — aktuálny program nájdeš na odkaze."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/namapke/kosicke-rozpravkove-vianoce-2026",
-  "source": "manual",
-  "found_at": "2026-11-30",
-  "approved_at": "2026-11-30",
-  "expires_at": "2026-12-30",
-  "score": 92,
-  "status": "active",
-  "fails": 0
- },
- {
   "id": "f0143593b44d",
   "title": {
    "uk": "NAYTILUS — абонемент для студентів від 10 €",
@@ -1266,56 +1242,6 @@
   "found_at": "2026-12-28",
   "expires_at": null,
   "score": 95,
-  "status": "active",
-  "approved_at": "2026-12-29",
-  "fails": 0
- },
- {
-  "id": "a33fbd2ce6d8",
-  "title": {
-   "uk": "Večerná kresba v múzeu — вечірній малюнок з профі",
-   "ru": "Večerná kresba v múzeu — вечерний рисунок с профи",
-   "en": "Večerná kresba v múzeu — evening drawing with a pro",
-   "sk": "Večerná kresba v múzeu — večerné kreslenie s profíkom"
-  },
-  "text": {
-   "uk": "Приходь малювати 30 грудня о 17:00 у Múzeum Vojtecha Löfflera. Вхід коштує 5 €, матеріали тобі дадуть на місці.",
-   "ru": "Приходи рисовать 30 декабря в 17:00 в Múzeum Vojtecha Löfflera. Вход стоит 5 €, материалы тебе выдадут на месте.",
-   "en": "Come draw on December 30 at 17:00 at Múzeum Vojtecha Löfflera. It costs 5 €, and you'll get all materials there.",
-   "sk": "Príď si kresliť 30. decembra o 17:00 do Múzea Vojtecha Löfflera. Vstup stojí 5 €, materiál ti poskytne múzeum."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/vecerna-kresba-v-muzeu-tnzS5PcEMM",
-  "source": "visitkosice",
-  "found_at": "2026-12-29",
-  "expires_at": "2026-12-30",
-  "score": 88,
-  "worth": "5 EUR",
-  "status": "active",
-  "approved_at": "2026-12-29",
-  "fails": 0
- },
- {
-  "id": "0d813261a227",
-  "title": {
-   "uk": "Stredy v Jazze — тусовка для студентів",
-   "ru": "Stredy v Jazze — тусовка для студентов",
-   "en": "Stredy v Jazze — student party night",
-   "sk": "Stredy v Jazze — študentská párty"
-  },
-  "text": {
-   "uk": "Це вечірка з музикою 30 грудня о 21:00 у JAZZ Košice. Уточни ціну входу у організаторів та бери ISIC для знижки.",
-   "ru": "Это вечеринка с музыкой 30 декабря в 21:00 в JAZZ Košice. Уточни цену входа у организаторов и бери ISIC для скидки.",
-   "en": "It's a music party on December 30th at 21:00 in JAZZ Košice. Check the price with the organizers and bring your ISIC for a discount.",
-   "sk": "Je to párty s hudbou 30. decembra o 21:00 v JAZZ Košice. Vstupné si over u organizátora a nezabudni na ISIC zľavu."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/stredy-v-jazze-sEAJwPuQpW",
-  "source": "visitkosice",
-  "found_at": "2026-12-29",
-  "expires_at": "2026-12-30",
-  "score": 92,
-  "worth": "Info u organizátora",
   "status": "active",
   "approved_at": "2026-12-29",
   "fails": 0
