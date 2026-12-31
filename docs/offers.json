@@ -576,31 +576,6 @@
   "status": "pending"
  },
  {
-  "id": "b5a8962e6ecb",
-  "title": {
-   "uk": "Zažite Vianoce v Košiciach! — різдвяна магія в центрі",
-   "ru": "Zažite Vianoce v Košiciach! — рождественская магия в центре",
-   "en": "Zažite Vianoce v Košiciach! — Christmas magic downtown",
-   "sk": "Zažite Vianoce v Košiciach! — vianočná mágia v centre"
-  },
-  "text": {
-   "uk": "Це різдвяні ярмарки та розваги до 31 грудня на Hlavná ulica. Вхід безкоштовний, просто приходь гуляти та куштувати смаколики.",
-   "ru": "Это рождественские ярмарки и развлечения до 31 декабря на Hlavná ulica. Вход бесплатный, просто приходи гулять и пробовать вкусняшки.",
-   "en": "It's the Christmas markets and festivities until December 31 on Hlavná ulica. Entry is free, just come over and enjoy the vibe.",
-   "sk": "Sú to vianočné trhy a programy do 31. decembra na Hlavnej ulici. Vstup je voľný, tak príď zasťahovať atmosféru a niečo ochutnať."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/zazite-vianoce-v-kosiciach",
-  "source": "visitkosice",
-  "found_at": "2026-12-09",
-  "expires_at": "2026-12-31",
-  "score": 92,
-  "worth": "Vstup voľný",
-  "status": "active",
-  "approved_at": "2026-12-09",
-  "fails": 0
- },
- {
   "id": "18b78d17015d",
   "title": {
    "uk": "Battlefield 6",
@@ -1242,31 +1217,6 @@
   "found_at": "2026-12-28",
   "expires_at": null,
   "score": 95,
-  "status": "active",
-  "approved_at": "2026-12-29",
-  "fails": 0
- },
- {
-  "id": "827eab30da86",
-  "title": {
-   "uk": "Emmerich Kálmán: CIRKUSOVÁ PRINCEZNÁ — класична віденська оперета",
-   "ru": "Emmerich Kálmán: CIRKUSOVÁ PRINCEZNÁ — классическая венская оперетта",
-   "en": "Emmerich Kálmán: CIRKUSOVÁ PRINCEZNÁ — classic Viennese operetta",
-   "sk": "Emmerich Kálmán: CIRKUSOVÁ PRINCEZNÁ — klasická viedenská opereta"
-  },
-  "text": {
-   "uk": "Заціни цю оперету 31 грудня о 16:00 у Národné divadlo Košice. Вхід коштує 5 €, просто купуй квиток.",
-   "ru": "Зацени эту оперетту 31 декабря в 16:00 в Národné divadlo Košice. Вход стоит 5 €, просто купи билет.",
-   "en": "Check out this operetta on December 31 at 16:00 at Národné divadlo Košice. It costs 5 €, just get a ticket.",
-   "sk": "Choď si dať operetu 31. decembra o 16:00 v Národnom divadle Košice. Vstup stojí 5 €, stačí si kúpiť lístok."
-  },
-  "category": "events",
-  "link": "https://visitkosice.org/podujatia/emmerich-kalman-cirkusova-princezna",
-  "source": "visitkosice",
-  "found_at": "2026-12-29",
-  "expires_at": "2026-12-31",
-  "score": 88,
-  "worth": "5 EUR",
   "status": "active",
   "approved_at": "2026-12-29",
   "fails": 0
