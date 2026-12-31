@@ -1309,5 +1309,74 @@
    "en": "Adventure: journey home through a dark fairytale world and solve puzzles",
    "sk": "Dobrodružstvo: putuješ domov cez temný rozbavianý svet a riešiš hádanky"
   }
+ },
+ {
+  "id": "07c48a58009e",
+  "title": {
+   "uk": "Večerná kresba v múzeu — малюй з профі",
+   "ru": "Večerná kresba v múzeu — рисуй с профи",
+   "en": "Večerná kresba v múzeu — draw with a pro",
+   "sk": "Večerná kresba v múzeu — kresli s profesionálom"
+  },
+  "text": {
+   "uk": "Приходь малювати 6 січня о 17:00 у Múzeum Vojtecha Löfflera. Вхід коштує 5 €, всі матеріали тобі дадуть на місці.",
+   "ru": "Приходи рисовать 6 января в 17:00 в Múzeum Vojtecha Löfflera. Вход стоит 5 €, все материалы тебе выдадут на месте.",
+   "en": "Come draw on January 6th at 17:00 at Múzeum Vojtecha Löfflera. It costs 5 €, and they provide all the materials.",
+   "sk": "Príď kresliť 6. januára o 17:00 do Múzea Vojtecha Löfflera. Vstup stojí 5 €, materiál ti poskytne múzeum."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/vecerna-kresba-v-muzeu-e90t6NcV8R",
+  "source": "visitkosice",
+  "found_at": "2026-12-31",
+  "expires_at": "2027-01-06",
+  "score": 88,
+  "worth": "5 EUR",
+  "status": "pending"
+ },
+ {
+  "id": "da20ae3acac0",
+  "title": {
+   "uk": "Stredy v Jazze — вечірки для студентів",
+   "ru": "Stredy v Jazze — вечеринки для студентов",
+   "en": "Stredy v Jazze — student parties",
+   "sk": "Stredy v Jazze — študentské párty"
+  },
+  "text": {
+   "uk": "Це музичний вечір 6 січня о 21:00 у JAZZ Košice. Уточни ціну в організаторів та приходь за коктейлями 1+1.",
+   "ru": "Это музыкальный вечер 6 января в 21:00 в JAZZ Košice. Уточни цену у организаторов и заходи за коктейлями 1+1.",
+   "en": "It's a music night on January 6th at 21:00 in JAZZ Košice. Check the price with the organizers and enjoy 1+1 drinks.",
+   "sk": "Je to hudobný večer 6. januára o 21:00 v JAZZ Košice. Cena je u organizátora, tak príď na drinky 1+1."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/stredy-v-jazze-VaHEMXT9PH",
+  "source": "visitkosice",
+  "found_at": "2026-12-31",
+  "expires_at": "2027-01-06",
+  "score": 82,
+  "worth": "Info u organizátora",
+  "status": "pending"
+ },
+ {
+  "id": "03f1456458c9",
+  "title": {
+   "uk": "Ladies Night — безкоштовний вхід для дівчат",
+   "ru": "Ladies Night — бесплатный вход для девушек",
+   "en": "Ladies Night — free entry for ladies",
+   "sk": "Ladies Night — vstup pre dámy zadarmo"
+  },
+  "text": {
+   "uk": "Залітай на вечірку 7 січня о 22:00 в JAZZ Košice. Для дівчат вхід безкоштовний, бери подруг і йди танцювати.",
+   "ru": "Залетай на вечеринку 7 января в 22:00 в JAZZ Košice. Для девушек вход бесплатный, бери подруг и иди танцевать.",
+   "en": "Come to the party on January 7th at 10 PM at JAZZ Košice. Entry is free for ladies, so grab your friends and join in.",
+   "sk": "Príď na párty 7. januára o 22:00 do JAZZ Košice. Pre dámy je vstup zadarmo, tak vezmi kamarátky a choď tancovať."
+  },
+  "category": "events",
+  "link": "https://visitkosice.org/podujatia/ladies-night-ghlTLvApH6",
+  "source": "visitkosice",
+  "found_at": "2026-12-31",
+  "expires_at": "2027-01-07",
+  "score": 85,
+  "worth": "Info u organizátora",
+  "status": "pending"
  }
 ]
