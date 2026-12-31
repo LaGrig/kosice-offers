@@ -1270,5 +1270,44 @@
   "status": "active",
   "approved_at": "2026-12-29",
   "fails": 0
+ },
+ {
+  "id": "507b17837507",
+  "title": {
+   "uk": "Anna's Quest — безкоштовна гра",
+   "ru": "Anna's Quest — бесплатная игра",
+   "en": "Anna's Quest — free game",
+   "sk": "Anna's Quest — hra zadarmo"
+  },
+  "text": {
+   "uk": "Забирай Anna's Quest безкоштовно в GOG до 2 січня 2027 року. Просто залогінься у свій акаунт і додай гру в бібліотеку 🎮",
+   "ru": "Забирай Anna's Quest бесплатно в GOG до 2 января 2027 года. Просто залогинься в свой аккаунт и добавь игру в библиотеку 🎮",
+   "en": "Get Anna's Quest for free on GOG until January 2, 2027. Just log into your account and add the game to your library 🎮",
+   "sk": "Zober si Anna's Quest zadarmo na GOG do 2. januára 2027. Stačí sa prihlásiť do svojho účtu a pridať hru do knižnice 🎮"
+  },
+  "category": "games",
+  "link": "https://www.gamerpower.com/open/annas-quest-gog-giveaway",
+  "source": "gamerpower",
+  "found_at": "2026-12-31",
+  "expires_at": "2027-01-02",
+  "score": 100,
+  "worth": 19.99,
+  "pop": {},
+  "meta": null,
+  "kind": null,
+  "chart_rank": null,
+  "give": {
+   "game": "Anna's Quest",
+   "store": "GOG",
+   "price": "$19.99",
+   "until": "2027-01-02"
+  },
+  "status": "pending",
+  "blurb": {
+   "uk": "Пригода: подолаєш шлях додому через темний казковий світ і розгадуєш пазли",
+   "ru": "Приключение: преодолеваешь путь домой через темный сказочный мир и решаешь пазлы",
+   "en": "Adventure: journey home through a dark fairytale world and solve puzzles",
+   "sk": "Dobrodružstvo: putuješ domov cez temný rozbavianý svet a riešiš hádanky"
+  }
  }
 ]
