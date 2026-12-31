@@ -1381,6 +1381,7 @@
   "expires_at": "2027-01-07",
   "score": 85,
   "worth": "Info u organizátora",
-  "status": "pending"
+  "status": "active",
+  "approved_at": "2026-12-31"
  }
 ]
