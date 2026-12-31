@@ -1308,7 +1308,8 @@
    "ru": "Приключение: преодолеваешь путь домой через темный сказочный мир и решаешь пазлы",
    "en": "Adventure: journey home through a dark fairytale world and solve puzzles",
    "sk": "Dobrodružstvo: putuješ domov cez temný rozbavianý svet a riešiš hádanky"
-  }
+  },
+  "miss": 0
  },
  {
   "id": "07c48a58009e",
