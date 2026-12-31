@@ -1310,7 +1310,8 @@
    "sk": "Dobrodružstvo: putuješ domov cez temný rozbavianý svet a riešiš hádanky"
   },
   "miss": 0,
-  "approved_at": "2026-12-31"
+  "approved_at": "2026-12-31",
+  "fails": 0
  },
  {
   "id": "07c48a58009e",
@@ -1334,7 +1335,8 @@
   "score": 88,
   "worth": "5 EUR",
   "status": "active",
-  "approved_at": "2026-12-31"
+  "approved_at": "2026-12-31",
+  "fails": 0
  },
  {
   "id": "da20ae3acac0",
@@ -1358,7 +1360,8 @@
   "score": 82,
   "worth": "Info u organizátora",
   "status": "active",
-  "approved_at": "2026-12-31"
+  "approved_at": "2026-12-31",
+  "fails": 0
  },
  {
   "id": "03f1456458c9",
@@ -1382,6 +1385,7 @@
   "score": 85,
   "worth": "Info u organizátora",
   "status": "active",
-  "approved_at": "2026-12-31"
+  "approved_at": "2026-12-31",
+  "fails": 0
  }
 ]
